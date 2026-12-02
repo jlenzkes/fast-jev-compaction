@@ -27,10 +27,20 @@ UPSTREAM = 'tamaratran/fast-jev-compaction'
 UPSTREAM_BASE = 'e3f262a7f4d42bd8dd32ced30d26176f7cb545b0'
 
 
-def gh(path: str, paginate: bool = False):
+# Listing calls that failed: a fork, a branch list or upstream's issues went
+# unread, so the walk is incomplete and the script exits non-zero.
+LOST: list[str] = []
+# The last error text of a call that failed, for the row it leaves in heads.tsv.
+LAST_ERROR = ['']
+
+
+def gh(path: str, paginate: bool = False, listing: bool = True):
     cmd = ['gh', 'api', path] + (['--paginate', '--slurp'] if paginate else [])
     out = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8')
     if out.returncode != 0:
+        LAST_ERROR[0] = ' '.join((out.stderr or out.stdout or '').split())[:120]
+        if listing:
+            LOST.append(f'{path} ({LAST_ERROR[0]})')
         return None
     data = json.loads(out.stdout)
     if paginate:
@@ -80,11 +90,16 @@ def main() -> int:
                 heads.append([fork, branch['name'], sha, '', '', 'same tip as another fork'])
                 continue
             seen_tips.add(sha)
-            cmp = gh(f'repos/{fork}/compare/{UPSTREAM_BASE}...{sha}')
+            cmp = gh(f'repos/{fork}/compare/{UPSTREAM_BASE}...{sha}', listing=False)
             if not cmp:
-                heads.append([fork, branch['name'], sha, '', '', 'compare failed (unrelated history?)'])
+                # Unrelated history fails this way every time; anything else
+                # (a rate limit, the network) means: run the walk again.
+                heads.append([fork, branch['name'], sha, '', '', f'compare failed: {LAST_ERROR[0]}'])
+                print(f'{fork} {branch["name"]}: compare failed: {LAST_ERROR[0]}', file=sys.stderr)
                 continue
             listed = cmp.get('commits', [])
+            if (cmp.get('ahead_by') or 0) > len(listed):
+                print(f'{fork} {branch["name"]}: {cmp.get("ahead_by")} ahead, only {len(listed)} listed', file=sys.stderr)
             last = listed[-1]['commit']['committer']['date'] if listed else ''
             heads.append([fork, branch['name'], sha, cmp.get('ahead_by'), cmp.get('behind_by'), last])
             for c in listed:
@@ -100,6 +115,11 @@ def main() -> int:
         before = {line.split('\t')[2] for line in pathlib.Path(args.previous).read_text(encoding='utf-8').splitlines() if line}
         tsv(out / 'new.tsv', (h for h in heads if h[2] not in before))
         print(f"{sum(1 for h in heads if h[2] not in before)} tips changed since {args.previous}", file=sys.stderr)
+    if LOST:
+        print(f'INCOMPLETE: {len(LOST)} listing call(s) failed, so forks or branches are missing from every file; this is not a walk, run it again:', file=sys.stderr)
+        for line in LOST:
+            print(f'  {line}', file=sys.stderr)
+        return 2
     return 0
 
 

@@ -12,20 +12,24 @@ The first walk, around 9-11 Nov 2026, left no record of its coverage; what it to
    python tools/walk-forks.py <out-dir> --previous docs/fork-walk/heads-2026-12-01.tsv
    ```
 
+   It compares every tip with `UPSTREAM_BASE`, the upstream sha this fork is based on: if this fork has merged upstream since, set it to the new merge base (`git merge-base HEAD upstream/main`) first, or upstream's own commits come back as fork ideas. Its last lines give the counts (597 forks, 326 branch tips and 1,690 commits on 1 Dec 2026). **A run that ends `INCOMPLETE` (exit code 2) lost a listing call - a rate limit, the network - so forks or branches are missing from every file: it is not a walk; run it again.** A failed comparison does not stop the run: it leaves a `compare failed` row in `heads.tsv` with GitHub's error, and on 1 Dec 2026 the only one was `Uhbif2/fast-jev-compaction` `master`, unrelated history; any other is a reason to run again.
+
    It writes `forks.tsv`, `heads.tsv`, `commits.tsv`, `upstream.tsv` and `new.tsv`. **`new.tsv` lists the branch tips that are new or moved since the last walk: that is the whole of the forks to read.** Its commits are the rows of the new `commits.tsv` whose sha is not in `docs/fork-walk/commits-2026-12-01.tsv`.
-2. Read `upstream.tsv` rows numbered above 168, and any older one whose `updated` date is after the last walk: upstream issues carry measured bug reports, and the forks re-implement its open PRs.
-3. Judge each idea against FORK.md (what the fork already has) and against this file's lists below (what was already decided), and check every claimed defect against our code before calling it one. The verdicts are the ones in `docs/fork-walk/verdicts-2026-12-01.md`.
+2. Read `upstream.tsv` rows numbered above 168, and any older one whose `updated` date is on or after the last walk's day: upstream issues carry measured bug reports, and the forks re-implement its open PRs.
+3. Judge each idea against FORK.md (what the fork already has) and against this file's lists below (what was already decided), and check every claimed defect against our code before calling it one. Use the verdict words defined at the top of `docs/fork-walk/verdicts-2026-12-01.md`; a verdict there is one reader's judgment, not a settled decision, except where this file's "Decided against" says so.
 4. Record the walk: a new section here, the new `heads`, `commits`, `forks` and `upstream` TSVs and a verdicts file under `docs/fork-walk/` dated the day of the walk, and FORK.md changes for whatever is built.
 
-Done looks like: every tip in `new.tsv` and every new upstream issue has a verdict, and the next walk can start from the TSVs this one recorded.
+Done looks like: a run that did not end `INCOMPLETE`, every tip in `new.tsv` and every new upstream issue with a verdict, and the TSVs recorded for the next walk.
+
+What the script does not see: forks of forks (it lists upstream's direct forks only; a fork of a fork that matters usually shows up as a PR or a fork's merged branch), and a fork pushed to in the same minute it was created (taken as never pushed).
 
 ## Walk of 1 Dec 2026
 
 ### Coverage (measured with `tools/walk-forks.py`; a second run reproduced every count)
 
-- 597 forks of upstream; 179 had been pushed to after they were created; 326 branch tips not on upstream (an upstream branch or PR head is not counted); 1,690 non-merge commits on those tips that upstream main lacks, 1,647 of them in 141 forks other than this one. One tip, `Uhbif2/fast-jev-compaction` `master`, could not be compared (unrelated history); its other branch, `local`, was (15 commits).
+- 597 forks of upstream; 179 had been pushed to after they were created; 326 fork branches not on upstream, 306 distinct tips (an upstream branch or PR head is not counted; a tip two forks share is read once, under the first); 1,690 non-merge commits on those tips that upstream main lacks, 1,647 of them in 141 forks other than this one. One tip, `Uhbif2/fast-jev-compaction` `master`, could not be compared (unrelated history); its other branch, `local`, was (15 commits).
 - All 165 upstream issues and pull requests, by title; about 15 of them in full (#81, #107, #128, #129, #143, #148, #154, #164, #165, #167 among them).
-- Every commit was given a verdict by one of four reader sessions, a shard each, told what this fork already has and what the harvest had already decided (`docs/fork-walk/verdicts-2026-12-01.md`, a section per fork, 140 sections). Each reader checked its file by script: every commit sha in its shard appears under its fork. The readers report 237 diffs read in full or in part (91, 91, 34 and 21); the rest were judged from the commit message and file list, mostly ports to other runtimes, renames and chores. naytewilson's 198 commits (a research lab under `src/lab`) were judged by the files they touch. The readers' accuracy over a whole shard was not measured; a CANDIDATE was checked against our code by its reader, not yet by a second one.
+- Every commit was given a verdict by one of four reader sessions, a shard each, told what this fork already has and what the harvest had already decided (`docs/fork-walk/verdicts-2026-12-01.md`, a section per fork, 140 sections). Each reader checked its file by script: every commit sha in its shard appears under its fork, except naytewilson's, judged by the files its branches touch (165 of its 198 shas are not named). The readers report 237 diffs read in full or in part (91, 91, 34 and 21); the rest were judged from the commit message and file list, mostly ports to other runtimes, renames and chores. naytewilson's 198 commits (a research lab under `src/lab`) were judged by the files they touch. The readers' accuracy over a whole shard was not measured; a CANDIDATE was checked against our code by its reader, not yet by a second one.
 
 ### Taken
 
@@ -89,3 +93,6 @@ Consolidated from the four shards; each was checked against our code by the read
 **Large, needs a design decision first**
 - Jev scoring injected text and long assistant replies (upstream PR #141, kevinb6e `908c1148`, measured 1.3% to 95.4% on one text-heavy session): it breaks the rule that user and assistant text stays verbatim.
 - Compact when the prompt cache is cold anyway (proboscis, measured from billing). M; only where `$.session.compact` is allowed.
+
+**Found by this harvest's review**
+- The waited retry fires every waiting request together after exactly 1 s, with no jitter, and each pool round of 8 adds a second on the failure path. XS.

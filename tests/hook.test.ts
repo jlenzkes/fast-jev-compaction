@@ -190,6 +190,8 @@ describe('auto-compact on turn.complete', () => {
     const logs: string[] = [];
     const toasts: string[] = [];
     const bodies: string[] = [];
+    const sleeps: number[] = [];
+    let busy = 0;
     let percent = 0;
     let compactCalls = 0;
     let usageCalls = 0;
@@ -212,9 +214,17 @@ describe('auto-compact on turn.complete', () => {
       env: { get: async (name: string) => (name === 'TYPESAFE_API_KEY' ? key : undefined) },
       settings: { read: async () => ({}) },
       fs: { exists: async () => false },
-      clock: { sleep: async () => undefined },
+      clock: { sleep: async (ms: number) => void sleeps.push(ms) },
       ui: { log: (text: string) => logs.push(text), toast: (text: string) => toasts.push(text) },
-      http: { fetch: jevFetch(() => 0.1, bodies) },
+      http: {
+        fetch: async (url: string, init?: { body?: string }) => {
+          if (busy > 0) {
+            busy -= 1;
+            return { status: 429, ok: false, text: 'slow down' };
+          }
+          return jevFetch(() => 0.1, bodies)(url, init);
+        },
+      },
     };
     (register as any)((name: string, handler: Handler) => (handlers[name] = handler), options);
     const next = async (event: unknown) => event;
@@ -222,6 +232,10 @@ describe('auto-compact on turn.complete', () => {
       logs,
       toasts,
       bodies,
+      sleeps,
+      busyFor: (n: number) => {
+        busy = n;
+      },
       compactCalls: () => compactCalls,
       usageCalls: () => usageCalls,
       setKey: (value: string | undefined) => {
@@ -374,6 +388,15 @@ describe('auto-compact on turn.complete', () => {
     for (const body of t.bodies) {
       expect(JSON.parse(body).state.goal).toMatch(/The user asked this compaction: keep the test output$/);
     }
+  });
+
+  it("waits through the host's clock before retrying a 429", async () => {
+    const t = setup(async () => undefined, { preserveRecentMessages: 1 });
+    t.busyFor(1);
+    await t.compactWith({ trigger: 'manual', messages: transcript() });
+    expect(t.sleeps).toEqual([1_000]);
+    expect(t.bodies.length).toBeGreaterThan(0);
+    expect(t.toasts.at(-1)).not.toMatch(/429/);
   });
 
   it('logs per-call decisions only when logDecisions is set', async () => {

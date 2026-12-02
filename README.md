@@ -149,7 +149,8 @@ than the result it replaced.
   or shortened in the output (they are only abridged in the state Jev sees).
 - Token sizes are estimates from character counts, not a tokenizer.
 - Calibration is at the request level; a probability is not a proof that a
-  result is safe to delete. The assistant can always re-run the tool.
+  result is safe to delete. The assistant can re-run most tools; calls to the
+  `pinnedTools`, whose results re-running cannot give back, are never cut.
 - The full state is repeated with every request, so a history near the state
   ceiling costs one request per handful of questions.
 
@@ -223,7 +224,8 @@ In VS Code and the desktop app the plugin cannot start a compaction itself, so
 when context reaches `compactAtPercent` it toasts
 `context at N%: type /compact at a natural stopping point` - once, then again
 each further 10 points. Type `/compact` as a message on its own; inside other
-text it does not run.
+text it does not run. After a compaction falls back because Jev or the key
+failed, the nudge pauses until a compaction succeeds.
 
 To run from a checkout without installing: `CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1 claude --plugin-dir .`
 from the repository root. No publishing step is required; the marketplace is

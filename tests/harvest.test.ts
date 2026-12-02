@@ -57,6 +57,25 @@ describe('surrogate-safe cuts', () => {
     expect(tailOf(text, 3)).toBe('cd');
   });
 
+  it('the abridged state cuts head and tail off a pair at odd offsets too', () => {
+    // 401 units of 'a' + emoji puts unit 400 on a high surrogate; the tail's
+    // first unit (150 from the end) lands on a low one.
+    const text = `${'a'.repeat(399)}${FIRE.repeat(400)}${'b'.repeat(149)}`;
+    const messages = [message('user', 'go'), message('assistant', text), message('user', 'next')];
+    // The largest budget that needs abridging, so the text is abridged, not collapsed.
+    let state = fitState(messages, [], { maxStateTokens: 5_000, preserveRecentMessages: 1, goal: 'g' });
+    for (let budget = 5_000; state.stage !== 'texts abridged' && budget > 0; budget -= 10) {
+      state = fitState(messages, [], { maxStateTokens: budget, preserveRecentMessages: 1, goal: 'g' });
+    }
+    expect(state.stage).toBe('texts abridged');
+    const abridged = (state.state as { history: { i: number; text: string }[] }).history.find((e) => e.i === 1)!.text;
+    expect(abridged).toMatch(/omitted/);
+    expect(LONE.test(abridged)).toBe(false);
+    const [head, tail] = abridged.split(/\n\[… \d+ chars omitted …\]\n/);
+    const omitted = Number(/(\d+) chars omitted/.exec(abridged)![1]);
+    expect(head!.length + tail!.length + omitted).toBe(text.length);
+  });
+
   it('truncate and the abridged state leave no half emoji', () => {
     expect(LONE.test(truncate(`ab${FIRE.repeat(4)}`, 4))).toBe(false);
     const long = `${FIRE.repeat(300)}`;
@@ -78,6 +97,18 @@ describe('surrogate-safe cuts', () => {
       const text = out[2]!.toolResults![0]!.text;
       expect(text).toContain(`truncated ${output.length - 299} chars of this tool result`);
     }
+  });
+
+  it('a stub input cut mid-pair keeps the pair out and counts what it cut', () => {
+    // '{"command":"' is 12 units, so 287 'y's put unit 300 on a high surrogate.
+    const input = { command: `${'y'.repeat(287)}${FIRE.repeat(300)}` };
+    const messages = [message('user', 'go'), call('u1', 'Bash', input, 'x'.repeat(2_000)), result('u1', 'x'.repeat(2_000)), message('user', 'next')];
+    const calls = collectToolCalls(messages, 0);
+    const out = applyDecisions(messages, [{ id: calls[0]!.id, tool: 'Bash', action: 'stub_call', reason: 'call_stubbed', keepCall: 0, keepResult: 0 }], calls, 300);
+    const stub = out[1]!.toolUses[0]!.input as { input_head: string; note: string };
+    expect(LONE.test(stub.input_head)).toBe(false);
+    expect(stub.input_head.length).toBe(299);
+    expect(stub.note).toContain(`truncated ${JSON.stringify(input).length - 299} chars of this tool input`);
   });
 
   it('the request body replaces a lone surrogate that came in with the conversation', () => {
@@ -126,7 +157,7 @@ describe('dense-run token estimate', () => {
     for (const text of samples) expect(estimateTokens(text)).toBe(previousEstimate(text));
   });
 
-  it('never estimates below the estimator it replaces', () => {
+  it('never estimates more than one token of rounding below the estimator it replaces', () => {
     const mixed = [
       'Fix the failing test in src/a.ts, then re-run the suite.',
       JSON.stringify({ tool_use_id: 'toolu_01A9c8f2e3d4', file_path: '/Users/x/src/module-0.ts', n: 42 }),
@@ -134,6 +165,8 @@ describe('dense-run token estimate', () => {
       'line 1: ok\nline 2: ok\n'.repeat(10),
     ].join('\n');
     expect(estimateTokens(mixed)).toBeGreaterThanOrEqual(previousEstimate(mixed));
+    // The old sum added 0.9 a symbol at a time; float drift can put it one above.
+    expect(estimateTokens(','.repeat(10))).toBeGreaterThanOrEqual(previousEstimate(','.repeat(10)) - 1);
   });
 });
 

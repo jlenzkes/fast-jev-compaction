@@ -32,7 +32,8 @@ const ALNUM_RUN = /[A-Za-z0-9]+/g;
  * max_tokens_exceeded` (upstream issue #81: 4 of about 160 compactions on one
  * host). Such a run is charged at least one token per three characters. A
  * charge is never below the prose rate, so no text estimates lower than it
- * did before. Taken from kevinb6e/fast-jev-compaction@333db43a.
+ * did before by more than one token (the old sum added 0.9 per symbol, this
+ * one multiplies, and the rounding can land one apart). Taken from kevinb6e/fast-jev-compaction@333db43a.
  */
 export function estimateTokens(text: string): number {
   let tokens = 0;

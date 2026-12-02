@@ -20,7 +20,7 @@ import type {
  * answered in a question dialog, the instructions a skill loaded, a helper's
  * report and the id that reaches a running helper. Jev rated them like any
  * other call: in one fork's logs it dropped 145 AskUserQuestion calls and
- * truncated 91 more (mardawi/fast-jev-compaction@f8cec3b7; upstream PR #164).
+ * truncated 91 more (mardawi/fast-jev-compaction PR #1, f8cec3b7; upstream PR #164).
  */
 export const DEFAULT_PINNED_TOOLS: readonly string[] = ['AskUserQuestion', 'Skill', 'Agent', 'Task', 'SendMessage', 'TaskStop'];
 

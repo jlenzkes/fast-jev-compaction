@@ -839,7 +839,10 @@ export const register: Register = (on: On, options: PluginOptions) => {
     // failed turn is no natural stopping point (#107).
     if (event.agentId !== undefined || event.reason !== 'answer') return next(event);
     // The guard is claimed before the first await, so two overlapping
-    // dispatches cannot both pass it, and released only by its claimant.
+    // dispatches cannot both pass it, and released only by its claimant. It
+    // is held across $.session.usage() too: a usage call that never settled
+    // would end auto-compaction for the session. A dispatch that finds it held
+    // is dropped, and the next answered turn tries again.
     if (compacting) return next(event);
     compacting = true;
     let percent = 0;
