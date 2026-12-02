@@ -1,0 +1,1690 @@
+2026-09-17	0893c11d	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	README: update tagline to the current tool-call scoring design
+2026-09-17	1e3cc1a7	0x4007/fast-jev-compaction,ReedME/fast-jev-compaction	README: document toggling Bash output trimming
+2026-09-17	23135215	0x4007/fast-jev-compaction,MiguelMachado-dev/fast-jev-compaction,ReedME/fast-jev-compaction	Keep Bash output dumps in the project
+2026-09-17	232b522c	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Make Jev compaction visible and effective on real tool output
+2026-09-17	263069b7	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Split the per-call decision log into ui.log lines under the 4096-char host limit
+2026-09-17	2b9ecc8d	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Ask Jev per tool call and tool result against the whole stripped history
+2026-09-17	34ccb121	0x4007/fast-jev-compaction,ReedME/fast-jev-compaction	Fix trimming bugs: unscored chunks, structured output, secrets on disk
+2026-09-17	35a6c4ba	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Add native macOS animated compaction demo (demo/JevDemo)
+2026-09-17	40491cfe	Mourey/hermes-jev-compaction	Use current supported GitHub Actions releases
+2026-09-17	469a867a	kinsolee/fast-jev-compaction	Require the TypeSafe API key as a plugin option
+2026-09-17	5274289f	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Keep the head of a tool result Jev drops instead of only a note
+2026-09-17	5a3360ef	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Fix mod API key fallback and doubled log prefix
+2026-09-17	5bae0d00	0x4007/fast-jev-compaction,MiguelMachado-dev/fast-jev-compaction,ReedME/fast-jev-compaction	Add Jev-guided Bash output trimming
+2026-09-17	87506ac9	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Document installing the plugin in Claude Code
+2026-09-17	8c5ec9a8	s3w47m88/fast-jev-compaction	Add /jevcompact slash command for on-demand Jev compaction
+2026-09-17	9152625c	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Port result-head truncation to the core library
+2026-09-17	99d7ddfa	0x4007/fast-jev-compaction,ReedME/fast-jev-compaction	Drop duplicated plugin prefix from Bash trim toast
+2026-09-17	9f44b47e	0x4007/fast-jev-compaction,MiguelMachado-dev/fast-jev-compaction,ReedME/fast-jev-compaction	Persist full Bash output under the user's ~/.claude instead of the project
+2026-09-17	a1968a25	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Conservative token estimate, deeper state fitting, and bounded heads for dropped results
+2026-09-17	d3594430	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Add Claude Code Jev compaction mod
+2026-09-17	de909ebe	Mourey/hermes-jev-compaction	Add Pi extension for Jev context pruning
+2026-09-17	e6002c78	s3w47m88/fast-jev-compaction	Gate Jev hook to plugin trigger so /compact stays built-in
+2026-09-17	e6a4bd79	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Use placeholder key in plugin README
+2026-09-17	f3286f91	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Port the tool-call compaction model into the core library and make the plugin a thin adapter
+2026-09-17	fd25e93b	thevenice/fast-jev-compaction	Merge pull request #17 from tamaratran/devin/1789683249-readme-tagline
+2026-09-18	007392d3	naytewilson/fast-jev-compaction	feat(lab): implement semantic ABI comparison metrics
+2026-09-18	007d58f0	naytewilson/fast-jev-compaction	feat(score): add deterministic top-k logit helper
+2026-09-18	00ea7600	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: add JevClient deadlines and caller cancellation
+2026-09-18	01696f2c	naytewilson/fast-jev-compaction	test: isotonic mixed-predicate guard uses semantic axis
+2026-09-18	01fa4be2	naytewilson/fast-jev-compaction	test: define semantic retention phase 1 red cases
+2026-09-18	0553e5db	naytewilson/fast-jev-compaction	test: require recovery evidence independent of provider success
+2026-09-18	05554aaa	faheem91/fast-jev-compaction	feat(hook): Barium defaults, floor lists as JSON options, input probability in the log, session.start key check
+2026-09-18	06016841	naytewilson/fast-jev-compaction	test: add RED four-axis ABI mechanical recovery boundary
+2026-09-18	06f20057	naytewilson/fast-jev-compaction	feat: add GREEN semantic execution plane
+2026-09-18	06f69d10	naytewilson/fast-jev-compaction	chore(v2): export axis discrimination lab surface
+2026-09-18	077eef17	naytewilson/fast-jev-compaction	test: add RED provider comparison v2 battery
+2026-09-18	0959a240	naytewilson/fast-jev-compaction	tools: vendor causal-stepper Swift sources at measurement state
+2026-09-18	0a649fe8	8823-scholar/fast-jev-compaction	Fix Cloudflare request shape to the documented /ai/run body
+2026-09-18	0aed1ea4	naytewilson/fast-jev-compaction	feat: define four-axis mapped observation ABI v1
+2026-09-18	0b116397	Sentu-Is/opencode-fast-jev-compaction	Make the install scripts portable and correct the README
+2026-09-18	0d5bdd8b	naytewilson/fast-jev-compaction	artifacts: canonical 10k fault report regenerated
+2026-09-18	0e2da65f	hyofeng/fast-jev-compaction	Lower the default keepThreshold to 0.15
+2026-09-18	0e90bded	naytewilson/fast-jev-compaction	ci: scope v1 verification to code changes
+2026-09-18	0ee2914d	naytewilson/fast-jev-compaction	docs: define authority-preserving semantic fabric v1
+2026-09-18	0fbdb7f4	rldyourmnd/fast-jev-compaction	fix: retain pending tool calls in classifier context
+2026-09-18	0fd1e09d	naytewilson/fast-jev-compaction	docs: plan semantic fabric v1 trust-boundary hardening
+2026-09-18	100d7300	faheem91/fast-jev-compaction	chore: 0.4.1 (default floor lists in the hook)
+2026-09-18	10400de6	naytewilson/fast-jev-compaction	docs: plan degraded-evidence trial
+2026-09-18	1138ade1	naytewilson/fast-jev-compaction	tools(native): load mode honors --only for package scoping
+2026-09-18	1212affe	naytewilson/fast-jev-compaction	feat: add empirical four-axis semantic ABI v2
+2026-09-18	13147fce	naytewilson/fast-jev-compaction	test: require provider-independent mechanical recovery evidence
+2026-09-18	1374d1dd	naytewilson/fast-jev-compaction	feat: add GREEN trust-boundary hardening
+2026-09-18	157a1563	naytewilson/fast-jev-compaction	test: add RED four-axis semantic sensor ABI
+2026-09-18	1586441a	naytewilson/fast-jev-compaction	test: add RED semantic execution plane
+2026-09-18	16fc4989	naytewilson/fast-jev-compaction	test: add RED provider calibration artifact authority chain
+2026-09-18	198d9538	ReedME/fast-jev-compaction	Add optional Vercel AI Gateway transport for Jev requests
+2026-09-18	19b4a871	fbettag/fast-jev-compaction	supports file-backed TypeSafe keys
+2026-09-18	1a1d590f	naytewilson/fast-jev-compaction	fix: type provider shadow replay observations
+2026-09-18	1aa77ff8	tggo/fast-jev-compaction	Measure on real sessions; fix the wording that drove every answer to "drop"
+2026-09-18	1bec6c58	naytewilson/fast-jev-compaction	feat: emit observation replay receipts
+2026-09-18	1c19225a	s3w47m88/fast-jev-compaction	Log a durable staged-compaction summary line (#3)
+2026-09-18	1c427c5c	0x4007/fast-jev-compaction	docs(codex): align M3 with Luna target
+2026-09-18	1d9afc35	naytewilson/fast-jev-compaction	docs: plan trust-boundary hardening
+2026-09-18	1dc19d38	naytewilson/fast-jev-compaction	feat: add GREEN self-healing authority plane
+2026-09-18	1de1cc45	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: reject out-of-range keep thresholds
+2026-09-18	1f1d132f	naytewilson/fast-jev-compaction	docs: plan self-healing authority plane
+2026-09-18	1fcff6a1	naytewilson/fast-jev-compaction	feat: add mapped retention contracts and hard roots
+2026-09-18	21c45267	ReedME/fast-jev-compaction	Save the tool results compaction drops instead of losing them
+2026-09-18	22b58b3f	naytewilson/fast-jev-compaction	test(v2): prove anchor labels stay out of evidence bytes
+2026-09-18	23672ace	naytewilson/fast-jev-compaction	feat: make recovery mechanical in observation ABI v2
+2026-09-18	245b8268	rldyourmnd/fast-jev-compaction	fix: isolate UI failures from compaction control flow
+2026-09-18	25eb9011	naytewilson/fast-jev-compaction	feat(score): add diagnostic top-k CLI flag
+2026-09-18	26672006	naytewilson/fast-jev-compaction	feat: expose validated shadow observations
+2026-09-18	28bdc378	Mourey/hermes-jev-compaction,kinsolee/fast-jev-compaction	feat(codex): add native plugin support
+2026-09-18	2b579daf	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: isolate compaction from UI failures
+2026-09-18	2c4ad40d	naytewilson/fast-jev-compaction	test: add RED semantic fabric authority substrate
+2026-09-18	2d648c6a	rldyourmnd/fast-jev-compaction	fix: isolate compaction from UI failures
+2026-09-18	2e10e94e	faheem91/fast-jev-compaction	chore: barium-jev marketplace, version 0.4.0
+2026-09-18	2edcf514	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Strip upstream Claude Code plugin machinery; repo is Hermes-only
+2026-09-18	329c17a8	naytewilson/fast-jev-compaction	lab: measured lane shape compaction (ObjC) — bucket density 0.42->0.84, 7/7 authority checks
+2026-09-18	32de2576	naytewilson/fast-jev-compaction	lab: self-healing drift campaign — measured stage timings + rollback
+2026-09-18	337932d2	8823-scholar/fast-jev-compaction	Make the per-call decision log opt-in via logDecisions
+2026-09-18	341cbc22	lotar/fast-jev-compaction	hook: baseUrl plugin option so an OpenRouter key can drive Jev (typesafe/jev-1.13 via /api/alpha/decisions)
+2026-09-18	36095794	s3w47m88/fast-jev-compaction	Show staged compaction indicators outside the host overlay (#2)
+2026-09-18	36b02a22	naytewilson/fast-jev-compaction	feat(score): emit opt-in full-vocab top-k diagnostics
+2026-09-18	37684e68	naytewilson/fast-jev-compaction	feat: issue-bind V2 recovery authority to current CAS snapshot
+2026-09-18	38967fea	naytewilson/fast-jev-compaction	test: replay matrix with four-axis observations
+2026-09-18	3a3c4a6a	naytewilson/fast-jev-compaction	feat: centralize semantic policy and calibrated decision receipts
+2026-09-18	3a5c46b6	naytewilson/fast-jev-compaction	fix: decouple mechanical recovery evidence from provider success
+2026-09-18	3a86d5d5	naytewilson/fast-jev-compaction	feat: add GREEN 10k semantic fault campaign
+2026-09-18	3aed84bc	naytewilson/fast-jev-compaction	docs: reconcile SIEVE F-2 source truth for JEV lab
+2026-09-18	3badf8fd	naytewilson/fast-jev-compaction	docs(lab): freeze semantic ABI v1 calibration battery
+2026-09-18	3bd512d7	ReedME/fast-jev-compaction	Fix hook env reads for Claude Code validation and brand the fork marketplace
+2026-09-18	3e3e62d2	naytewilson/fast-jev-compaction	test: use valid mismatched provider profile in v2 ABI gate
+2026-09-18	40465925	naytewilson/fast-jev-compaction	feat: add multi-provider shadow campaign v2
+2026-09-18	40d7acc0	ReedME/fast-jev-compaction	Handle persisted output and token overflows
+2026-09-18	40d879cc	naytewilson/fast-jev-compaction	evidence(v2): axis-isolate governor run artifacts + complete SHA256SUMS
+2026-09-18	41b1fd6a	naytewilson/fast-jev-compaction	test: add RED multi-provider shadow campaign v2
+2026-09-18	422454bc	naytewilson/fast-jev-compaction	fix: repair semantic v2 promotion exports
+2026-09-18	4261d1a7	naytewilson/fast-jev-compaction	lab: deterministic alternating-split fallback for degenerate measured subsets
+2026-09-18	42c11979	naytewilson/fast-jev-compaction	test: require realistic long replay fixtures
+2026-09-18	42f60c6c	naytewilson/fast-jev-compaction	feat: preserve five-axis v1 replay during ABI v2 conversion
+2026-09-18	43297aec	naytewilson/fast-jev-compaction	feat(v2): analyze first-slot isolate answerability
+2026-09-18	437b99b4	naytewilson/fast-jev-compaction	feat: add GREEN semantic fabric authority substrate
+2026-09-18	43c4e506	naytewilson/fast-jev-compaction	test: add RED calibrated policy replay
+2026-09-18	444739f1	naytewilson/fast-jev-compaction	lab: V2 local measured-inference lane (4-axis, subset 7/26)
+2026-09-18	4470c266	naytewilson/fast-jev-compaction	feat(v2): add first-slot axis isolate diagnostic core
+2026-09-18	44a51ba8	naytewilson/fast-jev-compaction	feat: bind provider envelope telemetry into Arm D receipts
+2026-09-18	46aa39cf	8823-scholar/fast-jev-compaction	Add cloudflare provider for Jev over Workers AI
+2026-09-18	477cd4d7	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: acquire the auto-compaction guard before awaiting usage
+2026-09-18	48b5079e	naytewilson/fast-jev-compaction	fix(v2): keep unresolved positive evidence model-visible
+2026-09-18	48e4b58b	kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	test: reject out-of-range Jev probabilities in the original suite
+2026-09-18	48fddcc7	naytewilson/fast-jev-compaction	docs: separate promoted authority from lane epistemic masks
+2026-09-18	4a3fc37a	faheem91/fast-jev-compaction	fix(hook): default floor lists live in code, so an install with unset options still has them
+2026-09-18	4b24b21c	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: reserve question capacity before fitting state
+2026-09-18	4bfc8c7d	ReedME/fast-jev-compaction	Fit Bash state to the token budget
+2026-09-18	4c37610c	naytewilson/fast-jev-compaction	tools: abi-battery — wave G second provider (inception/mercury-2 via rune gateway)
+2026-09-18	4c9f4675	naytewilson/fast-jev-compaction	test(v2): exercise axis battery tools end-to-end in CI
+2026-09-18	4e0de62e	naytewilson/fast-jev-compaction	test: require provider envelope telemetry integration
+2026-09-18	4e5fd052	naytewilson/fast-jev-compaction	test: add RED self-healing authority plane
+2026-09-18	4f634293	rldyourmnd/fast-jev-compaction	fix: reject malformed Jev probabilities before pruning
+2026-09-18	4fba1fe5	naytewilson/fast-jev-compaction	fix: bind CAS recovery to complete tool evidence
+2026-09-18	5128f3ef	naytewilson/fast-jev-compaction	fix: require four semantic calibrators
+2026-09-18	514b3f3d	naytewilson/fast-jev-compaction	lab: measured-subset chain support + observer-sample extractor
+2026-09-18	515c437a	faheem91/fast-jev-compaction	feat: explicit true/false criteria on the call and result questions (Jev reads conditions literally)
+2026-09-18	52a2054c	naytewilson/fast-jev-compaction	feat: add GREEN degraded-evidence trial
+2026-09-18	557aeced	naytewilson/fast-jev-compaction	docs: plan 10k semantic fault campaign
+2026-09-18	56e60a0a	naytewilson/fast-jev-compaction	test: add RED four-axis calibration pipeline
+2026-09-18	5700eee6	sojournease/fast-jev-compaction	feat: add a baseUrl option for the Jev endpoint
+2026-09-18	578329ab	naytewilson/fast-jev-compaction	evidence(v2): measured-local-inference subset 7/26 — seat-gated Neo run
+2026-09-18	57c09c9e	naytewilson/fast-jev-compaction	test: enforce hard-root pre-gate and exact omission bytes
+2026-09-18	586316fc	naytewilson/fast-jev-compaction	feat: require exact synthetic egress grants for System One
+2026-09-18	58e5515f	naytewilson/fast-jev-compaction	test: add RED issued mechanical recovery authority
+2026-09-18	599c650b	naytewilson/fast-jev-compaction	feat: complete V2 policy identity and calibrated receipt conversion
+2026-09-18	59e7261c	Mourey/hermes-jev-compaction	fix: preserve Pi checkpoints across repeated compaction and fallback
+2026-09-18	5b45eac8	naytewilson/fast-jev-compaction	ci: verify trust-boundary branch
+2026-09-18	5c1fc770	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: fail closed on ambiguous tool pairs
+2026-09-18	5c578396	naytewilson/fast-jev-compaction	refactor: keep recovery authority brand out of evidence serialization
+2026-09-18	5daf7750	naytewilson/fast-jev-compaction	test: add RED 10k semantic fault campaign
+2026-09-18	5f678e8e	naytewilson/fast-jev-compaction	test: add RED four-axis calibration and shadow replay v2
+2026-09-18	600bb983	naytewilson/fast-jev-compaction	test: define semantic retention replay wave red cases
+2026-09-18	60542809	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: reject malformed Jev probabilities before pruning
+2026-09-18	6224d39a	naytewilson/fast-jev-compaction	fix: preserve enrichment FIFO after priority eviction
+2026-09-18	62bbf3a9	naytewilson/fast-jev-compaction	fix: wire fresh recovery evidence through V2 policy paths
+2026-09-18	642d407f	rldyourmnd/fast-jev-compaction	docs: align Jev request limits with the current TypeSafe models page
+2026-09-18	64dae6ed	rldyourmnd/fast-jev-compaction	fix: bound concurrent Jev batches
+2026-09-18	64fd4b8c	naytewilson/fast-jev-compaction	feat: extend four-axis ABI v2 through promotion authority chain
+2026-09-18	653bdf4d	naytewilson/fast-jev-compaction	evidence: V2 axis-discrimination battery — measured LFM2.5/ANE result (STOP_EXPANSION: ES/FCN/UE inverted, SN non-discriminating)
+2026-09-18	65bd1c84	ReedME/fast-jev-compaction	Map TypeSafe jev-latest to typesafe-ai/jev on AI Gateway
+2026-09-18	65cd9ad0	naytewilson/fast-jev-compaction	test: expect observation ABI v2
+2026-09-18	65f4f18f	hyofeng/fast-jev-compaction	Use Jev's full 64k request budget and check the 32k state+question limit
+2026-09-18	6794319e	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Docs: purge stale counts and fork URLs after the Hermes-only strip
+2026-09-18	684bd364	naytewilson/fast-jev-compaction	test(lab): add RED semantic ABI experiment harness
+2026-09-18	689a9beb	naytewilson/fast-jev-compaction	feat: bind full replay receipt provenance
+2026-09-18	68ab8fb1	naytewilson/fast-jev-compaction	lab: scenario runner + 10k fault campaign + promotion/authority chain
+2026-09-18	69b85a46	0x4007/fast-jev-compaction	feat(codex): bind compaction proxy to the LAN for phone access
+2026-09-18	69ecf1d6	rldyourmnd/fast-jev-compaction	fix: validate Jev probabilities before pruning
+2026-09-18	6a6fa2e5	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: bound concurrent Jev batches
+2026-09-18	6b36e843	rldyourmnd/fast-jev-compaction	fix: reject out-of-range keep thresholds
+2026-09-18	6c947959	8823-scholar/fast-jev-compaction	Route Cloudflare requests through AI Gateway by id
+2026-09-18	6d39bc23	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Add JevEngine context-engine plugin for Hermes (v0.2, research-driven)
+2026-09-18	6e51a969	naytewilson/fast-jev-compaction	lab: provider comparison (ObjL) — neo-lfm arm + jev fixture arm, availability evidence
+2026-09-18	6ff032b6	naytewilson/fast-jev-compaction	fix: repair automatic calibration evidence exports
+2026-09-18	70ffd9c1	naytewilson/fast-jev-compaction	test: compare four-axis provider observations
+2026-09-18	72766794	rldyourmnd/fast-jev-compaction	fix: reject ambiguous tool pairs and protect pinned calls
+2026-09-18	75a462bc	rldyourmnd/fast-jev-compaction	fix: add JevClient deadlines and caller cancellation
+2026-09-18	764cc598	yelban/fast-jev-compaction	Keep failed, non-re-runnable and edit calls by rule, and time out Jev requests
+2026-09-18	78e0c00d	ReedME/fast-jev-compaction	Keep the shared token estimate unchanged
+2026-09-18	7a433153	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	README: drop CC-plugin machinery note, readers are Hermes users
+2026-09-18	7ab409ad	0x4007/fast-jev-compaction	feat(codex): add installer test CLI for the Jev compaction proxy
+2026-09-18	7c96f5dd	naytewilson/fast-jev-compaction	test: add RED strong-holdout evidence gate sweep
+2026-09-18	7d1b17f4	naytewilson/fast-jev-compaction	test(v2): prevent mission-text target leakage
+2026-09-18	7ec114c1	0x4007/fast-jev-compaction	docs(codex): correct Luna smoke target
+2026-09-18	7ec2fdd3	s3w47m88/fast-jev-compaction	Add staged compaction indicators to the prompt status line (#1)
+2026-09-18	7fcfaa6f	8823-scholar/fast-jev-compaction	Judge long conversations in windows instead of collapsing the state
+2026-09-18	8010c333	ReedME/fast-jev-compaction	Make Bash output trimming opt-in
+2026-09-18	801f5e04	naytewilson/fast-jev-compaction	feat: add four-axis provider comparison v2
+2026-09-18	82dff5ea	naytewilson/fast-jev-compaction	docs: plan semantic retention lab phase 1
+2026-09-18	833ebca5	naytewilson/fast-jev-compaction	test: require complete replay receipt provenance
+2026-09-18	8362ba36	naytewilson/fast-jev-compaction	feat: make observation arm recovery purely mechanical
+2026-09-18	84461736	naytewilson/fast-jev-compaction	evidence(v2): A/B/C framing canary — A=0.995 (no drift), B=0.182 (isolate reproduced), C=0.406 (framing partial, below floor)
+2026-09-18	85062ca2	naytewilson/fast-jev-compaction	docs: plan provider comparison and promotion credentials
+2026-09-18	8511bb52	kinsolee/fast-jev-compaction,reliable-era/fast-jev-compaction	Tag the package for the pi gallery and declare the pi peer
+2026-09-18	8804e97f	s3w47m88/fast-jev-compaction	Queue /jevcompact for turn.complete instead of compacting in the command
+2026-09-18	8844c560	rldyourmnd/fast-jev-compaction	fix: claim the auto-compaction lock before awaiting usage
+2026-09-18	89a7ca81	naytewilson/fast-jev-compaction	docs: plan semantic retention replay wave
+2026-09-18	8a54c15d	naytewilson/fast-jev-compaction	feat: add four-axis shadow replay compiler
+2026-09-18	8b02bb44	naytewilson/fast-jev-compaction	test: add RED provider shadow replay orchestration
+2026-09-18	8b3e2f2f	naytewilson/fast-jev-compaction	test: replay matrix scoreboard invariants (RED) — false-eviction rate, rehydration, economics, ABSTAIN, fallback/latency aggregation
+2026-09-18	8b53fbaf	naytewilson/fast-jev-compaction	test: shadow replay compiles four semantic predicates
+2026-09-18	8b93ba33	naytewilson/fast-jev-compaction	fix: compile four-predicate calibration evidence
+2026-09-18	8bdaa7b1	naytewilson/fast-jev-compaction	feat(v2): add fail-closed axis discrimination analyzer
+2026-09-18	8ed5d96f	naytewilson/fast-jev-compaction	feat: derive evidence-sufficiency threshold sweep from strong holdout
+2026-09-18	900f9cbe	faheem91/fast-jev-compaction	feat: keepCallThreshold, truncateInputChars with a third Noul question, and alwaysKeepCall/alwaysKeepResult tool floors
+2026-09-18	9091c5e9	AJ-72/fast-jev-compaction	Record durable proof of whether Jev handled each compaction
+2026-09-18	9274774a	naytewilson/fast-jev-compaction	fix(v2): remove label leakage and duplicate anchor identities
+2026-09-18	92dd18be	rampshade-cloud/fast-jev-compaction	Add Vercel AI Gateway as a Jev provider
+2026-09-18	940eef4f	naytewilson/fast-jev-compaction	docs: plan provider calibration artifact registry
+2026-09-18	9643fc02	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: build public entry points before npm pack
+2026-09-18	9792498b	naytewilson/fast-jev-compaction	test: calibration compiler uses four semantic predicates
+2026-09-18	9847fd69	ReedME/fast-jev-compaction	Bump plugin version to 0.4.0 so Claude Code can auto-update
+2026-09-18	98ef2fa0	rldyourmnd/fast-jev-compaction	test: reject out-of-range Jev probabilities in the original suite
+2026-09-18	990faffd	naytewilson/fast-jev-compaction	test: expect four-predicate semantic program v2
+2026-09-18	996cb1ae	naytewilson/fast-jev-compaction	fix: bind V2 policy profile identity into calibrated receipts
+2026-09-18	9a331382	naytewilson/fast-jev-compaction	feat: add GREEN local execution profile ABI
+2026-09-18	9b17859c	naytewilson/fast-jev-compaction	docs: add semantic fabric v1 continuity handoff
+2026-09-18	9b56e5c0	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Trim package.json scripts to Hermes contour (build/typecheck/test)
+2026-09-18	9b81bd64	naytewilson/fast-jev-compaction	test: add RED autonomous calibration loop
+2026-09-18	9c4c9c4e	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Rebrand fork as hermes-jev-compaction: Hermes-first identity
+2026-09-18	9c668f81	naytewilson/fast-jev-compaction	feat: compile four-predicate semantic program v2
+2026-09-18	9d01d824	naytewilson/fast-jev-compaction	test: add RED local execution profile ABI
+2026-09-18	9d0b3ff2	rldyourmnd/fast-jev-compaction	fix: fail closed on ambiguous tool pairs
+2026-09-18	9d6ca408	naytewilson/fast-jev-compaction	lab: scenario-runner tests + ABSTAIN counted as conservative outcome
+2026-09-18	9ee782eb	naytewilson/fast-jev-compaction	docs: plan semantic fabric v1 foundation
+2026-09-18	9f39c329	naytewilson/fast-jev-compaction	test: reassemble four-axis mapped responses
+2026-09-18	9f81b848	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	JevEngine v0.3: dynamic max_tokens reservation
+2026-09-18	9f864c36	naytewilson/fast-jev-compaction	test: add RED trust-boundary hardening
+2026-09-18	9fefd68c	naytewilson/fast-jev-compaction	test: bind recovery to complete tool evidence
+2026-09-18	a09d02dd	gshost1/fast-jev-compaction	Expose baseUrl in the hook; add a localhost proxy for the Vercel AI Gateway
+2026-09-18	a1807d53	naytewilson/fast-jev-compaction	feat: replay matrix scoreboard — false-eviction rate, exact rehydration accounting, wired token economics, ABSTAIN disposition, fallback/latency aggregation
+2026-09-18	a2ddaf45	0x4007/fast-jev-compaction	docs(codex): align milestones with Luna target
+2026-09-18	a2e550c7	faheem91/fast-jev-compaction	feat(eval): JSONL transcript loader with input redaction and a real-Jev decisions report
+2026-09-18	a45e8ea7	naytewilson/fast-jev-compaction	feat: emit source-bound complete replay receipts
+2026-09-18	a6026509	kinsolee/fast-jev-compaction,reliable-era/fast-jev-compaction	Remove hardcoded 25k/30k Jev caps (unlimited by default)
+2026-09-18	a6245d61	naytewilson/fast-jev-compaction	tools: abi-battery — live JEV calibration battery (waves A-F, 2256 calls)
+2026-09-18	a738308b	naytewilson/fast-jev-compaction	tools: map global probe offsets to in-window slots in score parser
+2026-09-18	a7d834c4	naytewilson/fast-jev-compaction	feat: add provider shadow replay orchestration
+2026-09-18	a80d0308	naytewilson/fast-jev-compaction	test: add RED four-axis promotion authority chain
+2026-09-18	a8e54910	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Add Hermes Agent port: OpenAI-chat adapter, on-demand CLI, trilingual docs
+2026-09-18	aa0698fa	naytewilson/fast-jev-compaction	test(lab): RED exact System One axis A/B payload seam
+2026-09-18	ad42ab4b	naytewilson/fast-jev-compaction	test(v2): require visible unresolved positive discriminator
+2026-09-18	adf045bc	naytewilson/fast-jev-compaction	test: align non-ANE gate case with strict receipt invariants
+2026-09-18	ae11f513	naytewilson/fast-jev-compaction	feat(v2): implement deterministic axis discrimination battery
+2026-09-18	af10eb26	naytewilson/fast-jev-compaction	test: calibration artifact requires four semantic predicates
+2026-09-18	af8f8861	naytewilson/fast-jev-compaction	evidence: freeze V1 measured-local-inference subset (7/26)
+2026-09-18	afff5a6b	naytewilson/fast-jev-compaction	test: observation arm uses mechanical recovery only
+2026-09-18	b1aaeb61	naytewilson/fast-jev-compaction	feat: add pinned System One mapped execution adapter
+2026-09-18	b29ed392	rldyourmnd/fast-jev-compaction	fix: retain pending tool calls in the classifier state
+2026-09-18	b2cf2e42	naytewilson/fast-jev-compaction	test(score): cover deterministic top-k diagnostics
+2026-09-18	b3504d2b	kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	docs: align Jev request limits with the current TypeSafe models page
+2026-09-18	b3bcc812	naytewilson/fast-jev-compaction	docs: plan local execution profile ABI
+2026-09-18	b6dd17d9	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: retain pending tool calls in classifier context
+2026-09-18	b83e77fb	naytewilson/fast-jev-compaction	feat: add calibrated semantic policy replay
+2026-09-18	b8e965d4	naytewilson/fast-jev-compaction	feat: integrate autonomous calibration with trust-boundary hardening
+2026-09-18	b917bc2d	0x4007/fast-jev-compaction	docs(codex): specify compact-on-demand milestones and pin client
+2026-09-18	ba16149e	naytewilson/fast-jev-compaction	feat: remove semantic recovery question from System One adapter
+2026-09-18	ba6ec14c	Mourey/hermes-jev-compaction	fix: use native compaction lifecycle and decisions in Pi
+2026-09-18	bb48cdbc	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	fix: upgrade vitest to ^5.0.1 to resolve vite/esbuild security advisories
+2026-09-18	bbc0588f	naytewilson/fast-jev-compaction	test: require replay scoreboard accounting
+2026-09-18	bc793e4c	naytewilson/fast-jev-compaction	fix: emit valid V2 lab index exports
+2026-09-18	bd1441f7	naytewilson/fast-jev-compaction	feat(v2): parse first-slot isolate score logs
+2026-09-18	be2febdf	naytewilson/fast-jev-compaction	feat: add provider calibration artifact authority chain
+2026-09-18	beb7b875	rldyourmnd/fast-jev-compaction	fix: add deadlines and cancellation to JevClient
+2026-09-18	bec5ffcc	naytewilson/fast-jev-compaction	test: add RED automatic calibration evidence compiler
+2026-09-18	c0d66527	Sentu-Is/opencode-fast-jev-compaction	Make the opencode port faithful and drop the duplicate hook
+2026-09-18	c1eab5fd	0x4007/fast-jev-compaction	fix(codex): rewrite proxy same-origin Origin for gateway local trust
+2026-09-18	c23d2431	naytewilson/fast-jev-compaction	feat: bind four-axis observation ABI identity
+2026-09-18	c27da6f2	naytewilson/fast-jev-compaction	feat: add four-axis semantic sensor ABI with mechanical recovery
+2026-09-18	c2f778dc	naytewilson/fast-jev-compaction	feat: add GREEN autonomous calibration loop
+2026-09-18	c40e0085	s3w47m88/fast-jev-compaction	Merge PR #20 (/jevcompact on-demand command) and sync version to 0.4.0
+2026-09-18	c6cc3a47	naytewilson/fast-jev-compaction	docs: define ANVIL SIEVE semantic retention v0 lab
+2026-09-18	c722144b	naytewilson/fast-jev-compaction	test: add RED semantic policy engine and calibrated receipts
+2026-09-18	c950289c	naytewilson/fast-jev-compaction	feat: expand replay traps into realistic long fixtures
+2026-09-18	c959c836	angrysky56/fast-jev-compaction-or	feat: support Hermes plugin contract with secret scoping, deepcopy isolation, and registration
+2026-09-18	c9d93955	Sentu-Is/opencode-fast-jev-compaction	Add opencode plugin build, install, and verify scripts without embedded secrets
+2026-09-18	c9eec6b9	rldyourmnd/fast-jev-compaction	fix: pass explicit compaction instructions to Jev
+2026-09-18	ca8aa249	naytewilson/fast-jev-compaction	test: add RED degraded-evidence trial
+2026-09-18	cab044bb	naytewilson/fast-jev-compaction	test(v2): preserve frozen discrimination decision arrays
+2026-09-18	cb054484	naytewilson/fast-jev-compaction	fix(v2): equalize FCN mission wording across target classes
+2026-09-18	cb2f2ef0	naytewilson/fast-jev-compaction	feat: make mechanical recovery authority issuer-bound
+2026-09-18	cc020b31	aradox/jev-relay,kinsolee/fast-jev-compaction,rldyourmnd/fast-jev-compaction	fix: pass explicit compaction instructions to Jev
+2026-09-18	cd395e9c	naytewilson/fast-jev-compaction	feat: add provider comparison and promotion-issued authority
+2026-09-18	ce33f141	naytewilson/fast-jev-compaction	feat: remove recoverable from semantic label authority
+2026-09-18	ce980995	naytewilson/fast-jev-compaction	docs: keep promotion authority separate from lane epistemic masks
+2026-09-18	cec1eccd	naytewilson/fast-jev-compaction	lab: campaign corpus, noul file-provider bridge, Neo campaign tooling
+2026-09-18	d245e1a3	naytewilson/fast-jev-compaction	fix: preflight hard roots before semantic observation
+2026-09-18	d2e0b186	Sentu-Is/opencode-fast-jev-compaction	Add an opencode plugin and a config-file-driven demo
+2026-09-18	d3cfc4e5	naytewilson/fast-jev-compaction	evidence(v2): axis-isolate L6 full-run artifacts, run jev_v2_axis_isolate_20260918T162942Z
+2026-09-18	d5102188	AJ-72/fast-jev-compaction	Stop treating $ as a value: no binding, passing or aliasing
+2026-09-18	d564fad2	rampshade-cloud/fast-jev-compaction	README: document install, configuration and provider switching
+2026-09-18	d68f1636	naytewilson/fast-jev-compaction	fix: bind source byte metric to pristine encoding
+2026-09-18	d6e76045	rldyourmnd/fast-jev-compaction	fix: bound concurrent Jev batches
+2026-09-18	d77dcd77	naytewilson/fast-jev-compaction	test: define pinned System One mapped adapter
+2026-09-18	d7e58d14	naytewilson/fast-jev-compaction	feat: extend four-axis ABI v2 through shadow replay and calibration
+2026-09-18	d7f80703	naytewilson/fast-jev-compaction	docs: bind comparison calibration namespace to full provider profile
+2026-09-18	d9c06e82	rldyourmnd/fast-jev-compaction	fix: acquire the auto-compaction guard before awaiting usage
+2026-09-18	d9d2e847	naytewilson/fast-jev-compaction	test: add RED four-axis shadow replay compiler
+2026-09-18	d9d676f7	naytewilson/fast-jev-compaction	feat(v2): tokenize one-answer-slot isolate rows
+2026-09-18	d9fadf71	naytewilson/fast-jev-compaction	feat: bind semantic ABI v2 identity
+2026-09-18	da0ef39d	naytewilson/fast-jev-compaction	feat: expand replay scoreboard accounting
+2026-09-18	da89523a	naytewilson/fast-jev-compaction	test: allow negative byte savings in replay scoreboard
+2026-09-18	db07826e	hyofeng/fast-jev-compaction	Give both Jev questions true/false criteria
+2026-09-18	db3a6b34	naytewilson/fast-jev-compaction	test: add RED empirical semantic ABI v2
+2026-09-18	db4eaf1c	naytewilson/fast-jev-compaction	test: add RED provider comparison and promotion credentials
+2026-09-18	dbce7291	naytewilson/fast-jev-compaction	feat: add semantic retention replay laboratory
+2026-09-18	dc2aa141	angrysky56/fast-jev-compaction-or	feat: add Hermes integration and Jev context skill while switching default compaction backend to OpenRouter
+2026-09-18	dc587cba	kinsolee/fast-jev-compaction,reliable-era/fast-jev-compaction	Add a pi extension that takes over compaction with Jev decisions
+2026-09-18	ddf00829	naytewilson/fast-jev-compaction	test: expect mapped request v1
+2026-09-18	de4d7d40	0x4007/fast-jev-compaction	test(codex): add mock Responses server matrix
+2026-09-18	dec0c466	naytewilson/fast-jev-compaction	tools: measured-wave driver (parse->fault->drift->compare->receipt)
+2026-09-18	decfe858	naytewilson/fast-jev-compaction	ci: verify semantic fabric v1 branch
+2026-09-18	df5eb8b2	angelo-swe/fast-jev-compaction	Add a Vercel AI Gateway provider so Jev runs without a TypeSafe key
+2026-09-18	e0b0bf05	naytewilson/fast-jev-compaction	test: add RED V2 recovery authority freshness gates
+2026-09-18	e1f444fb	naytewilson/fast-jev-compaction	lab: overhead bench (ObjK partial) + hardware receipt generator (ObjD machinery)
+2026-09-18	e43844a3	naytewilson/fast-jev-compaction	feat: add four-axis calibration artifact pipeline
+2026-09-18	e4641a94	8823-scholar/fast-jev-compaction	Bump plugin version to 0.3.1
+2026-09-18	e5805180	rldyourmnd/fast-jev-compaction	fix: build public entry points before npm pack
+2026-09-18	e592b730	rldyourmnd/fast-jev-compaction	docs: add the Grok 4.6 validation and contribution handoff
+2026-09-18	e6d1a3d1	naytewilson/fast-jev-compaction	feat(v2): build first-slot axis isolate campaign
+2026-09-18	e6f55e76	naytewilson/fast-jev-compaction	ci: verify native causal-stepper diagnostics
+2026-09-18	e73708ee	naytewilson/fast-jev-compaction	feat: compile calibration promotion evidence from replay artifacts
+2026-09-18	e77d4575	naytewilson/fast-jev-compaction	fix: repair calibration artifact exports
+2026-09-18	e86e4b6a	naytewilson/fast-jev-compaction	feat(v2): add source-bound axis battery manifest builder
+2026-09-18	e90c4416	naytewilson/fast-jev-compaction	test(v2): RED axis discrimination battery contract
+2026-09-18	e9b6dd85	naytewilson/fast-jev-compaction	feat(lab): share exact System One payload construction for axis A/B
+2026-09-18	ea1f62ad	AJ-72/fast-jev-compaction	Spell $.fs as call-site invocations, not a passed value
+2026-09-18	eacaab9f	s3w47m88/fast-jev-compaction	Bump to 0.4.1 for the /jevcompact turn.complete fix
+2026-09-18	eb1e7cf1	kinsolee/fast-jev-compaction	Add optional Vercel AI Gateway transport for Jev requests
+2026-09-18	eb578bff	naytewilson/fast-jev-compaction	docs: plan automatic calibration evidence compiler
+2026-09-18	ec941e51	naytewilson/fast-jev-compaction	test: require exact synthetic egress grants
+2026-09-18	ee1602d3	AJ-72/fast-jev-compaction	Rename to fast-jev-audit so it installs beside the original
+2026-09-18	ee576d39	rldyourmnd/fast-jev-compaction	fix: reject out-of-range keep thresholds
+2026-09-18	ef379adf	naytewilson/fast-jev-compaction	test: add RED V2 policy profile and calibrated receipt conversion
+2026-09-18	efa1fefd	naytewilson/fast-jev-compaction	test: system one asks four semantic questions
+2026-09-18	efd01d17	8823-scholar/fast-jev-compaction	Unwrap the nested result envelope of Cloudflare /ai/run
+2026-09-18	efeb9f41	faheem91/fast-jev-compaction	feat: supersession decided in code (later edit, identical rerun), truncateTailChars, AskUserQuestion result floor
+2026-09-18	f067d056	naytewilson/fast-jev-compaction	docs: plan autonomous calibration loop
+2026-09-18	f2187b3f	rldyourmnd/fast-jev-compaction	fix: reserve question capacity before fitting state
+2026-09-18	f262a55f	ReedME/fast-jev-compaction	Align the fork with Open Source Guides and fix Gateway docs
+2026-09-18	f3006dcc	0x4007/fast-jev-compaction	feat(codex): adapt Jev compaction through a local Responses proxy
+2026-09-18	f361ded5	naytewilson/fast-jev-compaction	test: require observation replay receipts
+2026-09-18	f3b04e6a	naytewilson/fast-jev-compaction	test(v2): cover first-slot isolate diagnosis and tools
+2026-09-18	f5696ac7	naytewilson/fast-jev-compaction	chore(v2): export axis isolate diagnostic
+2026-09-18	f61356cf	yelban/fast-jev-compaction	Add an offline replay that counts how often dropped tool results are used again
+2026-09-18	f7ecbda0	naytewilson/fast-jev-compaction	test: use canonical calibration source digests
+2026-09-18	f80a0433	faheem91/fast-jev-compaction	test: batching budget follows the larger criteria questions
+2026-09-18	f86cf1ea	naytewilson/fast-jev-compaction	tools: score-resume.mjs — reduced-manifest generator for crash recovery
+2026-09-18	fafddae1	s3w47m88/fast-jev-compaction	Bump to 0.4.3 so the durable staged-summary fix ships (#4)
+2026-09-18	fcac9b2f	naytewilson/fast-jev-compaction	docs: plan semantic fabric execution plane
+2026-09-18	fdd81940	5seg/fast-jev-compaction	feat: add Command Code mod with TypeSafe Jev transport
+2026-09-19	03ea81f3	0x4007/fast-jev-compaction	feat(codex): add the alternative-route live Luna acceptance runner
+2026-09-19	0794a031	asphoa/fast-jev-compaction	Replace live compaction integration with explicit evidence-aware review
+2026-09-19	0ba7dc4d	0x4007/fast-jev-compaction	docs(codex): state the exact binary-to-evidence mapping
+2026-09-19	14a97f27	8823-scholar/fast-jev-compaction	Protect only the newest small calls so later compactions still cut
+2026-09-19	14f5ff75	0x4007/fast-jev-compaction	docs(codex): record final verified state and the external Luna blocker
+2026-09-19	1b86cfb3	kjon-life/fast-jev-compaction	Add offline transcript CLI and ferment F-001.
+2026-09-19	24d329f9	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Add GitHub issue templates + CONTRIBUTING.md
+2026-09-19	25208a96	waseigo/needle3-compaction	README: make the main narrative Needle 3-focused
+2026-09-19	27d4c62a	yhsung/fast-jev-compaction	Add opencode plugin (Jev-guided messages.transform + compacting hooks)
+2026-09-19	2af32b76	imadcat/fast-jev-compaction	Add omp extension for verbatim Jev compaction
+2026-09-19	2be1e80e	0x4007/fast-jev-compaction	fix(codex): keep Deno acceptance harnesses out of the vitest glob
+2026-09-19	2bf5e688	0x4007/fast-jev-compaction	chore(codex): advance vendor/codex pin to the accepted fork tip
+2026-09-19	2f0ae724	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	JevEngine v0.3.1: full live-config attribute surface
+2026-09-19	30f39e6d	0x4007/fast-jev-compaction	docs(codex): record the live wire proof of explicit reasoning none
+2026-09-19	35c77821	0x4007/fast-jev-compaction	chore(codex): advance vendor/codex pin to the third resume fix
+2026-09-19	35fb182e	8823-scholar/fast-jev-compaction	Nudge the main loop to hand settled plans to a subagent
+2026-09-19	36f2a18e	luizgasparetto/fast-jev-compaction	Measure the "after" on the first request following a compaction
+2026-09-19	471f81be	luizgasparetto/fast-jev-compaction	Rank-based call dropping, measured savings with /fast-jev, interactive installer
+2026-09-19	484d03a9	0x4007/fast-jev-compaction	docs(codex): record the live funded-model end-to-end run
+2026-09-19	51ad4596	8823-scholar/fast-jev-compaction	Move the delegate nudge into its own plugin, jev-delegate
+2026-09-19	5236d8b2	8823-scholar/fast-jev-compaction	Bump plugin version to 0.5.0
+2026-09-19	524aafb1	0x4007/fast-jev-compaction	docs(codex): record the live projection limitation
+2026-09-19	556355e3	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	test: _config_context_length is optional (graceful getattr in live-config)
+2026-09-19	57375015	thp-ventures/fast-jev-compaction	Package improved engine as a portable Codex export-compaction skill
+2026-09-19	594061f8	waseigo/needle3-compaction	Rename package to needle3-compaction
+2026-09-19	59b1496d	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Add threshold calibration analysis (4 models, 5 fixtures × 5 repeats)
+2026-09-19	6ac50d3a	0x4007/fast-jev-compaction	docs(codex): correct stale section headings after the alternative-route PASS
+2026-09-19	6eb1ab8f	0x4007/fast-jev-compaction	chore(codex): advance vendor/codex pin to the epoch-restore fix
+2026-09-19	74ac2af0	waseigo/needle3-compaction	Add useConfidence flag to skip the confidence head (~3x faster)
+2026-09-19	76919fa7	0x4007/fast-jev-compaction	docs(codex): record the vitest regression and its fix
+2026-09-19	8c191de6	0x4007/fast-jev-compaction	docs(codex): record the pre-existing unrelated PTY timing failure
+2026-09-19	8d21fbc9	0x4007/fast-jev-compaction	docs(codex): prove the failing PTY test is pre-existing
+2026-09-19	8f277daa	0x4007/fast-jev-compaction	chore(codex): advance vendor/codex pin to the usage-restore fix
+2026-09-19	913900e4	asphoa/fast-jev-compaction	Document conservative live review results on synthetic copies
+2026-09-19	92e90745	successamp/fast-jev-compaction	Route Jev through OpenRouter's decisions endpoint
+2026-09-19	943fbe50	0x4007/fast-jev-compaction	docs(codex): record final verification on the frozen head
+2026-09-19	97ecfa96	rampshade-cloud/fast-jev-compaction	Add the tools used to measure compaction quality
+2026-09-19	9ba10901	0x4007/fast-jev-compaction	fix(codex): bound the live Luna runner so a stall is a FAIL
+2026-09-19	aca06238	tylerbuilds/fast-jev-compaction-codex	Add Cloudflare-backed Jev workflows
+2026-09-19	acf8ef19	0x4007/fast-jev-compaction	test(codex): add pinned-client harness, Real-Luna guard, and implementation record
+2026-09-19	af0bdf82	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	README: credit @MaximkaE for the v0.3.2 bug report
+2026-09-19	afbdb1c2	8823-scholar/fast-jev-compaction	Retry Jev requests on 5xx, 429 and transport errors
+2026-09-19	b2b03ad4	8823-scholar/fast-jev-compaction	Show Jev how outputs start and never remove small calls
+2026-09-19	b8bf70ab	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	JevEngine v0.3.1: host live-config contract surface
+2026-09-19	bbf0159a	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	JevEngine v0.3.3: index-safe compress (preserve list length)
+2026-09-19	bc1d42c7	0x4007/fast-jev-compaction	docs(codex): refresh the final verification table to the shipped revision
+2026-09-19	bc9a251f	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	v0.3.2: fix three issues from external user review (@MaximkaE)
+2026-09-19	c836ba0f	0x4007/fast-jev-compaction	docs(codex): add the completion audit against the corrected goal
+2026-09-19	c9170414	waseigo/needle3-compaction	Add Cactus Needle 3 on-device compaction (no API key)
+2026-09-19	cccc8a44	8823-scholar/fast-jev-compaction	jev-delegate: log the model every subagent starts on
+2026-09-19	d907826d	tylerbuilds/fast-jev-compaction-codex	Add Codex plugin surface for Jev compaction
+2026-09-19	d983083d	thp-ventures/fast-jev-compaction	Protect critical and non-replayable tool results during compaction
+2026-09-19	de257f49	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	doc: note upstream live-config apply bug (#115572) in module docstring
+2026-09-19	e01dc984	waseigo/needle3-compaction	pi: run Needle 3 on the fast path (useConfidence: false, maxStateTokens 4000)
+2026-09-19	e0c4b713	luizgasparetto/fast-jev-compaction	examples/session.ts: dry-run the compaction over a real Claude Code transcript
+2026-09-19	e1961806	waseigo/needle3-compaction	Remove Jev/TypeSafe path; Needle 3 only
+2026-09-19	f41d5c8e	0x4007/fast-jev-compaction	docs(codex): disclose the two M3 deviations
+2026-09-19	f5cc605a	VelvetLabs-BluePaper/fast-jev-compaction	feat(hook): baseUrl configurable (plugin option o FAST_JEV_BASE_URL) para enrutar Jev por el gateway propio
+2026-09-19	f8a1cfe9	aleksvega/fast-jev-compaction	Add OpenRouter wiring (TYPESAFE_BASE_URL) + cli tools: jev-compact, jev-gate
+2026-09-19	fbede9ff	0x4007/fast-jev-compaction	docs(codex): make the final verification section revision-neutral
+2026-09-19	fc90f976	luizgasparetto/fast-jev-compaction	One-command install, apiKey-only userConfig, skip instead of summarizing on plugin trigger
+2026-09-19	ff767c91	0x4007/fast-jev-compaction	docs(codex): add the inference-model compliance audit
+2026-09-20	006501ac	UmutEmreOnder/fast-jev-compaction	Add Vercel AI Gateway as a Jev provider
+2026-09-20	01b7a0da	thp-ventures/fast-jev-compaction	Clarify hook trust uses Codex CLI
+2026-09-20	09f13d0a	thp-ventures/fast-jev-compaction	Add automatic Codex Jev checkpoints
+2026-09-20	0d7dcf2a	nathanfhh/fast-jev-compaction	Broadcast each compaction's Jev decisions to a live loopback viewer
+2026-09-20	15023e18	orangewk/fast-jev-compaction	Attach the removed-calls note to the turn's narration message
+2026-09-20	1883288d	artyomx33/fast-jev-compaction	Add guarded evidence compaction and monthly upstream monitoring (#1)
+2026-09-20	1a60fdd6	8823-scholar/fast-jev-compaction	Count dropped thinking rows in the fallback decision
+2026-09-20	1e47a977	rampshade-cloud/fast-jev-compaction	fix: auto-compaction never fired because percent was treated as 0
+2026-09-20	2551005d	king-kloy/fast-jev-compaction	docs: describe the adapter contract for future non-Claude-Code harnesses
+2026-09-20	27e843f0	UmutEmreOnder/fast-jev-compaction	Name env variables literally in the hook
+2026-09-20	29fd89cc	DM010727/jev-claudecode-ssy	fix: parse macOS settings as JSON
+2026-09-20	2a335207	Barba2k2/fast-jev-compaction	feat(request): route Jev calls to the OpenRouter decisions endpoint
+2026-09-20	31e38ae0	thp-ventures/fast-jev-compaction	Support background checkpoints on older Codex
+2026-09-20	32867e9a	Barba2k2/fast-jev-compaction	feat(hooks): read the provider option and its environment key
+2026-09-20	33ab9eb2	hyofeng/fast-jev-compaction	Gate the tool call separately from its result
+2026-09-20	35982047	orangewk/fast-jev-compaction	Name the removed calls in the note, and leave one boundary notice per round
+2026-09-20	401f0974	orangewk/fast-jev-compaction	Cut host notices under the user role to a head, by rule
+2026-09-20	41fe3b6e	namhq1989/fast-jev-compaction	fix: rename marketplace to fast-jev-openrouter
+2026-09-20	42f390ad	DM010727/jev-claudecode-ssy	fix: harden piped macOS installer and test complete shell flow
+2026-09-20	45283760	orangewk/fast-jev-compaction	Treat a result an earlier round already cut as cut, not as a small result
+2026-09-20	459202dd	DM010727/jev-claudecode-ssy	fix: always prompt for key and support macOS install
+2026-09-20	45ffde7c	kargnas/fast-jev-compaction	fix: 비표준 도구 ID 재구성 정규화
+2026-09-20	4d8b7bcf	Barba2k2/fast-jev-compaction	feat(client): select the Jev provider and its API key
+2026-09-20	4db3b147	nathanfhh/fast-jev-compaction	Find the viewer a free port instead of insisting on 4317
+2026-09-20	52912e21	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: usage envelope (litshing) + credits for community contributions
+2026-09-20	588c7d57	Barba2k2/fast-jev-compaction	test: cover the OpenRouter provider wiring
+2026-09-20	5b595a49	namhq1989/fast-jev-compaction	feat: call Jev through OpenRouter's Decisions API
+2026-09-20	601706b3	orangewk/fast-jev-compaction	Note removed tool calls on a turn whose narration survives
+2026-09-20	65bb9c0a	DM010727/jev-claudecode-ssy	feat: show Jev compaction usage and balance report
+2026-09-20	6762a191	Barba2k2/fast-jev-compaction	docs: document the OpenRouter provider option
+2026-09-20	69949e2f	8823-scholar/fast-jev-compaction	Drop old thinking rows and log the real context size after compaction
+2026-09-20	72a44f36	orangewk/fast-jev-compaction	hooks: give verdict's window argument a name the host loader accepts
+2026-09-20	73ae1dd4	DM010727/jev-claudecode-ssy	fix: make Jev function hook loadable
+2026-09-20	7a8fd4b1	artyomx33/fast-jev-compaction	Add Codex Jev evidence carry-over around native compaction (#2)
+2026-09-20	7aaac6c1	rxa3c/fast-jev-compaction	Track built JavaScript artifacts for Git-installed hooks
+2026-09-20	7dfce42e	aleksvega/fast-jev-compaction	Add hermes-compact: OpenAI-chat adapter (ported from deadczarvc, MIT); npm 0.2.0
+2026-09-20	81862978	rxa3c/fast-jev-compaction	feat: add Codex-native compaction adapter
+2026-09-20	89f6b4a3	DM010727/jev-claudecode-ssy	fix: brace macOS installer variables
+2026-09-20	9642c4cb	aleksvega/fast-jev-compaction	README: badges for npm/fork/MIT
+2026-09-20	9b334d6a	orangewk/fast-jev-compaction	Leave host-written user text out of the default goal
+2026-09-20	a177d7fd	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	JEV-A00: golden contract corpus (14 cases covering JEV-I01..I10)
+2026-09-20	a7cb8f94	FlavioZanoni/fast-jev-compaction	Add OpenCode 1 and 2 plugin adapters, zero-config Jev via OpenCode Zen, and an installer
+2026-09-20	a93e544d	hyofeng/fast-jev-compaction	Read the API key from ~/.config/typesafe/env as a last resort
+2026-09-20	ac426ed1	aleksvega/fast-jev-compaction	README: clarify TypeSafe key is upstream-only; pin typesafe/jev-1.13:latest
+2026-09-20	b10641fa	DM010727/jev-claudecode-ssy	fix: allow Jev requests during compact
+2026-09-20	b17793d6	Dzeiberg/fast-jev-compaction	Add promptBeforeCompact: confirm before auto-triggering compaction
+2026-09-20	b27478a0	nathanfhh/fast-jev-compaction	Point the install docs at this fork, and retire the viewer reliably
+2026-09-20	beedd2b0	DM010727/jev-claudecode-ssy	fix: prompt securely for Shengsuanyun API key
+2026-09-20	c3f1b825	DM010727/jev-claudecode-ssy	fix: make loaded hook version observable
+2026-09-20	c84e40c0	waseigo/needle3-compaction	docs: abandon needle3-compaction; fails 60s@200k bar
+2026-09-20	cd112270	waseigo/needle3-compaction	feat: native x64 Needle 3 backend with WASM autodetection
+2026-09-20	cf6ce373	DM010727/jev-claudecode-ssy	docs: pin macOS command to verified installer
+2026-09-20	d76750a3	rxa3c/fast-jev-compaction	Rename plugin to fast-jev-compaction
+2026-09-20	d85732ea	DM010727/jev-claudecode-ssy	docs: rewrite installation and adapter guide
+2026-09-20	d99a3010	rxa3c/fast-jev-compaction	Add live SwiftUI viewer for Codex hook traces
+2026-09-20	e1bccc72	tillpd/fast-jev-compaction	Add opt-in SQLite graph memory with exact evidence archive
+2026-09-20	ef8e5a13	DM010727/jev-claudecode-ssy	docs: clarify function hook inventory
+2026-09-20	f4a245ab	orangewk/fast-jev-compaction	Judge a compaction by three verdicts instead of the reduction ratio
+2026-09-20	f6bdaff4	DM010727/jev-claudecode-ssy	feat: add one-command Shengsuanyun Jev setup
+2026-09-20	f6c8c4b5	DM010727/jev-claudecode-ssy	feat: add Jev parallel PR review skill
+2026-09-20	fa75a51b	waseigo/needle3-compaction	fix: size Needle 3 batches to its 8192 context ceiling
+2026-09-21	081fcb5d	lzdFeiFei/fast-jev-compaction	Simplify compression page and align transcript comparisons
+2026-09-21	0c83f036	lzdFeiFei/fast-jev-compaction	Organize validation around experiment summary and per-question answers
+2026-09-21	0ebcb4fc	scaredos/fast-laya-compaction	Update README.md
+2026-09-21	114ca49a	tillpd/fast-jev-compaction	Integrate Claude SQLite archival and add before-after benchmarks
+2026-09-21	12f8a15b	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	fix(history): preserve receipts deeper than the truncation head in _apply
+2026-09-21	138a983d	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: resolve security advisory, lift do-not-use, add ADR-001 primary bounded-curation
+2026-09-21	16833c82	scaredos/fast-laya-compaction	improve laya compaction
+2026-09-21	25ddcd58	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	chore: stop tracking bytecode
+2026-09-21	2f203d41	kargnas/fast-jev-compaction	Cut host notices under the user role to a head, by rule
+2026-09-21	35a50c09	lotar/fast-jev-compaction	plugin 0.3.1
+2026-09-21	36a05b0f	lzdFeiFei/fast-jev-compaction	Move verification action below content comparison
+2026-09-21	3cc10576	scaredos/fast-laya-compaction	Update README.md
+2026-09-21	401fcc3a	king-kloy/fast-jev-compaction	point marketplace manifest at the fork
+2026-09-21	47d34cdb	aleksvega/fast-jev-compaction	feat: jev-find — natural-language file search via Jev walker ensemble (blink pattern), npm 0.4.0
+2026-09-21	499e49a4	lzdFeiFei/fast-jev-compaction	Remove duplicate sample title from preview
+2026-09-21	4a17de4d	lzdFeiFei/fast-jev-compaction	Remove batch evaluation page and dedicated implementation
+2026-09-21	4a55bef6	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	fix(budget): enforce cap without max_tokens, remove unenforced target_ratio
+2026-09-21	4cf9b9bc	proboscis/fast-jev-compaction	A rejected cold compaction leaves the state cold so prompt.submit retries before the first model call (0.4.3)
+2026-09-21	511ecc9e	proboscis/fast-jev-compaction	A cold pruning that removes too little skips without asking the session for its fill (0.4.6)
+2026-09-21	5706e380	kjmagnan1s/fast-jev-compaction	Prune only: never hand the main conversation to the built-in summary
+2026-09-21	577c1db1	grahamfarrar/fast-jev-compaction	Restore upstream package-lock.json
+2026-09-21	5b157c0a	rxa3c/fast-jev-compaction	Declare Codex lifecycle hooks in plugin manifest
+2026-09-21	5bf138cd	kargnas/fast-jev-compaction	Treat a result an earlier round already cut as cut, not as a small result
+2026-09-21	5dce7958	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: structured lifecycle events in engine status (attempt/committed/preserve)
+2026-09-21	67258e73	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: expose dropped-call recovery records in engine status
+2026-09-21	69c43a42	proboscis/fast-jev-compaction	apiKeyFile: read the TypeSafe key from a mounted secret file (0.4.5)
+2026-09-21	6fa99b4a	rxa3c/fast-jev-compaction	Fix plugin hook discovery and preserve configured API keys
+2026-09-21	73236b27	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: fix test counts (34/34 pytest) + document PYTHONPATH requirement for engine tests
+2026-09-21	76800678	proboscis/fast-jev-compaction	/compact fast-jev-if-cold: prune only when the plugin's own state says the cache is cold (0.4.4)
+2026-09-21	85bb9ad7	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	fix: enforce Jev egress and credential boundaries
+2026-09-21	887bdc76	kargnas/fast-jev-compaction	Leave host-written user text out of the default goal
+2026-09-21	9223d6ec	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction,kargnas/fast-jev-compaction	Drop empty assistant messages after compaction
+2026-09-21	95713104	kargnas/fast-jev-compaction	Judge a compaction by three verdicts instead of the reduction ratio
+2026-09-21	9a998595	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: publish audit admission
+2026-09-21	9d97ecd5	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	v0.3.3: P0-3/P0-4/P0-5 fixes + full test suite (34/34 x3)
+2026-09-21	a43a667b	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction,kargnas/fast-jev-compaction	Fix empty assistant filtering
+2026-09-21	a6f1c0f9	proboscis/fast-jev-compaction	Cold-start compaction: compact when the prompt cache will miss anyway; report state-dir write failures once
+2026-09-21	a7eae7d1	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Add dropCalls option: stub a no-longer-needed call instead of deleting it
+2026-09-21	a839c1c4	proboscis/fast-jev-compaction	Retry a cold compaction the engine rejected before the first turn (0.4.2)
+2026-09-21	a94007de	grahamfarrar/fast-jev-compaction	Add dropCalls option: stub a no-longer-needed call instead of deleting it
+2026-09-21	aca4468d	lzdFeiFei/fast-jev-compaction	Add Chinese Gradio lab with cached scoring and evidence evaluation
+2026-09-21	acb3ff28	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	test: wire golden corpus, fix junk-input fail-open, remove stale target_ratio refs
+2026-09-21	b2da1daa	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: reframe threshold claims to match evidence scope, remove stale #115572 caveat
+2026-09-21	bc8b9ad8	rxa3c/fast-jev-compaction	Simplify compaction hook implementation
+2026-09-21	bd827680	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	chore: ignore __pycache__
+2026-09-21	c2f8023f	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Restore upstream package-lock.json
+2026-09-21	c54d5f24	mevech/fast-jev-compaction	feat: baseUrl option for self-hosted System One endpoints
+2026-09-21	cee135ea	lzdFeiFei/fast-jev-compaction	Add local browser demo for live Jev compaction
+2026-09-21	d53e40c1	aleksvega/fast-jev-compaction	feat: jev-qa — fast two-stage QA scanner (syntax + Jev semantic), npm 0.3.0
+2026-09-21	d7ce41d7	orangewk/fast-jev-compaction	Drop empty assistant messages after compaction
+2026-09-21	d98749f0	rxa3c/fast-jev-compaction	Preserve fallback reasons and parse freeform tool inputs
+2026-09-21	e75bf0db	orangewk/fast-jev-compaction	Shrink the removed-calls note to a count mark; explain it once in the boundary
+2026-09-21	e8ff78a3	tylerbuilds/fast-jev-compaction-codex	Switch Codex JEV plugin to TypeSafe
+2026-09-21	ea3e049f	lotar/fast-jev-compaction	hook: read the OpenRouter key on an OpenRouter endpoint
+2026-09-21	ea437d55	lzdFeiFei/fast-jev-compaction	Preview selected transcript before starting compression
+2026-09-21	edd2c4bc	tylerbuilds/fast-jev-compaction-codex	Update JEV skills for TypeSafe provider
+2026-09-21	f328aabf	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	chore: v0.4.0 packaging — bin field, hermes-plugin in files, doc counts
+2026-09-21	f39b7159	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	fix: preserve native Hermes records in adapter and CLI output
+2026-09-21	f4003a32	proboscis/fast-jev-compaction	Fix hooks module load: the loader rejects $.ui read as a value; call $.ui.log directly (0.4.1)
+2026-09-21	f4db8f1b	scaredos/fast-laya-compaction	Replace Jev with a local Laya judge and per-call state
+2026-09-21	f8a39194	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	fix: isolate engine policy and snapshot session settings
+2026-09-22	0299e74e	VelvetLabs-BluePaper/fast-jev-compaction	fix(hook): tope de 4s en jevAsker.ask (fail-open) (#2)
+2026-09-22	0938ab68	proboscis/fast-jev-compaction	残す量に上限を置き、効き目が足りない圧縮は撃たない(0.5.0)
+2026-09-22	1db16fc6	toaruR/fast-jev-compaction-with-reflex	reflex: replace TypeSafe Jev API with local reflex-serve
+2026-09-22	1df6dd9b	toaruR/fast-jev-compaction-with-reflex	hook: 実行ログの永続化と仕様書の同期
+2026-09-22	3414fcdf	reapzyau/fast-laya-compaction	Release 0.4.1
+2026-09-22	533f7ea0	denisded/claude-compact-openrouter	Serve Jev through OpenRouter and rename to claude-compact-openrouter
+2026-09-22	53488d81	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	fix(state): charge dense runs (hex, UUIDs, base64) ~3 chars per token in estimateTokens
+2026-09-22	6a01757c	proboscis/fast-jev-compaction	Jev に聞かずに消せる 3 種の本文を消す(0.6.0)
+2026-09-22	6c788f8d	reapzyau/fast-laya-compaction	Port from TypeSafe Jev to the open-weights Laya model
+2026-09-22	76c1e041	Ascurse/fast-jev-compaction	Split /compact and /jev-compact
+2026-09-22	846fb6b0	VelvetLabs-BluePaper/fast-jev-compaction	test(hook): jevAsker falla abierto a los 4s si Jev no responde
+2026-09-22	97355691	toaruR/fast-jev-compaction-with-reflex	state: add bounded head/tail previews for candidate tool results
+2026-09-22	a01f2d62	Uhbif2/fast-jev-compaction	0.3.0-local.13: compact inline tool outcomes
+2026-09-22	a2951947	reapzyau/fast-laya-compaction	Default to laya-typed-decisions with criteria-framed questions, add bench
+2026-09-22	a48cf712	ikeikeikeda66/fast-jev-compaction	feat: Add local open-source decision engine (Laya) support
+2026-09-22	abe039b8	Uhbif2/fast-jev-compaction	Исходное состояние 0.3.0-local.7 после переноса из <previous folder>
+2026-09-22	acf5c245	lzdFeiFei/fast-jev-compaction	Document the context compression demo in a short Chinese guide
+2026-09-22	affc462d	Uhbif2/fast-jev-compaction	0.3.0-local.11: bounded full-coverage compaction and reliable transport
+2026-09-22	bfeec16a	Uhbif2/fast-jev-compaction	0.3.0-local.10: выключатель встроенного саммари Claude, резерв под evaluating
+2026-09-22	c27dedb8	Uhbif2/fast-jev-compaction	0.3.0-local.12: fix compact marker and transcript branch replay
+2026-09-22	cee8da4f	ikeikeikeda66/fast-jev-compaction	docs: Add note about local Hermes Crow 1934 port integration and result report
+2026-09-22	d6e32144	denisded/claude-compact-openrouter	Add /jev-settings and /jev-set plugin commands backed by scripts/jev-config.mjs
+2026-09-22	e21513b1	denisded/claude-compact-openrouter	Add /jev: show the compaction settings and change them in-session
+2026-09-22	f6c5aab5	Uhbif2/fast-jev-compaction	0.3.0-local.9: Jev-компакцию видно по ходу, планирование линейное, ключ не из settings.json
+2026-09-22	f9829e98	denisded/claude-compact-openrouter	Add a provider switch between OpenRouter and TypeSafe's own API
+2026-09-22	fe4caadc	Uhbif2/fast-jev-compaction	0.3.0-local.8: автокомпакция после закрытия хода; компакция никогда не уходит в саммари Claude
+2026-09-23	01a8cfd8	mdeasis27/fast-jev-compaction	chore: bump plugin.json version to 0.3.1
+2026-09-23	04575d5e	avawd/fast-jev-compaction	fix: treat a fork reply without string text as unparseable
+2026-09-23	08311a28	avawd/fast-jev-compaction	docs: list every engine call the hook makes and note fork billing (G4)
+2026-09-23	0c685578	avawd/fast-jev-compaction	feat: add deterministic staleness rules
+2026-09-23	12efc9cd	socialadsmentor/fast-jev-compaction	Redact secrets from the Jev request; strip handles so compaction survives --resume
+2026-09-23	174563f3	artyomx33/fast-jev-compaction	fix(compact): never split a surrogate pair when truncating — Jev rejected every request with 400 invalid Unicode
+2026-09-23	1acfc54a	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: add pre-conversion seam (_pre_compress) via official plugin API
+2026-09-23	1deb2b8c	avawd/fast-jev-compaction	feat: bound the Claude fork with an injected timeout
+2026-09-23	2403eb1e	kargnas/fast-jev-compaction	fix: 사용자 메시지 원문 보존
+2026-09-23	348d53f3	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	redact: fix quadratic ASSIGNMENT regex; add URL-credential and base64 rules
+2026-09-23	37ba8bb0	avawd/fast-jev-compaction	test: clamp cases for resolveOptions; stricter random invariants
+2026-09-23	3903a8c0	avawd/fast-jev-compaction	feat: wire rules plus session fork into session.compact; rename plugin
+2026-09-23	39fe2fdb	artyomx33/fast-jev-compaction	chore: 0.3.1 — surrogate-safe truncation (#4)
+2026-09-23	3ae00338	artyomx33/fast-jev-compaction	chore: 0.3.1 — surrogate-safe truncation
+2026-09-23	3d67debf	kargnas/fast-jev-compaction	docs: 로컬 플러그인 설치 경로 안내
+2026-09-23	40a5917c	avawd/fast-jev-compaction	fix: stale_read ignores failed writes and ranged later reads
+2026-09-23	471e3263	avawd/fast-jev-compaction	fix: skip precompute outright instead of running the pipeline over it (G1)
+2026-09-23	5963d67f	avawd/fast-jev-compaction	fix: stop doubling the plugin name on log lines
+2026-09-23	5c0f33b3	avawd/fast-jev-compaction	refactor: make compaction scorer-neutral and remove the Jev client
+2026-09-23	5d20aa2f	avawd/fast-jev-compaction	fix: clamp claudeTimeoutMs to [500, 9000] ms (G3)
+2026-09-23	6324b75f	socialadsmentor/fast-jev-compaction	redact: fix quadratic ASSIGNMENT regex; add URL-credential and base64 rules
+2026-09-23	6857aff8	lkntfnd/fast-jev-compaction-local	readme
+2026-09-23	6bc49502	toaruR/fast-jev-compaction-with-reflex	hook: mitigate 529/timeout failures, record noul calibration findings
+2026-09-23	74525962	rhortal/fast-jev-compaction	Document OpenRouter setup for the fork
+2026-09-23	7e1db16d	avawd/fast-jev-compaction	docs: implementation plan for Claude-scored verbatim compaction
+2026-09-23	7ff707b9	avawd/fast-jev-compaction	docs: state what rebuilt messages lose, the timeout, and /compact instructions
+2026-09-23	811d32e0	avawd/fast-jev-compaction	fix: cancel the fork-timeout sleep once the race is decided (G2)
+2026-09-23	832be687	mdeasis27/fast-jev-compaction	feat: route Jev through OpenRouter's Decisions API
+2026-09-23	8387a076	leijuns/fast-jev-compaction	feat: support OpenRouter as the Jev endpoint
+2026-09-23	83dac1c3	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Redact secrets from the Jev request; strip handles so compaction survives --resume
+2026-09-23	8f13b236	tjunxiang92/fast-jev-compaction	feat: optional decisionLog file for the Claude Code hook
+2026-09-23	91eba111	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	test: add pre-conversion seam tests (_pre_compress)
+2026-09-23	9486a6e6	avawd/fast-jev-compaction	feat: combine rules and Claude into one scorer
+2026-09-23	952d3c1a	avawd/fast-jev-compaction	test: prove the thrown-fork path independently of the fallback threshold (G5)
+2026-09-23	9c955ce1	rhortal/fast-jev-compaction	Add configurable baseUrl for OpenRouter compatibility
+2026-09-23	afb9d6c4	avawd/fast-jev-compaction	fix: hook skips the fork where it cannot help and never lets the UI throw
+2026-09-23	b0c9a456	avawd/fast-jev-compaction	docs: state the hook budget as the test kit's figure; widen clamp tests
+2026-09-23	b0f2e4b7	mardawi/fast-jev-compaction	Update fast-jev.ts
+2026-09-23	b442e6cb	sinsforeal/fast-jev-compaction	fix(hook): retry the engine fetch once after 403/429/5xx, waiting on $.clock.sleep
+2026-09-23	b6e96cad	mdeasis27/fast-jev-compaction	chore: bump plugin version to 0.3.1
+2026-09-23	c1bb056d	avawd/fast-jev-compaction	fix: skip an empty transcript instead of handing empty messages to next()
+2026-09-23	c392c98a	avawd/fast-jev-compaction	feat: score remaining calls with one tool-less session fork
+2026-09-23	c5a89689	mardawi/fast-jev-compaction	Update README.md
+2026-09-23	cc58fa3e	avawd/fast-jev-compaction	test: randomized invariants; docs: describe the rules-plus-fork design
+2026-09-23	d135929a	tjunxiang92/fast-jev-compaction	feat: baseUrl option (or TYPESAFE_BASE_URL) for the Claude Code hook
+2026-09-23	d5b404bb	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	redact: spare word-segmented API routes in the base64 rule
+2026-09-23	de409601	avawd/fast-jev-compaction	docs: design for Claude-scored verbatim compaction
+2026-09-23	e4249e1c	lkntfnd/fast-jev-compaction-local	lk/local-implementation
+2026-09-23	e8b01311	sinsforeal/fast-jev-compaction	fix: survive a Cloudflare 403 burst during compaction
+2026-09-23	ed8c8363	rhortal/fast-jev-compaction	Add a self-contained "For agents" install section
+2026-09-23	f1e3dcaf	socialadsmentor/fast-jev-compaction	redact: spare word-segmented API routes in the base64 rule
+2026-09-23	f72e5c6d	artyomx33/fast-jev-compaction	fix(compact): never split a surrogate pair when truncating — Jev rejected every request with 400 invalid Unicode (#3)
+2026-09-24	082aa273	avawd/fast-jev-compaction	fix(rules): Bash supersession verdicts cite their evidence, and the fork never sees it
+2026-09-24	121b3071	avawd/fast-jev-compaction	fix: raise the fork timeout to 20 s (ceiling 45 s) on live-probe evidence
+2026-09-24	13c4445d	alexandrelam/fast-jev-compaction	Do not send OpenRouter attribution headers by default
+2026-09-24	153e1e24	avawd/fast-jev-compaction	fix: keep the scorer prompt well-formed (resultHead cut, final guard)
+2026-09-24	169b717b	avawd/fast-jev-compaction	feat: send the fork less sensitive text; name refusals; 30 s race timeout
+2026-09-24	19055f9b	avawd/fast-jev-compaction	fix: review F4/F6/F7/F8/F11/F12/F14 and re-ask a failed chunk whole first
+2026-09-24	21c49c7e	avawd/fast-jev-compaction	fix: stop re-requesting compaction after a headless session refuses it (H1)
+2026-09-24	22722645	avawd/fast-jev-compaction	feat(eval): offline harness that runs any branch's src over real transcripts
+2026-09-24	25e37aa4	avawd/fast-jev-compaction	fix: drop_result truncates the tool_result only, not the tool_use row (M3)
+2026-09-24	26b0480a	avawd/fast-jev-compaction	fix: read the 2.1.281 fork result shape and name why a fork has no text
+2026-09-24	27a7df20	avawd/fast-jev-compaction	fix: cap candidate inputs at 200 chars; the forks were being refused
+2026-09-24	288c3737	avawd/fast-jev-compaction	fix: never leave a thinking-only assistant row behind a dropped call (M4)
+2026-09-24	2d27398e	avawd/fast-jev-compaction	fix(rules): Bash supersession needs whole-file evidence, same-directory paths and exact keys (F1, F2, F3)
+2026-09-24	2ed514bc	avawd/fast-jev-compaction	docs: describe the Jev-style fork scorer, its options and the precompute path
+2026-09-24	331ab0ed	avawd/fast-jev-compaction	feat(eval): live harness for forked headless /compact runs with recall probes
+2026-09-24	420a9675	avawd/fast-jev-compaction	feat: Jev's two questions as JSON lists, chunked concurrent forks, race-vs-await
+2026-09-24	4f621bfa	aleksvega/fast-jev-compaction	Add jev-setup universal installer, SKILL.md, hermes plugin; sanitize test fixture; English README sections
+2026-09-24	55afaabf	avawd/fast-jev-compaction	docs: name the options key a --plugin-dir load reads
+2026-09-24	597606d3	VelvetLabs-BluePaper/fast-jev-compaction	feat(hook): X-Jev-Cwd/X-Jev-Origen hacia el gateway + 0.4.0 (#5)
+2026-09-24	5b8d1d08	aleksvega/fast-jev-compaction	Exclude plugin runtime logs from repo
+2026-09-24	5e4b8a42	avawd/fast-jev-compaction	fix: hold MAX_CONCURRENT_FORKS across half retries with a fork limiter
+2026-09-24	614237c8	avawd/fast-jev-compaction	fix(eval): count a later reference lost only when no copy precedes its quote
+2026-09-24	62024777	avawd/fast-jev-compaction	feat: log the effective config and context percent; time the Claude stage in the toast
+2026-09-24	638dd517	alexandrelam/fast-jev-compaction	Call Jev through OpenRouter's Decisions API
+2026-09-24	63b7423a	avawd/fast-jev-compaction	fix: retry a chunk the API rejected as two concurrent halves, once
+2026-09-24	66eb40fe	avawd/fast-jev-compaction	fix(pin): end a URL token at a backtick or emphasis mark
+2026-09-24	6bebf879	avawd/fast-jev-compaction	feat: answer precompute with the real pipeline; wire Jev options into the hook
+2026-09-24	6e67f174	avawd/fast-jev-compaction	fix(rules): staleAfterMessages counts engine rows; default 60 -> 100 (F5)
+2026-09-24	8319aef1	VelvetLabs-BluePaper/fast-jev-compaction	feat(hook): poda de resultados largos al llegar (tool.call) (#4)
+2026-09-24	89cd6c57	avawd/fast-jev-compaction	perf: shorter fork replies and fewer candidates
+2026-09-24	8a456f36	avawd/fast-jev-compaction	fix(eval): gate column uses gateRatio when the branch has it, matching the hook
+2026-09-24	90f2de72	avawd/fast-jev-compaction	docs(eval): explain both harnesses, parser fidelity and the baseline
+2026-09-24	9242c13e	avawd/fast-jev-compaction	fix: never offer a rule verdict's evidence to the fork (H2)
+2026-09-24	95b6e15f	avawd/fast-jev-compaction	fix(eval): stop narrowing the tools list on live runs; fail recall that used a tool
+2026-09-24	9daa053b	avawd/fast-jev-compaction	fix: keep the shared fork deadline handled when every fork throws synchronously
+2026-09-24	a06e086d	avawd/fast-jev-compaction	feat(gate): judge minReductionRatio over tool-result bytes; expose the rule options
+2026-09-24	a14883c7	avawd/fast-jev-compaction	fix(rules): MCP write echo needs a leading write verb; the furniture strip refuses inexact numbers (F9, F10)
+2026-09-24	a2447a01	avawd/fast-jev-compaction	test: seeded fuzz suites for transcript integrity and hook async orderings
+2026-09-24	a2cf494b	avawd/fast-jev-compaction	docs: record the precompute arm probe (not armed; server flag likely off)
+2026-09-24	a53dea42	avawd/fast-jev-compaction	chore: release 0.5.0
+2026-09-24	aeb4ada7	avawd/fast-jev-compaction	feat: excerpt windows instead of keeping a pinned result whole
+2026-09-24	b113176e	alexandrelam/fast-jev-compaction	Address review: endpoint/slug coupling, key fallback, hook docs
+2026-09-24	b9cfad34	avawd/fast-jev-compaction	fix: never cut a truncation or a candidate clip inside a surrogate pair (L1)
+2026-09-24	c325d75b	avawd/fast-jev-compaction	fix: treat a PDF page-range Read as ranged (M1)
+2026-09-24	c6c198a3	avawd/fast-jev-compaction	test(fuzz): refusal frames, coverage gate, elision and fork-cap invariants
+2026-09-24	cd5d0bf1	avawd/fast-jev-compaction	fix: review 2 — no fork starts after the deadline; clamp the gate and trigger options
+2026-09-24	cf100b07	avawd/fast-jev-compaction	feat(rules): deterministic Stage 2a rules, head+tail shapes and referenced-later pins
+2026-09-24	d3d9c2a0	avawd/fast-jev-compaction	fix: don't re-compact until context drops under the threshold; clearer outcome wording (0.5.1)
+2026-09-24	d40e2736	VelvetLabs-BluePaper/fast-jev-compaction	feat(hook): X-Jev-Cwd/X-Jev-Origen hacia el gateway + 0.4.0
+2026-09-24	d820d0d9	avawd/fast-jev-compaction	docs(eval): new laterRef definition, no-disallowedTools live runs, both baselines
+2026-09-24	dccb9964	avawd/fast-jev-compaction	feat(eval): pass the transcript's cwd to compact(), as the hook does
+2026-09-24	e0095d46	avawd/fast-jev-compaction	chore: regenerate types/claude-code.d.ts on Claude Code 2.1.282
+2026-09-24	e0384f77	avawd/fast-jev-compaction	refactor: isolate one fork run as runFork (text or failure status)
+2026-09-24	e2e6d11f	avawd/fast-jev-compaction	test(fuzz): candidate-line caps and one-outcome-per-call invariants
+2026-09-24	ec53584b	avawd/fast-jev-compaction	feat: Jev question set for the session fork (two 0-9 scores, END sentinel)
+2026-09-24	f45e53a8	avawd/fast-jev-compaction	fix(pin): close the holes a drop-everything scorer found in the referenced-later pin
+2026-09-24	fc530f8f	avawd/fast-jev-compaction	fix: count only truncations that shrink, survive unencodable inputs; document options key (L2 L3 L5 L6)
+2026-09-25	02567d66	rallat/fast-jev-compaction	Add a live eval over two scripted sessions
+2026-09-25	02ba0a6d	kargnas/fast-jev-compaction	feat: 압축 결과 표시를 요약 줄·상태줄·/fast-jev 표로 교체
+2026-09-25	0aa06958	avawd/fast-jev-compaction	Merge claude-scorer (0.5.2 auto-compact hotfix) into imp-multi
+2026-09-25	0ad9efe7	avawd/fast-jev-compaction	feat(eval): --replay, repeated compactions over one long transcript
+2026-09-25	0b8b00d0	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	fix: forward-compatible typecheck and plugin metadata
+2026-09-25	0c6dbbcb	kargnas/fast-jev-compaction	fix: /fast-jev 출력의 중복된 state 줄 제거
+2026-09-25	1044e7fd	avawd/fast-jev-compaction	fix(eval): carried prefix matches in order; tell a summary from a carried old summary
+2026-09-25	10c2c7b0	avawd/fast-jev-compaction	docs(repro): --resume after a hook compaction that kept rows splices old rows back in
+2026-09-25	1257c327	avawd/fast-jev-compaction	fix: no pass rebuilds a row that carries riders
+2026-09-25	1398391f	avawd/fast-jev-compaction	fix: after a skipped or partial compaction, ask again once context grows
+2026-09-25	15102869	rallat/fast-jev-compaction	Match compactTriggers case-insensitively and keep defaults on typos
+2026-09-25	15eea7eb	avawd/fast-jev-compaction	feat(eval): stratified recall sets, per-fact loss diagnosis, no-plugin baseline
+2026-09-25	1837e745	avawd/fast-jev-compaction	feat(scripts): fix-resume.mjs repairs a hook-compacted transcript for --resume
+2026-09-25	18e89d71	avawd/fast-jev-compaction	feat(eval): context by category offline, real context from API usage live
+2026-09-25	1cfc96ec	rallat/fast-jev-compaction	Redact secrets from the state sent to Jev and document what is sent
+2026-09-25	1d367403	avawd/fast-jev-compaction	fix: skeleton and elision close five re-review leaks
+2026-09-25	21a6df10	rallat/fast-jev-compaction	Keep the tool outputs the next request needs
+2026-09-25	25823dc2	avawd/fast-jev-compaction	fix: detect riders folded into results, hoisted, or bundled (port of r3-riders defd1ba)
+2026-09-25	28eab6ab	SaxManMARK/fast-jev-compaction	Request compaction at 50% of context (500k on a 1M window), Mark 25 September 2026; version 0.3.2-goengage
+2026-09-25	2afad404	rallat/fast-jev-compaction	Filter session.compact by trigger and agent before calling Jev
+2026-09-25	2c3303b3	avawd/fast-jev-compaction	fix: rebuild only whole replies, keep split and line-start quoted tokens
+2026-09-25	32f37d18	avawd/fast-jev-compaction	feat: keep facts a truncation used to cut (Claude drop keeps its head; stale reads keep salient lines)
+2026-09-25	3a80b273	avawd/fast-jev-compaction	docs: repeated-compaction numbers measured after merging improve
+2026-09-25	43d47e37	avawd/fast-jev-compaction	feat: dropOldThinking option (off): leave out old turns' thinking rows
+2026-09-25	4a44d4e9	avawd/fast-jev-compaction	test: a pinned call keeps its run and the chain before it unrebuilt
+2026-09-25	50712788	rallat/fast-jev-compaction	Rank the keep budget by probability and charge only what a full output adds
+2026-09-25	53091715	SaxManMARK/fast-jev-compaction	Cloud sessions: request compaction after the turn via /compact, and log decisions to a file
+2026-09-25	553c5c9a	avawd/fast-jev-compaction	fix(riders): merged rows, queued images, gate and diagnostics
+2026-09-25	587620f1	kargnas/fast-jev-compaction	feat: Jev 압축을 /compact-jev 명령으로 분리
+2026-09-25	5a642c43	avawd/fast-jev-compaction	fix: never rebuild a tool result that carries a queued prompt
+2026-09-25	5cb9e0c9	avawd/fast-jev-compaction	fix: a restated idle's note counts only what it omits
+2026-09-25	5e1f61d3	kaan-dogan/fast-jev-compaction	feat: leave a note where a dropped call was; dry-run over a real session
+2026-09-25	672f0273	rallat/fast-jev-compaction	Skip precompute compactions and correct the preserved-thinking citations
+2026-09-25	696890cc	avawd/fast-jev-compaction	feat: shorten old tool inputs and long old replies
+2026-09-25	6acad509	avawd/fast-jev-compaction	fix(scripts): fix-resume checks inode and ctime, refuses hard links, syncs the dir
+2026-09-25	7d5ed313	avawd/fast-jev-compaction	fix(hook): single-flight session.compact; plugin version in the config log
+2026-09-25	7e47166a	SaxManMARK/fast-jev-compaction	Tests for the automatic compaction path; version 0.3.1-goengage
+2026-09-25	80f32bc5	SaxManMARK/fast-jev-compaction	Marketplace entry: version 0.3.1-goengage, matching plugin.json, so a cached 0.3.0 is not reused
+2026-09-25	89f42bc8	avawd/fast-jev-compaction	fix: re-truncating an already-truncated result nested its note
+2026-09-25	8aa2042d	kargnas/fast-jev-compaction	chore: 플러그인 버전 0.5.0
+2026-09-25	8b3c6375	avawd/fast-jev-compaction	chore: release 0.6.1
+2026-09-25	9c96b090	rallat/fast-jev-compaction	Rebuild assistant messages after the first edit without their handle
+2026-09-25	9dd8fd73	avawd/fast-jev-compaction	fix(hook): single flight lasts through a handed-off summary; tell a typed /compact
+2026-09-25	a0aeea47	socialadsmentor/fast-jev-compaction	Keep the handle on the trailing run of unanswered user messages
+2026-09-25	a6383312	avawd/fast-jev-compaction	revert: drop the dropOldThinking option; old thinking costs no tokens
+2026-09-25	abb29b60	avawd/fast-jev-compaction	feat: keep long sessions verbatim across repeated compactions
+2026-09-25	ad71d518	avawd/fast-jev-compaction	fix: never touch a typed prompt; tokenize idle results decoded
+2026-09-25	ae8f0645	avawd/fast-jev-compaction	revert: don't ask the fork to skip deliberation
+2026-09-25	b8103d70	avawd/fast-jev-compaction	feat: cut stale task-notification reports
+2026-09-25	ba62d6f0	avawd/fast-jev-compaction	chore: release 0.7.2
+2026-09-25	bec79fcc	kaan-dogan/fast-jev-compaction	feat: Vercel AI Gateway support (TYPESAFE_BASE_URL / baseUrl)
+2026-09-25	c599765f	avawd/fast-jev-compaction	fix: auto-compaction never ran in busy sessions, and waited until 600k tokens
+2026-09-25	c6815d52	avawd/fast-jev-compaction	feat: cut restated, repeated and stale teammate messages
+2026-09-25	c9c31682	avawd/fast-jev-compaction	fix(shrink): never shorten a live agent's prompt or an unanswered message
+2026-09-25	cee10e71	avawd/fast-jev-compaction	test: settle the fake's late forks after the deadline, not on a timer
+2026-09-25	ceed967b	avawd/fast-jev-compaction	chore: tidy escalation comments
+2026-09-25	cf642da3	rallat/fast-jev-compaction	Close redaction gaps and false positives found in review
+2026-09-25	d231b771	avawd/fast-jev-compaction	fix(eval): carried-row mapping survives rows the hook rebuilt
+2026-09-25	d6419486	avawd/fast-jev-compaction	perf: split a refused chunk into halves at once
+2026-09-25	defd1ba4	avawd/fast-jev-compaction	fix: detect riders folded into results, hoisted, or bundled
+2026-09-25	e18a06f6	avawd/fast-jev-compaction	chore: release 0.6.0
+2026-09-25	e216fd3e	avawd/fast-jev-compaction	perf: no-deliberation prompt, ids as written, skeletons for remote commands
+2026-09-25	e906300d	socialadsmentor/fast-jev-compaction	Keep a pending tool call with the in-flight turn; sync marketplace version
+2026-09-25	ec4995a1	avawd/fast-jev-compaction	fix(riders): a folded rider on a result whose text ends in whitespace
+2026-09-25	ec60ef2e	avawd/fast-jev-compaction	fix: teammate savings never make the gate harder
+2026-09-25	ef327704	avawd/fast-jev-compaction	fix: chain any call-holding run after results; never rebuild replies
+2026-09-25	f1e8623b	avawd/fast-jev-compaction	fix: skeletons drop flag values, bare hosts and gh api paths
+2026-09-25	f266444a	kargnas/fast-jev-compaction	chore: 플러그인 버전 0.4.0
+2026-09-25	f8216da7	avawd/fast-jev-compaction	fix(scripts): fix-resume never loses rows, keeps the mode, follows symlinks
+2026-09-25	fa7460df	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Fall back to the built-in summary only on Claude Code's auto compaction
+2026-09-26	1238fe2d	LonosCurse/fast-jev-compaction	redact: spare word-segmented API routes in the base64 rule
+2026-09-26	29062708	toaruR/fast-jev-compaction-with-reflex	reflex: track as submodule; raise state budget to 8000/10000
+2026-09-26	2b69f067	LonosCurse/fast-jev-compaction	fix(redact): serialize before walking so redaction sees exactly what is sent
+2026-09-26	2e600abe	barretg/fast-jev-compaction	Reach Jev through OpenRouter instead of TypeSafe's API
+2026-09-26	31533ea8	Uhbif2/fast-jev-compaction	WIP: paging out shortened results and old Write/Edit inputs, quality evaluator
+2026-09-26	39ec7224	LonosCurse/fast-jev-compaction	fix(redact): cover the library client path, quoted values and Stripe sk_ keys [skip ci]
+2026-09-26	49bd1271	Uhbif2/fast-jev-compaction	0.3.0-local.14: no doubled history after reload, honest sizes
+2026-09-26	4e73a12d	LonosCurse/fast-jev-compaction	fix(hooks): skip subagent and precompute compactions; guard turn.complete [skip ci]
+2026-09-26	54414408	VelvetLabs-BluePaper/fast-jev-compaction	index on main: aa98a3f Merge pull request #1 from VelvetLabs-BluePaper/velvet/gateway-baseurl
+2026-09-26	6ac967aa	LonosCurse/fast-jev-compaction	refactor: narrow PR to the --resume handle strip; move redaction to its own PR
+2026-09-26	75795ee6	LonosCurse/fast-jev-compaction	refactor(redact): narrow to shape-matched tokens; drop syntax-parsing rules
+2026-09-26	788c5b2e	Uhbif2/fast-jev-compaction	0.3.0-local.15: page out instead of guessing; size target
+2026-09-26	7ebd21cc	LonosCurse/fast-jev-compaction	feat(state): send Jev an allowlisted view of tool inputs
+2026-09-26	88779b0d	MotoHoki/fast-jev-compaction	fix(hooks): stop passing $.fs as a value so the module loads
+2026-09-26	909b8b1d	MotoHoki/fast-jev-compaction	Ask before sending the conversation to Jev on compact
+2026-09-26	99115631	LonosCurse/fast-jev-compaction	redact: fix quadratic ASSIGNMENT regex; add URL-credential and base64 rules
+2026-09-26	9a59b5d9	toaruR/fast-jev-compaction-with-reflex	reflex: serve with the interfaze-ai/lev adapter
+2026-09-26	9bbe29c5	MotoHoki/fast-jev-compaction	Record the compaction choice and real send count to an audit log
+2026-09-26	b6681033	mfittko/jev-compaction	Add a Pi extension that prunes tool output verbatim at turn boundaries
+2026-09-26	ba7d8ba6	LonosCurse/fast-jev-compaction	docs: document redaction and handle-strip trade-offs; keep fork version at 0.3.0 [skip ci]
+2026-09-26	c13046e1	LonosCurse/fast-jev-compaction	feat(redact): scanner-based credential redaction for the Jev request
+2026-09-26	c3bc3c13	daithinh2401/fast-jev-compaction	Allow configuring the Claude Code System One endpoint
+2026-09-26	cec19b64	LonosCurse/fast-jev-compaction	fix(redact): key-aware redactDeep, JSON-faithful walk, linear PEM scan
+2026-09-26	d17c8495	MotoHoki/fast-jev-compaction	Record why the consent dialog did or did not happen
+2026-09-26	f321eadb	LonosCurse/fast-jev-compaction	fix(redact): keep __proto__ keys, cover PGP/multi-word PEM labels; state the covered list
+2026-09-26	f753011d	LonosCurse/fast-jev-compaction	fix(outbound): send values only for exact built-in (tool, field) pairs
+2026-09-26	f8c56783	kaan-dogan/fast-jev-compaction	feat: retry transient Jev failures (429/502/503/504) after 1s, 2s, 4s
+2026-09-26	fa04a1a2	LonosCurse/fast-jev-compaction	fix(hooks): skip subagent and precompute compactions; guard turn.complete (#1)
+2026-09-26	fe34b3f3	LonosCurse/fast-jev-compaction	Redact secrets from the Jev request; strip handles so compaction survives --resume
+2026-09-27	00eb906d	LonosCurse/fast-jev-compaction	fix(salvage): guard zero-length peek bounds; cut samples on a whitespace boundary
+2026-09-27	07c68ddc	Uhbif2/fast-jev-compaction	0.3.0-local.17: size target from measured overhead; leaner collapsed calls
+2026-09-27	123ca1ee	simoneM05/fast-jev-compaction	Support a self-hosted Jev-compatible endpoint (e.g. laya-serve)
+2026-09-27	1c1687d8	LonosCurse/fast-jev-compaction	docs(readme): scope redaction to JevClient and the Claude Code hook [skip ci]
+2026-09-27	298b39cc	orangewk/fast-jev-compaction	Check the context floor after every compaction, not only small ones
+2026-09-27	2a739ef2	Uhbif2/fast-jev-compaction	0.3.0-local.16: collapse old calls to reach the target; sizes in Claude tokens
+2026-09-27	2c16667d	LonosCurse/fast-jev-compaction	docs(readme): scope redaction to JevClient and the Claude Code hook (#17)
+2026-09-27	2ffaaef1	LonosCurse/fast-jev-compaction	chore(release): bump plugin version to 0.4.1 [skip ci]
+2026-09-27	382dc3d5	LonosCurse/fast-jev-compaction	test(hooks): cover register() dispatch, in-flight guard, threshold and failure paths [skip ci]
+2026-09-27	3e4275c3	LonosCurse/fast-jev-compaction	docs: pre-register the result-sample effect check
+2026-09-27	4a308ba7	LonosCurse/fast-jev-compaction	fix(compact): remove drop-biasing wording from state and the result-keep question
+2026-09-27	4df91cf3	LonosCurse/fast-jev-compaction	test(hooks): make the agentId guard test fail without the guard [skip ci]
+2026-09-27	51a1345c	artyomx33/fast-jev-compaction	feat(state): send result heads to Jev; question wording matches state; 0.3.2 (#5)
+2026-09-27	603350ed	yuu-planets/fast-jev-compaction	Add fork reference notes (Yebisu Jev series)
+2026-09-27	65f4bdf3	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	fix: truncate dropped tool results on a code point boundary
+2026-09-27	669a2669	Uhbif2/fast-jev-compaction	README: what this fork changes compared to upstream
+2026-09-27	74ed440b	LonosCurse/fast-jev-compaction	salvage identifiers from dropped tool results
+2026-09-27	92481239	LonosCurse/fast-jev-compaction	docs: align README limitation with the neutral re-run wording
+2026-09-27	9ad048a7	LonosCurse/fast-jev-compaction	refactor(compact): drop salvage and collapse sampling to resultSampleChars
+2026-09-27	b2c29b8f	LonosCurse/fast-jev-compaction	fix(redact): apply exact known-value redaction before shape rules [skip ci]
+2026-09-27	c4f8eaac	Uhbif2/fast-jev-compaction	docs: live check of local.18, current profile, open issue with repeated attachments
+2026-09-27	ce51bbb8	LonosCurse/fast-jev-compaction	chore(release): bump plugin version to 0.4.1 (#20)
+2026-09-27	d2a3589b	LonosCurse/fast-jev-compaction	chore(release): bump plugin version to 0.4.0
+2026-09-27	d4119817	LonosCurse/fast-jev-compaction	show Jev a sample of the result it is judging
+2026-09-27	d7d1df11	MotoHoki/fast-jev-compaction	Add Japanese changelog for the ask-before-jev branch
+2026-09-27	d9581b8f	Uhbif2/fast-jev-compaction	0.3.0-local.18: what stays is decided by content; keep-or-page question
+2026-09-27	e66b7ef6	LonosCurse/fast-jev-compaction	feat(compact): sample only Read results for Jev
+2026-09-27	e86c185e	kaan-dogan/fast-jev-compaction	docs: fork kurulumu, ölçümler ve açık kararlar (2026-09-24 → 27)
+2026-09-27	eebcbed0	LonosCurse/fast-jev-compaction	fix(redact): apply exact known-value redaction before shape rules (#16)
+2026-09-27	fd95ecee	LonosCurse/fast-jev-compaction	test(hooks): cover register() dispatch, in-flight guard, threshold and failure paths (#19)
+2026-09-28	05a767dd	orangewk/fast-jev-compaction	Keep decision lines off the transcript; answer mid-turn remote commands
+2026-09-28	58545efc	zchee/fast-jev-compaction	Update devDependencies to latest
+2026-09-28	99c58238	orangewk/fast-jev-compaction	Guard compaction hooks against irrelevant dispatches
+2026-09-28	d22c3bda	artyomx33/fast-jev-compaction	fix(hook): fail fast on a stalled Jev origin — 8 s per request, one retry, then fallback; 0.3.3 (#6)
+2026-09-28	d46b9def	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Queue /compact when an SDK session refuses $.session.compact
+2026-09-28	d65968cc	HireFast-AI/fast-jev-compaction	feat(hook): configurable baseUrl for OpenRouter decisions endpoint
+2026-09-28	f0732571	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	fix: guard automatic compaction hook events
+2026-09-29	05919be0	TaylorWatson/fast-jev-compaction	Trim long Bash output with Jev before the model sees it (upstream #18)
+2026-09-29	065f0bad	TaylorWatson/fast-jev-compaction	fix: filter speculative and subagent compaction hooks (upstream #112)
+2026-09-29	0859feaa	gamkg/fast-jev-compaction	Route Jev through OpenRouter's System One API
+2026-09-29	0baf0fcc	TaylorWatson/fast-jev-compaction	Redact credential fields before sending Jev state (upstream #64)
+2026-09-29	0e95c93d	TaylorWatson/fast-jev-compaction	fix: upgrade vitest to ^5.0.1 to resolve vite/esbuild security advisories (upstream #59)
+2026-09-29	21fbce41	TaylorWatson/fast-jev-compaction	Lower the default keepThreshold to 0.15 (upstream #55)
+2026-09-29	2fdd856e	TaylorWatson/fast-jev-compaction	Fix hook module rejected by Claude Code's static analyser
+2026-09-29	321ab749	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Reach any Jev endpoint, and read the key from a dotenv file
+2026-09-29	353a15dd	TaylorWatson/fast-jev-compaction	chore: align package version with the published plugin manifests (upstream #80)
+2026-09-29	3914db52	TaylorWatson/fast-jev-compaction	Gate the tool call separately from its result (upstream #67)
+2026-09-29	4b1ae683	TaylorWatson/fast-jev-compaction	Build on prepare so installs from GitHub get dist/
+2026-09-29	4d76b552	Mourey/hermes-jev-compaction	Reach any Jev endpoint, and read the key from a dotenv file
+2026-09-29	52fbe5ff	TaylorWatson/fast-jev-compaction	fix(state): charge dense runs (hex, UUIDs, base64) ~3 chars per token in estimateTokens (upstream #85)
+2026-09-29	759f8fb0	TaylorWatson/fast-jev-compaction	fix: truncate dropped tool results on a code point boundary (upstream #110)
+2026-09-29	780c2a5d	TaylorWatson/fast-jev-compaction	Add CI workflow on Node 22 (from upstream #75)
+2026-09-29	7ec04c76	TaylorWatson/fast-jev-compaction	Leave host-written user text out of the default goal (upstream #78)
+2026-09-29	7fa9f18f	TaylorWatson/fast-jev-compaction	Clarify data handling and compaction hook scope (upstream #102)
+2026-09-29	85ebacaf	TaylorWatson/fast-jev-compaction	Queue /compact when an SDK session refuses $.session.compact (upstream #111)
+2026-09-29	87f88d62	TaylorWatson/fast-jev-compaction	Harden compaction against malformed Jev answers and control-flow races (upstream #28)
+2026-09-29	9b73a665	TaylorWatson/fast-jev-compaction	Explain HTML 403 responses from endpoint (upstream #101)
+2026-09-29	a52d3d4f	TaylorWatson/fast-jev-compaction	Retry transient Jev failures and let a failed batch be kept whole (from upstream #58)
+2026-09-29	b9ad07fb	TaylorWatson/fast-jev-compaction	fix: forward-compatible typecheck and plugin metadata (upstream #106)
+2026-09-29	b9e710b1	TaylorWatson/fast-jev-compaction	feat: add verdict-based compaction outcomes and result tombstones (upstream #77)
+2026-09-29	bafa393b	TaylorWatson/fast-jev-compaction	README: install the library from the fork on GitHub
+2026-09-29	bef17cb4	TaylorWatson/fast-jev-compaction	Give both Jev questions true/false criteria (upstream #55)
+2026-09-29	c49a2c79	TaylorWatson/fast-jev-compaction	Update README with project details
+2026-09-29	c7538878	TaylorWatson/fast-jev-compaction	Fall back to the built-in summary only on Claude Code's auto compaction (upstream #103)
+2026-09-29	ceac4e44	TaylorWatson/fast-jev-compaction	Release 0.4.0 from the TaylorWatson fork
+2026-09-29	cedd50c4	TaylorWatson/fast-jev-compaction	README: list the changes since the fork
+2026-09-29	e438602b	AndreaScotti01/fast-jev-compaction	massive refactor to use laya ( once its going to be good )
+2026-09-29	ec6c188e	TaylorWatson/fast-jev-compaction	Use Jev's full 64k request budget and check the 32k state+question limit (upstream #55)
+2026-09-29	f0b68a46	TaylorWatson/fast-jev-compaction	Add domain glossary and ADR on dialogue-text annotations
+2026-09-29	f13496a8	TaylorWatson/fast-jev-compaction	Run the #28 regression cases under Vitest and remove the custom runner
+2026-09-30	027fbb6a	mfittko/jev-compaction	Add native omp Jev compaction adapter
+2026-09-30	049e158b	deadczarvc-labs/jev-factkeep-compaction	feat(hook): save the full output of every reduced result and point its note there (astra.11)
+2026-09-30	0ebe94b9	deadczarvc-labs/jev-factkeep-compaction	docs: repeated compactions of one session, blind round 6; 0.3.0-astra.10
+2026-09-30	1061f231	deadczarvc-labs/jev-factkeep-compaction	feat: follow the upstream goal: reproducible reads shrink to a line, observations keep fact stubs
+2026-09-30	107284b9	deadczarvc-labs/jev-factkeep-compaction	feat(hook): every toast and log line names the running version (astra.13)
+2026-09-30	1248f2db	considerITman/fast-systemone-compaction	Fix Laya start command in self-hosted docs (laya-serve, LAYA_* env vars)
+2026-09-30	12960045	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: link the Claude Code fork at deadczarvc-labs/jev-factkeep-compaction
+2026-09-30	156b7dcc	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.15
+2026-09-30	21a5b927	adapt-to-it/context-fold	Ask Jev whether the task depends on what a changing call did
+2026-09-30	26443a52	deadczarvc-labs/jev-factkeep-compaction	feat: past use first in the Claude hook's fact stubs too
+2026-09-30	29cc0f06	deadczarvc-labs/jev-factkeep-compaction	chore: 0.3.0-astra.2
+2026-09-30	318cf497	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	docs: v0.6.0 — blind round 5 50/50, refreshed integration status
+2026-09-30	33cac1f9	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: metadata reads are observations, long lines split into pieces, dense dumps up to 32k (port of astra.7)
+2026-09-30	352beef9	deadczarvc-labs/jev-factkeep-compaction	chore: repository header, badges and CI (typecheck + tests)
+2026-09-30	38b72037	deadczarvc-labs/jev-factkeep-compaction	feat: hard rails for observations (short kept whole, line-aligned cuts, proportional fact budget, transcript pointer)
+2026-09-30	4155f75c	deadczarvc-labs/jev-factkeep-compaction	docs(evidence): round 7 (astra.13); Codex rounds are 8 and 9
+2026-09-30	42af2eaf	deadczarvc-labs/jev-factkeep-compaction	feat(codex): fact lines by the hybrid selector (regex half + MDL)
+2026-09-30	46142a0b	deadczarvc-labs/jev-factkeep-compaction	docs: blind round 5 (50/50 on astra.7), six-round totals
+2026-09-30	475692c9	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Bound Jev waits in the Claude Code compaction hook
+2026-09-30	4812d476	deadczarvc-labs/jev-factkeep-compaction	docs(codex): line selection rounds 10-12, clustering and power caveat
+2026-09-30	4a11eab9	considerITman/fast-systemone-compaction	Document self-hosted/local Laya endpoint and request contract
+2026-09-30	4c398131	considerITman/fast-systemone-compaction	Add configurable System One baseUrl with backend marker on compaction outcomes
+2026-09-30	515f61df	deadczarvc-labs/jev-factkeep-compaction	docs(codex): install, and rounds 6-7 on held-out Codex rollouts
+2026-09-30	51a292ef	deadczarvc-labs/jev-factkeep-compaction	feat(codex): lines with tokens the agent already used go first
+2026-09-30	5915e61e	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: pressure-aware rails, result-by-result cuts, oldest-first under real pressure, saved outputs (v0.7.0)
+2026-09-30	5cae8b76	deadczarvc-labs/jev-factkeep-compaction	docs: fact-keeping fork home, evidence of all held-out rounds
+2026-09-30	681d5b91	deadczarvc-labs/jev-factkeep-compaction	fix(codex): size the fact sheet from the model window, newest calls whole first
+2026-09-30	6d138d94	deadczarvc-labs/jev-factkeep-compaction	feat: metadata reads are observations, long lines split into pieces, dense dumps up to 32k (astra.7)
+2026-09-30	6e13a877	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	fix: saved outputs redacted (fail closed), under cache/, deleted after 30 days (v0.7.1)
+2026-09-30	6fa5f774	deadczarvc-labs/jev-factkeep-compaction	feat(codex): fact sheet after a Codex compaction
+2026-09-30	6fecfd8f	LuigiElleBalotta/fast-jev-compaction	Point marketplace and install docs to the fork, bump to 0.3.1
+2026-09-30	71593a13	deadczarvc-labs/jev-factkeep-compaction	docs: formal account of where upstream loses facts, with content-free data and a recompute script
+2026-09-30	71b97dc7	LuigiElleBalotta/fast-jev-compaction	fix: pair every tool_result right after its call
+2026-09-30	72cc5f7e	LuigiElleBalotta/fast-jev-compaction	userConfig: titles are the option keys, clearer descriptions for Rizzo Flow; 0.3.2
+2026-09-30	74faf1d3	deadczarvc-labs/jev-factkeep-compaction	feat: rails reach the reduction the window needs; oldest results give way instead of a fallback
+2026-09-30	8334214f	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	feat: ask Jev in windows when the history does not fit the state budget
+2026-09-30	87f96f04	BG-BGI/fast-jev-compaction	feat: redact secrets and emails from everything sent to Jev (#1)
+2026-09-30	8a6ab017	deadczarvc-labs/jev-factkeep-compaction	docs: the fork now lives at deadczarvc-labs/jev-factkeep-compaction
+2026-09-30	8cc9f556	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.14
+2026-09-30	8f7c04eb	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: fact rails - nothing erased, observations keep their facts (v0.5.0)
+2026-09-30	8f8b9b33	deadczarvc-labs/jev-factkeep-compaction	fix(hook): saved outputs masked, kept out of backups, expired after 30 days (astra.12)
+2026-09-30	9334ebe3	deadczarvc-labs/jev-factkeep-compaction	feat(codex): log context before and after each compaction and reads of saved outputs
+2026-09-30	93fba603	deadczarvc-labs/jev-factkeep-compaction	feat: keep receipt lines of non-idempotent calls (parity with the Hermes port)
+2026-09-30	994d0b00	deadczarvc-labs/jev-factkeep-compaction	feat: keep facts when compacting (fact stubs instead of erased calls)
+2026-09-30	9967fa25	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: fact lines by the size-matched hybrid selector (regex half + MDL, never longer)
+2026-09-30	9a4da6d1	deadczarvc-labs/jev-factkeep-compaction	fix(codex): what fits whole goes whole
+2026-09-30	9d16da0a	deadczarvc-labs/jev-factkeep-compaction	feat: reads up to 3000 chars are kept (JEV-CMP-16)
+2026-09-30	9e86e4a3	deadczarvc-labs/jev-factkeep-compaction	feat: logs are observations; observations up to 6000 chars are never cut
+2026-09-30	adbaf64a	deadczarvc-labs/jev-factkeep-compaction	feat: remember Jev's answers across compactions; reduced results are final (astra.9)
+2026-09-30	b7648c39	deadczarvc-labs/jev-factkeep-compaction	feat: windowed Jev states when the history does not fit; a call no window fits gets the fact rails (astra.8)
+2026-09-30	bec0573d	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	Revert "feat: fact lines by the size-matched hybrid selector (regex half + MDL, never longer)"
+2026-09-30	c1a7755e	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	feat: lines with tokens the agent already used go first in fact stubs
+2026-09-30	c9ec78d3	deadczarvc-labs/jev-factkeep-compaction	refactor(codex): verbatim share of the sheet is a parameter (default 0.5, unchanged)
+2026-09-30	cf472881	deadczarvc-labs/jev-factkeep-compaction	feat: rail tiers, dense dumps, failed reads kept (JEV-CMP-15)
+2026-09-30	da2d8068	LuigiElleBalotta/fast-jev-compaction	userConfig: show defaults (and Rizzo Flow values) in each description; 0.3.3
+2026-09-30	dd494bed	adapt-to-it/context-fold	Bump plugin version to 0.3.1
+2026-09-30	f1f088a6	LuigiElleBalotta/fast-jev-compaction	fix: keep all fields of a truncated tool result
+2026-09-30	f5be0b24	deadczarvc-labs/jev-factkeep-compaction	feat(codex): fill the fact sheet by detail tiers
+2026-09-30	f608054b	deadczarvc-labs/jev-factkeep-compaction	docs: render the decision rule as a math block
+2026-09-30	f9ec8752	deadczarvc-labs/jev-factkeep-compaction	fix(codex): back to regex fact lines; the hybrid loses tokens agents act on
+2026-09-30	fb4c1ff9	LuigiElleBalotta/fast-jev-compaction	Add baseUrl option and maxQuestionsPerRequest for local Jev-compatible servers
+2026-10-01	1045b3ff	deadczarvc/hermes-jev-compaction	Revert "feat: lines with tokens the agent already used go first in fact stubs"
+2026-10-01	115b7799	mfittko/jev-compaction	ci(github): add Node 22 typecheck and test workflow
+2026-10-01	130ad937	mfittko/jev-compaction	fix(omp): invalidate native replay payload after pruning calls
+2026-10-01	22049697	deadczarvc/hermes-jev-compaction	chore(release): v0.7.3 — past use first withdrawn
+2026-10-01	27163b6b	deadczarvc-labs/jev-factkeep-compaction	feat(codex): G19 candidate behind FJC_CODEX_V4 (off by default)
+2026-10-01	2ffabaa5	Mourey/hermes-jev-compaction	Resolve the Jev endpoint and key once for every integration
+2026-10-01	334dc5b8	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.16
+2026-10-01	33d94ba9	GrossherzogVI/fast-jev-compaction	feat: baseUrl option and Requesty router mode (/v1 chat completions)
+2026-10-01	34659174	deadczarvc-labs/jev-factkeep-compaction	feat(exp): V4 value selector for held-out checks, not wired
+2026-10-01	3658dbd3	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Keep parallel tool calls in one message when compacting
+2026-10-01	3bb924b0	deadczarvc/hermes-jev-compaction	chore(release): v0.8.1 — Python 3.11 import, Codex sheet check recorded
+2026-10-01	45d39cb1	Mourey/hermes-jev-compaction	Add a live Jev vs built-in compaction benchmark for Claude Code and Pi
+2026-10-01	52148e2b	considerITman/fast-systemone-compaction	Mark the local Laya setup as experimental in the READMEs
+2026-10-01	5a58e9ca	ferrisworks/fast-jev-compaction	Keep the handle on the trailing run of unanswered user messages
+2026-10-01	5b339e32	Mourey/hermes-jev-compaction	Reach Jev through OpenRouter from the library, CLI and Hermes plugin
+2026-10-01	5ed08a26	ankith10ar/fast-jev-compaction	Wire baseUrl through the Claude Code plugin hook
+2026-10-01	615d3ddd	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Release 0.5.1 (ferrisworks)
+2026-10-01	68b891e2	deadczarvc-labs/jev-factkeep-compaction	Revert "feat: past use first in the Claude hook's fact stubs too"
+2026-10-01	6d709db6	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Release 0.5.3 (ferrisworks)
+2026-10-01	6dd83dbd	deadczarvc/hermes-jev-compaction	fix: saved-output file name built outside the f-string (Python 3.11)
+2026-10-01	70e05123	faheem91/fast-jev-compaction	chore: 0.4.2 in the marketplace manifest
+2026-10-01	79fc5bd9	king-kloy/fast-jev-compaction	chore: align package version to plugin manifest (0.3.0); ignore run state
+2026-10-01	7e76bb6b	Mourey/hermes-jev-compaction	Add CLAUDE.md with commands, architecture, and hook constraints
+2026-10-01	8425395f	bajpainaman/fast-jev-compaction	fix(codex): rank-and-fill restore instead of dead keep threshold; skip opaque payloads
+2026-10-01	879faf94	deadczarvc/hermes-jev-compaction	feat: fact lines by learned token value (V4)
+2026-10-01	97f8cc62	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Publish the marketplace as ferrisworks-jev, owned by ferrisworks
+2026-10-01	a45402e9	deadczarvc-labs/jev-factkeep-compaction	fix(hook): keep the session under the limit when the built-in summary fails (0.3.0-astra.19)
+2026-10-01	a636f12d	deadczarvc/hermes-jev-compaction	chore(release): v0.8.0 — fact lines by learned token value
+2026-10-01	ac621ce5	Mourey/hermes-jev-compaction	Document endpoint selection for TypeSafe and OpenRouter across integrations
+2026-10-01	b0aa1079	Mourey/hermes-jev-compaction,deadczarvc/hermes-jev-compaction	chore(release): v0.7.2 — past use first in fact stubs
+2026-10-01	b185a558	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Release 0.5.0 (ferrisworks)
+2026-10-01	b3d0649f	bajpainaman/fast-jev-compaction	feat: Codex adapter with call_id decisions and global SessionStart(compact) hook
+2026-10-01	bb75cbaf	deadczarvc/hermes-jev-compaction	docs: past use first withdrawn after the held-out check
+2026-10-01	bcd1c36d	VelvetLabs-BluePaper/fast-jev-compaction	rescate(mac): hooks borrados + hooks.disabled-20260922 (0614)
+2026-10-01	c3d22b7c	ferrisworks/fast-jev-compaction	Keep every record of a pending parallel call with the in-flight turn
+2026-10-01	c6ee0cf1	ferrisworks/fast-jev-compaction	Keep a pending tool call with the in-flight turn; sync marketplace version
+2026-10-01	cd18fff0	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Release 0.5.2 (ferrisworks)
+2026-10-01	d0cb66cd	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.17
+2026-10-01	d2b44673	deadczarvc-labs/jev-factkeep-compaction	docs(evidence): what the past-use rule does and does not show (random and quota controls, non-digit tokens)
+2026-10-01	d378eb0c	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.18
+2026-10-01	d69c0f72	faheem91/fast-jev-compaction	fix(hook): resolve the key from a 1Password reference (TYPESAFE_API_KEY_REF)
+2026-10-01	dd79d353	deadczarvc-labs/jev-factkeep-compaction	Revert "feat(codex): lines with tokens the agent already used go first"
+2026-10-01	de5e8f9c	mfittko/jev-compaction	chore(review): persist strict latest-head Copilot convergence
+2026-10-01	de7ea2d4	deadczarvc-labs/jev-factkeep-compaction	docs(hooks): set compactAtPercent together with CLAUDE_AUTOCOMPACT_PCT_OVERRIDE (station: 85 / 85 since 2026-10-02)
+2026-10-01	e43f9747	Mourey/hermes-jev-compaction	Make the Codex plugin's hooks load and run without a build
+2026-10-01	f8c49246	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Stub calls instead of dropping them by default (dropCalls: false)
+2026-10-02	0327492a	deadczarvc/hermes-jev-compaction	docs: plugin-first integration notes, current test counts, lossless toHermes example; drop the upstream porting letter
+2026-10-02	0ad0e92b	deadczarvc/hermes-jev-compaction	feat: one fact budget per compaction (GA), v0.9.0
+2026-10-02	0eaef5ef	fagemx/fast-jev-compaction	Add a Pi extension that compacts through context_edit entries
+2026-10-02	114fe8b2	fagemx/fast-jev-compaction	Stub dropped calls in the core, so the Claude Code plugin keeps them too
+2026-10-02	11af55e7	kevinb6e/fast-jev-compaction	Let empty key and URL variables fall through to the next source
+2026-10-02	12b2b9ff	fagemx/fast-jev-compaction	Stub dropped calls in Pi behind a marker result instead of deleting them
+2026-10-02	18030ee4	considerITman/fast-systemone-compaction	Add rule-based compaction to the library
+2026-10-02	2870b88e	fagemx/fast-jev-compaction	Pi: say when a refused compaction points at a window Pi has too small
+2026-10-02	2ca3be32	deadczarvc/hermes-jev-compaction	feat: count tokens readable inside longer ones in the pooled greedy (GACC), v0.10.0
+2026-10-02	3265d61e	fagemx/fast-jev-compaction	Pi: bound Jev waits, score against the user's prompts, and reach Jev via OpenRouter
+2026-10-02	337a3cce	considerITman/fast-systemone-compaction	Do not split a surrogate pair when truncating a tool result
+2026-10-02	350fe4d4	Moonlight63/fast-gliner-compaction	feat: general GLiNER2.5 models, size-controlled eval, detached server start
+2026-10-02	3e804f7c	fagemx/fast-jev-compaction	Redact secrets from every Jev request
+2026-10-02	3f5c29a2	fagemx/fast-jev-compaction	Version the fork's plugin 0.4.0 and own its marketplace
+2026-10-02	40555cde	sojournease/fast-jev-compaction	fix: make the automatic compaction trigger work in VS Code sessions
+2026-10-02	4593a619	Moonlight63/fast-gliner-compaction	fix: load in the engine; add engine tests
+2026-10-02	482cef2c	deadczarvc-labs/jev-factkeep-compaction	docs(hooks): pair compactAtPercent with the engine threshold by trigger and floor (station 85 / 75, 2026-10-02)
+2026-10-02	4985a403	Moonlight63/fast-gliner-compaction	feat!: removal-first compaction with an "expensive to re-run?" check
+2026-10-02	4ae18536	deadczarvc/hermes-jev-compaction	docs: upstream is not maintained; fixes land in the forks
+2026-10-02	5f899aa3	kevinb6e/fast-jev-compaction	Read the System One endpoint from JEV_BASE_URL or TYPESAFE_BASE_URL in the hook
+2026-10-02	685fa95e	BG-BGI/fast-jev-compaction	feat: compact tool results in a tool.call hook instead of session.compact (#2)
+2026-10-02	688e11f2	fagemx/fast-jev-compaction	Pi: keep Codex's 272k by default; open 872k only with FAST_JEV_LONG_CONTEXT
+2026-10-02	6c029a5f	deadczarvc-labs/jev-factkeep-compaction	feat(hook): the kept line names the fill and the pair in force (0.3.0-astra.23)
+2026-10-02	6db1dcc5	raphant/fast-jev-compaction	Sync the hook README with apiKeyCommand
+2026-10-02	7b687bf3	fagemx/fast-jev-compaction	README: how to correct a context window Pi gets wrong
+2026-10-02	7e402228	heliowap/opencode-fast-Jev-compaction	Add OpenCode V2 plugin
+2026-10-02	8353477d	fagemx/fast-jev-compaction	Pi: correct openai-codex's gpt-6 context windows at session start
+2026-10-02	88232642	heliowap/opencode-fast-Jev-compaction	OpenCode plugin: free Jev on OpenCode Zen, install with opencode plugin add
+2026-10-02	9059adab	deadczarvc-labs/jev-factkeep-compaction	fix(hook): never compact from a subagent's turn.complete (0.3.0-astra.21)
+2026-10-02	9732e706	Moonlight63/fast-gliner-compaction	feat: replace hosted Jev with a self-hosted GLiNER2.5 decision server
+2026-10-02	9765f3bf	Moonlight63/fast-gliner-compaction	feat!: judge tool calls by how useful their information still is
+2026-10-02	9da00602	raphant/fast-jev-compaction	Skip precompute and name the trigger in the toast
+2026-10-02	9ee06eb5	deadczarvc-labs/jev-factkeep-compaction	fix(hook): keep diagnosis out of the transcript (0.3.0-astra.20)
+2026-10-02	a4ef48a1	deadczarvc-labs/jev-factkeep-compaction	docs: upstream is not maintained; its PRs from this fork are closed, development continues here
+2026-10-02	ad8c1e92	deadczarvc-labs/jev-factkeep-compaction	fix(hook): cap the overhead pressure() subtracts (0.3.0-astra.22)
+2026-10-02	b4813902	raphant/fast-jev-compaction	Make the key command a plugin option
+2026-10-02	bd343f06	considerITman/fast-systemone-compaction	Add compactionMode option to select rule-based compaction
+2026-10-02	be9ef74e	k-metehan/fast-jev-compaction	Stop retrying auto-compact in headless sessions
+2026-10-02	c21f84a8	considerITman/fast-systemone-compaction	Document rule-based mode and bump version to 0.5.0
+2026-10-02	c231eeaf	fagemx/fast-jev-compaction	Adopt upstream fixes for lone surrogates, bad probabilities and dense tokens
+2026-10-02	c652c2ec	k-metehan/fast-jev-compaction	Drop per-decision ui.log lines; keep only the outcome line (0.3.2)
+2026-10-02	d559cd75	fagemx/fast-jev-compaction	Pi: correct gpt-5.6 windows too, measured; keep gpt-5.5 at 272k
+2026-10-02	da1785ac	deadczarvc/hermes-jev-compaction	feat(exp): pooled fact budget across outputs (GA), behind JEV_COMPACTION_POOL; port equals ga.allocate 3872/3872
+2026-10-02	dc9c9d47	raphant/fast-jev-compaction	Get the TypeSafe key from the Infisical CLI
+2026-10-02	e14254fc	raphant/fast-jev-compaction	Add fetchCommand and a helper for TLS-inspection proxies
+2026-10-02	e44fe24c	BG-BGI/fast-jev-compaction	feat: support session.compact and tool.call behind a mode option (#3)
+2026-10-02	ea5b2307	Moonlight63/fast-gliner-compaction	chore: Claude Code 2.1.287 type reference, author and marketplace description
+2026-10-02	eac88478	fagemx/fast-jev-compaction	Pi: size Jev compactions by Pi's threshold and carry them forward
+2026-10-02	f0b2e059	deadczarvc-labs/jev-factkeep-compaction	docs: current defaults and type reference, no private paths; fork rules described as fact rails, not truncation
+2026-10-02	f29321f4	k-metehan/fast-jev-compaction	Release 0.3.1 on the k-metehan fork: headless auto-compact fix
+2026-10-02	f4b8f4c3	fagemx/fast-jev-compaction	README: document this fork, Pi key setup and every Pi option
+2026-10-02	f6981b70	fagemx/fast-jev-compaction	Pi: compact through Jev on /compact and Pi's own compaction, no LLM summary
+2026-10-02	ffdb3235	considerITman/fast-systemone-compaction	Rename plugin to fast-systemone-compaction
+2026-10-03	012eea79	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.27 (provider consent, in-round retries, Codex plugin package, audit journal step A)
+2026-10-03	064dbb9e	considerITman/fast-systemone-compaction	Add a safety replay for rule-based compaction
+2026-10-03	102471e9	considerITman/fast-systemone-compaction	Bump version to 0.5.1
+2026-10-03	16afc487	considerITman/fast-systemone-compaction	Keep reads of later-edited files whole in rule-based compaction
+2026-10-03	26f9ea81	deadczarvc-labs/jev-factkeep-compaction	fix(state): cut text on code point boundaries, never inside a UTF-16 pair (B03)
+2026-10-03	39e62417	deadczarvc-labs/jev-factkeep-compaction	feat(providers): OpenRouter and AI Gateway behind explicit consent; TypeSafe stays the default (P2 r3)
+2026-10-03	41e04fba	considerITman/fast-systemone-compaction	Add CI workflow running typecheck, tests and build
+2026-10-03	4f4f815e	deadczarvc-labs/jev-factkeep-compaction	feat(jev): retry a Jev batch on 429, 5xx and network errors inside the round; keep valid partial answers (P2 r2)
+2026-10-03	5bee206c	deadczarvc-labs/jev-factkeep-compaction	fix(hook,client): retries stay inside the hook budget; subagent compaction ignores main usage; no idle Undici timer
+2026-10-03	65f41e6f	deadczarvc-labs/jev-factkeep-compaction	feat(hook): baseUrl option, one Jev endpoint for every path; the key goes only there (B05)
+2026-10-03	7637d2f1	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.28 (hotfix: empty string plugin options mean unset)
+2026-10-03	785f0a67	brain-lab-research/fast-jev-compaction	protect state-changing calls from being dropped
+2026-10-03	7f685d51	deadczarvc-labs/jev-factkeep-compaction	fix(hook): an empty string plugin option means unset; astra.27 fell back on every compaction
+2026-10-03	8b6a1f1d	deadczarvc-labs/jev-factkeep-compaction	feat(compact): strict Jev answer contract and one deadline per Jev round (B02, B06)
+2026-10-03	8ecb2f30	heliowap/opencode-fast-Jev-compaction	Fix code-review findings in the OpenCode plugin
+2026-10-03	97377103	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.26 (UTF-16-safe cuts, baseUrl, answer contract, round deadline)
+2026-10-03	a1b22b09	considerITman/fast-systemone-compaction	Keep the end of a truncated tool result as well as its start
+2026-10-03	a96771f6	deadczarvc-labs/jev-factkeep-compaction	fix(hook): toast only on the fallback, a routine compaction is a transcript line (0.3.0-astra.25)
+2026-10-03	c205f102	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.29 (hook budget for retries, subagent usage, Node 22 CI green, lock recovery docs)
+2026-10-03	cd0c1e79	heliowap/opencode-fast-Jev-compaction	Split adapter tests from plugin tests
+2026-10-03	cd603614	considerITman/fast-systemone-compaction	Document API key resolution order in hooks README
+2026-10-03	d516203b	raphant/fast-jev-compaction	Read fetchCommand from FAST_JEV_FETCH_COMMAND when the option is unset
+2026-10-03	d8e5d857	deadczarvc-labs/jev-factkeep-compaction	feat(security): redact secrets from everything sent to Jev (0.3.0-astra.24)
+2026-10-03	f39a33ad	deadczarvc-labs/jev-factkeep-compaction	feat(audit): metadata-only compaction journal, step A (P2 r1a); off by default
+2026-10-03	f3d8ff6d	deadczarvc-labs/jev-factkeep-compaction	feat(codex): package the Codex fact-sheet hook as a plugin; ordered, null-safe rollout reading (P2 r4)
+2026-10-04	020e504a	considerITman/fast-systemone-compaction	Drop --safe-mode and add a cheap --check to the behaviour test
+2026-10-04	0ccdb863	murich/fast-llm-compaction	Ask about a series of tool calls in one fork
+2026-10-04	0ce3be50	considerITman/fast-systemone-compaction	Document the behaviour test in the README
+2026-10-04	16635910	considerITman/fast-systemone-compaction	Report the stub's status and kill a child that cannot reach it
+2026-10-04	188be823	Matthieusabourin2/fast-jev-compaction	Clean early, summarize late: Jev passes from 30%, Claude summary with fixed rules at 60%
+2026-10-04	1ae60b80	considerITman/fast-systemone-compaction	Run the behaviour test through the claude CLI instead of the Messages API
+2026-10-04	266ebdd9	considerITman/fast-systemone-compaction	Record the 2026-10-04 replay re-measure in the hooks README
+2026-10-04	3db1c17c	reliable-era/fast-jev-compaction	Do not report Jev usage to Pi spend ledger
+2026-10-04	45899f8d	heliowap/opencode-fast-Jev-compaction	docs: clarify MIT license and OpenCode non-affiliation
+2026-10-04	49d8862d	considerITman/fast-systemone-compaction	Add a --before date filter to the replay tool
+2026-10-04	52e17de4	murich/fast-llm-compaction	Summaries come from the session's own model, not a sidecar
+2026-10-04	6358cc87	considerITman/fast-systemone-compaction	Leave calls that share a tool_use_id untouched
+2026-10-04	69dcb815	reliable-era/fast-jev-compaction	docs: add benchmark evaluation protocol and metric templates
+2026-10-04	6e0b0d0e	considerITman/fast-systemone-compaction	Refresh the rule-based loss figures in the hooks README
+2026-10-04	6e588c2b	reliable-era/fast-jev-compaction	Remove Jev spending ledger warnings
+2026-10-04	892c4035	fagemx/fast-jev-compaction	Settle calls no answer could change, so long sessions stay in Jev's state
+2026-10-04	9cd8dc2f	considerITman/fast-systemone-compaction	Document the claude CLI backend of the behaviour test in the README
+2026-10-04	9ed1bf63	Matthieusabourin2/fast-jev-compaction	README: how to get a Jev key
+2026-10-04	a591df72	reliable-era/fast-jev-compaction	Adapt pi extension fork metadata
+2026-10-04	abec663b	considerITman/fast-systemone-compaction	Show what the child said when the behaviour check fails
+2026-10-04	ca62e419	considerITman/fast-systemone-compaction	Document that the behaviour check prints the child's own error
+2026-10-04	ce2ccff5	considerITman/fast-systemone-compaction	Document the behaviour test --check and the new isolation flags
+2026-10-04	cf1d976e	Matthieusabourin2/fast-jev-compaction	README in French (English version in README.en.md)
+2026-10-04	d80d17b5	reliable-era/fast-jev-compaction	Use documented Jev token limits for Pi defaults
+2026-10-04	deb14253	reliable-era/fast-jev-compaction	Silence normal Pi fallback warnings
+2026-10-04	e1fa25c7	considerITman/fast-systemone-compaction	Add an opt-in behaviour test for the lost points the replay finds
+2026-10-04	e50515e0	murich/fast-llm-compaction	Replace the Jev decision layer with LLM one-sentence tool-result summaries
+2026-10-04	ed822600	reliable-era/fast-jev-compaction	Add pi package wiring tests
+2026-10-04	f8a6558e	reliable-era/fast-jev-compaction	Focus README on reliable-era Pi fork changes
+2026-10-05	097fb15b	reliable-era/fast-jev-compaction	fix: bound Jev requests and recover oversized histories
+2026-10-05	0d21b82d	3D-Stories/fast-jev-compaction	fix: refuse partial grep answers, match spaced uuids, count empty kept calls
+2026-10-05	1712d849	considerITman/fast-systemone-compaction	Show which lookups the stub could not answer and flag harness-limited gave-ups
+2026-10-05	1c4b9765	3D-Stories/fast-jev-compaction	fix: scan large session logs with grep, accept only a person's queued prompt
+2026-10-05	1de93145	WanderingStardust79/fast-jev-compaction	adopt: CUSTOMIZATIONS.md, fetch only upstream check
+2026-10-05	26ebadda	3D-Stories/fast-jev-compaction	docs: state the real limits of the grep scan's boundary handling
+2026-10-05	29dddfb6	3D-Stories/fast-jev-compaction	refactor: remove the pinToolUseIds option from the library
+2026-10-05	3782a571	considerITman/fast-systemone-compaction	Say why an arm gave up and show the compacted arm's extra effort
+2026-10-05	4cc8ce0a	considerITman/fast-systemone-compaction	Skip lost points whose step is one of several parallel calls
+2026-10-05	555dab13	3D-Stories/fast-jev-compaction	fix: truncate dropped tool results on a code point boundary
+2026-10-05	79635dc6	3D-Stories/fast-jev-compaction	chore: version 0.3.1 for the 3D-Stories fork
+2026-10-05	910e227d	3D-Stories/fast-jev-compaction	fix: read compaction boundaries the same way in both log scans
+2026-10-05	911ae3f0	orangewk/fast-jev-compaction	Rebuild kept assistant messages so the host mints a fresh message.id
+2026-10-05	965c2c63	kkaminsk/fast-jev-compaction	chore: add OpenSpec and fix-plugin-hook-load proposal
+2026-10-05	981d82c9	kkaminsk/fast-jev-compaction	docs(openspec): mark fix-plugin-hook-load tasks complete
+2026-10-05	9d3960e4	3D-Stories/fast-jev-compaction	fix: count grep matches first so a cut at a line end is caught
+2026-10-05	a6c9c052	considerITman/fast-systemone-compaction	Document the skipped parallel-call points in the behaviour test README
+2026-10-05	a8516a20	3D-Stories/fast-jev-compaction	fix: keep a typed message's words, not its whole tool call
+2026-10-05	adcbb305	considerITman/fast-systemone-compaction	Let the behaviour test pick cheaper points and continue where it stopped
+2026-10-05	afb8fec8	reliable-era/fast-jev-compaction	Update evaluation.md
+2026-10-05	b61f6b64	3D-Stories/fast-jev-compaction	fix: keep a message typed while a tool runs through compaction
+2026-10-05	bda7c411	3D-Stories/fast-jev-compaction	fix: fetch only boundary lines, not any line holding "compact_boundary"
+2026-10-05	c81410ef	kkaminsk/fast-jev-compaction	fix: ship built dist/ and load the hook from it (v0.3.1)
+2026-10-05	cf636201	kkaminsk/fast-jev-compaction	fix(check): run tsc directly in check-dist to avoid npm.cmd EINVAL on Windows
+2026-10-05	e43a3f46	3D-Stories/fast-jev-compaction	chore: version 0.3.3 for the 3D-Stories fork
+2026-10-05	e9b7bb3d	considerITman/fast-systemone-compaction	Document the gave-up reasons and the extra-effort line in the behaviour test README
+2026-10-05	ea6b080a	3D-Stories/fast-jev-compaction	probe: 0.3.1 plus #98's withoutHandles only (probe P0, never a PR)
+2026-10-05	ed62bc52	3D-Stories/fast-jev-compaction	fix: keep every typed submission and place words by input order
+2026-10-05	f43fbd14	3D-Stories/fast-jev-compaction	chore: version 0.3.2 for the 3D-Stories fork
+2026-10-06	2c1f6c71	QuanticPotatoes/fast-jev-compaction	Trim host-generated text outside pinned messages (0.7.0) (#1)
+2026-10-06	3b1a8e02	considerITman/fast-systemone-compaction	Leave Read steps out of the kept points, where doubt cannot show
+2026-10-06	56918a11	QuanticPotatoes/fast-jev-compaction	Condense old prose into a digest or summary (0.8.0) (#3)
+2026-10-06	575bdde4	QuanticPotatoes/fast-jev-compaction	Make the README digestible: install first, library docs moved (#4)
+2026-10-06	5bf9d1fa	BG-BGI/fast-jev-compaction	feat: compact Read results by default (compactRead defaults to true) (#4)
+2026-10-06	688f3b44	grahamfarrar/fast-jev-compaction	STATUS: front-matter header for the project index
+2026-10-06	7ddbb342	QuanticPotatoes/fast-jev-compaction	fix: keep surrogate pairs whole when cutting text for the Jev state (#128)
+2026-10-06	85491238	considerITman/fast-systemone-compaction	Let the behaviour test run on kept points and count doubt
+2026-10-06	8b9c3396	QuanticPotatoes/fast-jev-compaction	Release 0.6.0: version bump, CI, release workflow, fork comparison
+2026-10-06	8cf310d5	QuanticPotatoes/fast-jev-compaction	Stop retrying auto-compact in headless sessions
+2026-10-06	94820987	QuanticPotatoes/fast-jev-compaction,ferrisworks/fast-jev-compaction	Release 0.5.4 (ferrisworks)
+2026-10-06	9e98f6a9	considerITman/fast-systemone-compaction	Leave a note where compaction drops a tool call and its result
+2026-10-06	b7379cd2	considerITman/fast-systemone-compaction	Find multi-line edit targets in numbered Read and Grep results
+2026-10-06	b8f1d36c	QuanticPotatoes/fast-jev-compaction	Offline replay harness for measuring compaction policies (#2)
+2026-10-06	bbdeba6e	GrantKincaid/jev-enhanced-compaction	Add compact-partial, /compact-jev, and a session memory test
+2026-10-06	c037bcb2	QuanticPotatoes/fast-jev-compaction	Add post-compaction target percent and rank-based keep mode
+2026-10-06	cc32abdf	QuanticPotatoes/fast-jev-compaction	Rebrand as QuanticPotatoes fork: marketplace, install commands, fork docs
+2026-10-06	d5980cbd	considerITman/fast-systemone-compaction	Leave points the control arm got wrong out of the wrong comparison
+2026-10-06	ebd0eb45	considerITman/fast-systemone-compaction	Test that the message carrying an elided-call note loses its handle
+2026-10-06	ee70e322	considerITman/fast-systemone-compaction	Record that the upstream repository is never contacted
+2026-10-07	016455dd	considerITman/fast-systemone-compaction	Record corrected replay figures and the 8,000-character read cap in the hooks README
+2026-10-07	199012a9	considerITman/fast-systemone-compaction	Stop halting tool-less children whose init lists no stub server
+2026-10-07	1a0a6bb4	considerITman/fast-systemone-compaction	Add an opt-in model-based judge and calibration to the behaviour test
+2026-10-07	4ff0119a	orangewk/fast-jev-compaction	Keep surrogate pairs whole in the post-Jev head cuts
+2026-10-07	5b853fb4	considerITman/fast-systemone-compaction	Keep read results of up to 8000 characters whole in the rule-based mode
+2026-10-07	6b568d47	heliowap/opencode-fast-Jev-compaction	feat(opencode): add budgeted recoverable Jev checkpoints
+2026-10-07	6ec6682c	considerITman/fast-systemone-compaction	Record the larger live check of the 8,000-character read cap in the hooks README
+2026-10-07	894e6755	heliowap/opencode-fast-Jev-compaction	fix(opencode): guard archived context preservation
+2026-10-07	a4c8fcd5	orangewk/fast-jev-compaction	fix: keep surrogate pairs whole when cutting text for the Jev state (#128)
+2026-10-07	bc6c0512	orangewk/fast-jev-compaction	Declare the local hook options in userConfig
+2026-10-07	bda4b990	namhq1989/fast-jev-compaction	feat(compaction): gate and report on real context tokens (v0.4.0)
+2026-10-07	dd506e27	considerITman/fast-systemone-compaction	Tag unanswerable Read lookups in the behaviour test as never read, respelled or stale
+2026-10-07	e63a65da	heliowap/opencode-fast-Jev-compaction	docs(opencode): qualify timeout and legacy budget guarantees
+2026-10-07	ec3e9bc7	heliowap/opencode-fast-Jev-compaction	fix(opencode): separate checkpoint targets from capacity limits
+2026-10-08	004de714	BG-BGI/fast-jev-compaction	feat: compact content-mode Grep results (compactGrep defaults to true)
+2026-10-08	037e184e	k-metehan/fast-jev-compaction	Put back only the user's typed words; keep calls whose hidden content is anything else
+2026-10-08	04b56f12	k-metehan/fast-jev-compaction	Keep Claude Code's hidden messages when a tool result is truncated or dropped
+2026-10-08	06163e6a	k-metehan/fast-jev-compaction	Retry only 429 and 5xx; stop the remaining requests on 401, 403 or no answer
+2026-10-08	09af4d64	k-metehan/fast-jev-compaction	Keep a text-only tool's result that holds an image
+2026-10-08	0c64347d	k-metehan/fast-jev-compaction	Count images in tool results, tell Jev about them, and drop them with the result
+2026-10-08	0f4ca225	k-metehan/fast-jev-compaction	Log what Claude Code refuses through the hook's .catch; say "returned", not "kept"
+2026-10-08	10e00aba	k-metehan/fast-jev-compaction	Cap the /compact instructions in Jev's goal at 2000 characters
+2026-10-08	11bd2bef	k-metehan/fast-jev-compaction	Count preserveRecentMessages in messages as the API sends them
+2026-10-08	18f69f85	k-metehan/fast-jev-compaction	Stop at once when Claude Code moves on, and log it as interrupted
+2026-10-08	1a52b958	k-metehan/fast-jev-compaction	Update the type reference to Claude Code 2.1.292
+2026-10-08	2024ed4e	k-metehan/fast-jev-compaction	Name a session longer than the API view as the fallback reason
+2026-10-08	235a6c69	deadczarvc-labs/jev-factkeep-compaction	feat: luna (OpenAI Decisions) wire + liquid/solar decider providers (0.3.0-astra.30)
+2026-10-08	3019dab1	k-metehan/fast-jev-compaction	Pass /compact instructions into Jev's goal
+2026-10-08	6a161936	heliowap/opencode-fast-Jev-compaction	chore: update development dependencies and TypeScript configuration
+2026-10-08	6aa41196	k-metehan/fast-jev-compaction	Never replace a compaction log it cannot read; write one line at a time
+2026-10-08	6bb138dc	k-metehan/fast-jev-compaction	Show only a "compaction done" toast; send all other messages to the debug log (0.3.3)
+2026-10-08	6be93d19	deadczarvc-labs/jev-factkeep-compaction	docs(plugin): provider/apiKey/model descriptions list luna, liquid and solar
+2026-10-08	6d397db5	k-metehan/fast-jev-compaction	Give the Jev requests a 45 s deadline and run up to eight at once
+2026-10-08	6e1ec6bb	k-metehan/fast-jev-compaction	Release 0.3.4 on the k-metehan fork: review fixes of 2026-10-08
+2026-10-08	810ae227	k-metehan/fast-jev-compaction	Keep the calls when a typed row follows the results: its attachments move up
+2026-10-08	81e8e0ac	k-metehan/fast-jev-compaction	Keep ToolSearch calls whose results load deferred tools
+2026-10-08	83b6412d	k-metehan/fast-jev-compaction	Hand nothing back after an Esc during the last log write; one line on a timeout
+2026-10-08	87e76c81	danexplore/fast-jev-compaction	Bump to 0.5.0
+2026-10-08	957b9059	deadczarvc-labs/jev-factkeep-compaction	chore: sync package-lock version with package.json (0.2.0)
+2026-10-08	9f9adf2f	deadczarvc-labs/jev-factkeep-compaction	feat(decisions): statement criteria read as an explicit question (parity with jev-net ccf9c0f)
+2026-10-08	a30af23b	k-metehan/fast-jev-compaction	Know the Infinite countdown; name a countdown it does not know in the log
+2026-10-08	aa912a99	k-metehan/fast-jev-compaction	Write each compaction's outcome to the plugin's own log file
+2026-10-08	b2a3d4c4	k-metehan/fast-jev-compaction	Send no retry after the deadline or a request that stops the rest
+2026-10-08	b6655cf6	k-metehan/fast-jev-compaction	Count HTTP requests in stats, retries included; correct the docs on malformed answers
+2026-10-08	b9d6d87a	deadczarvc/hermes-jev-compaction	feat(port): factkeep astra.29 engine merge; 0.90.0
+2026-10-08	bd4a01d9	ferrisworks/fast-jev-compaction	Apply a typed /compact below the minimum; list decisions only when applied
+2026-10-08	c2b46e64	considerITman/fast-systemone-compaction	Answer behaviour test lookups from recorded file content and report them apart
+2026-10-08	c363659a	danexplore/fast-jev-compaction	Rebuild older messages from text so screenshots, thinking and reminders drop out
+2026-10-08	d3f97cd7	danexplore/fast-jev-compaction	feat: compact injected message text and long replies
+2026-10-08	d7263939	ferrisworks/fast-jev-compaction	Release 0.5.5 (ferrisworks)
+2026-10-08	de21417e	k-metehan/fast-jev-compaction	Cap Jev requests at four in flight, retry once, and keep the calls of a failed one
+2026-10-08	deca5023	deadczarvc-labs/jev-factkeep-compaction	fix(decisions): newline-separated criteria fold
+2026-10-08	f172bff7	k-metehan/fast-jev-compaction	Attribute hidden content to the rows that hold it
+2026-10-08	fe4da356	k-metehan/fast-jev-compaction	Keep the calls beside a queued prompt: its origin cannot be told
+2026-10-09	26f2ba8c	GrantKincaid/jev-enhanced-compaction	Save memory before /compact-jev compacts
+2026-10-09	2d262d5f	3D-Stories/fast-jev-compaction	chore: version 0.3.4 for the 3D-Stories fork, and its deploy steps
+2026-10-09	63797407	3D-Stories/fast-jev-compaction	feat: log what a compaction is handed, in counts only
+2026-10-09	69241ed1	grahamfarrar/fast-jev-compaction	Log one summary line per compaction; per-call decision list now opt-in (logDecisions)
+2026-10-09	7770a168	GrantKincaid/jev-enhanced-compaction	Fix memory-save turn matching and verify it in the session test
+2026-10-09	89462b2d	deadczarvc/hermes-jev-compaction	fix(decisions): statement criteria read as an explicit question (parity with jev-net ccf9c0f); 0.90.1
+2026-10-09	b28efbd1	deadczarvc/hermes-jev-compaction	docs: note the v0.90.0 factkeep port in the Fact rails heading
+2026-10-09	b9dcd61c	3D-Stories/fast-jev-compaction	fix: keep every hook log line under Claude Code's notice cut, and log call sizes and bounds
+2026-10-09	bd2f8096	3D-Stories/fast-jev-compaction	ci: run the test gate on the org self-hosted fleet 3ds-fleet
+2026-10-10	385bd035	3D-Stories/fast-jev-compaction	fix: address review of the reach-the-minimum pass (issue 7, part 2)
+2026-10-10	4a21cd8c	dhchoi-lazy/fast-jev-compaction	fix(hook): defer auto-compaction until the turn has ended
+2026-10-10	7ab4df02	VelvetLabs-BluePaper/fast-jev-compaction	feat(hook): apagar turn.complete que compacta (opcion compactar:false), poda intacta (L-0402)
+2026-10-10	7cc16cb8	deadczarvc-labs/jev-factkeep-compaction	fix(hook): read OPENAI_API_KEY, LIQUID_API_KEY and UPSTAGE_API_KEY from env (luna/liquid/solar fell back to the built-in summary with 'not configured')
+2026-10-10	7d928b1d	VelvetLabs-BluePaper/fast-jev-compaction	fix: declara compactar en userConfig del plugin para que llegue a register
+2026-10-10	912acb60	3D-Stories/fast-jev-compaction	fix: reach the minimum reduction by shortening old tool inputs and long replies (issue 7, part 2)
+2026-10-10	d7ac44e5	dhchoi-lazy/fast-jev-compaction	chore: bump plugin to 0.3.1 for the deferred auto-compaction fix
+2026-10-10	ece7568c	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.31 everywhere the version is pinned
+2026-10-11	0187c4ba	Barba2k2/fast-jev-compaction	fix(hooks): pass literal names to $.env.get
+2026-10-11	0cf4e17f	kevinb6e/fast-jev-compaction	Cap pplx-decider at its latency ceiling, not its token ceiling
+2026-10-11	1767f3f8	kevinb6e/fast-jev-compaction	Ignore TYPESAFE_BASE_URL when OpenRouter wins, so the key meets its own route
+2026-10-11	17f95a66	kevinb6e/fast-jev-compaction	Carry the host's compaction instructions into the state goal
+2026-10-11	1b6eba91	kevinb6e/fast-jev-compaction	Bump to 0.5.1 so the provider-endpoint fix reaches installed plugins
+2026-10-11	218bc26c	kevinb6e/fast-jev-compaction	Bump to 0.4.2 so the question cap reaches installed plugins
+2026-10-11	333db43a	kevinb6e/fast-jev-compaction	Charge dense runs at least three characters per token
+2026-10-11	3650bdcb	kevinb6e/fast-jev-compaction	Cap pplx-decider at its latency ceiling, not its token ceiling
+2026-10-11	49bb8abf	kevinb6e/fast-jev-compaction	Cap each Jev request at 128 questions, not just its token budget
+2026-10-11	74bbb463	kevinb6e/fast-jev-compaction	Keep truncated text off surrogate pairs
+2026-10-11	8d60dd15	kevinb6e/fast-jev-compaction	Bump the three manifests together and guard against drift
+2026-10-11	908c1148	kevinb6e/fast-jev-compaction	Compact injected text blocks and long replies, not only tool calls
+2026-10-11	a5d00aef	kevinb6e/fast-jev-compaction	Bump to 0.4.1 so the correction actually reaches installed plugins
+2026-10-11	ad3dd845	kevinb6e/fast-jev-compaction	Set up openspec for spec-first changes
+2026-10-11	b7fd45a5	kevinb6e/fast-jev-compaction	Read the decision endpoint from the environment
+2026-10-11	cbd8f6f8	kevinb6e/fast-jev-compaction	Add OpenCode and omp adapters over a shared Jev provider abstraction
+2026-10-11	d49ab2a6	kevinb6e/fast-jev-compaction	Claim the auto-compaction guard before the usage read
+2026-10-11	dbaeeed7	kevinb6e/fast-jev-compaction	Fall back when Jev keeps nothing
+2026-10-11	e0973d62	kevinb6e/fast-jev-compaction	Size the request to the chosen decision model, and fix the hook's env read
+2026-10-11	ede76130	kevinb6e/fast-jev-compaction	Bump to 0.5.0 so the text compaction reaches installed plugins
+2026-10-11	f84822fb	Barba2k2/fast-jev-compaction	test: expect the OpenRouter key error by default
+2026-10-12	24119f51	3D-Stories/fast-jev-compaction	fix: add a final tier for old replies and stop the fallback notice rounding up (#12)
+2026-10-12	6086f6af	BG-BGI/fast-jev-compaction	feat(recall): store omitted ranges locally and add a recall tool
+2026-10-12	a9b1d542	deadczarvc-labs/jev-factkeep-compaction	chore(release): 0.3.0-astra.32 everywhere the version is pinned
+2026-10-12	b2bfdb31	3D-Stories/fast-jev-compaction	fix: add a final tier for old replies and stop the fallback notice rounding up
+2026-10-12	eb37d54d	deadczarvc-labs/jev-factkeep-compaction	fix(batch): cap questions per request at the transport's limit (luna/OpenAI Decisions refuses more than 200: live 400 array_above_max_length 2026-10-12, round partial, fallback to the built-in summary)
+2026-10-13	0f302581	CodeJuggernaut/fast-jev-compaction	feat: drop relayed mesh liveness turns at compaction
+2026-10-13	175cb2c1	poindexter12/fast-systemone-compaction	Pin the local toolchain with .mise.toml
+2026-10-13	1de7a8d7	poindexter12/fast-systemone-compaction	Add a CI workflow running typecheck, tests and the build
+2026-10-13	22139851	poindexter12/fast-systemone-compaction	Set up the project .claude workspace: project rules, plugin pins, permissions
+2026-10-13	2b155b72	lotar/fast-jev-compaction	redact: fix quadratic ASSIGNMENT regex; add URL-credential and base64 rules
+2026-10-13	2cc87d62	poindexter12/fast-systemone-compaction	Enforce the model-vs-protocol naming line with a test
+2026-10-13	2fdc9a32	lotar/fast-jev-compaction	fix: truncate dropped tool results on a code point boundary
+2026-10-13	376dc9bb	G-S-Rodrigues/fast-jev-compaction	This commit declares onFallback in plugin.json, renames the marketplace to gr-fast-jev-compaction, and points the install lines and docs at the fork. Refs G-S-Rodrigues/GR-ai-agents#2
+2026-10-13	385823f5	kevinb6e/fast-jev-compaction	docs: note Codex cannot run the compaction hooks
+2026-10-13	58028e0f	lotar/fast-jev-compaction	fix: keep surrogate pairs whole when cutting text for the Jev state (#128)
+2026-10-13	5d281d0d	kevinb6e/fast-jev-compaction	feat: add OpenCode Console as a Jev provider
+2026-10-13	611f2827	poindexter12/fast-systemone-compaction	Add an exact character budget for the request, and clamp the state budget inside it
+2026-10-13	6166bf5c	fagemx/fast-jev-compaction	Hook: log per-call decisions only when logDecisions is on
+2026-10-13	6232fe67	poindexter12/fast-systemone-compaction	Add the narrative codebase map the self-improvement rule promises
+2026-10-13	76b82a6b	lotar/fast-jev-compaction	Redact secrets from the Jev request; strip handles so compaction survives --resume
+2026-10-13	7d5a0907	lotar/fast-jev-compaction	redact: spare word-segmented API routes in the base64 rule
+2026-10-13	918d00bb	poindexter12/fast-systemone-compaction	Name the wire protocol System One instead of Jev
+2026-10-13	9582b3ed	poindexter12/fast-systemone-compaction	Point installers and ownership at poindexter12
+2026-10-13	98e846da	lotar/fast-jev-compaction	hook: env key wins without reading settings; unreadable settings fall through
+2026-10-13	a59409ad	poindexter12/fast-systemone-compaction	Thread baseUrl through the hook so a self-hosted System One endpoint can be used
+2026-10-13	b100b1b6	poindexter12/fast-systemone-compaction	Narrow the supported Node lines to 24 and 26
+2026-10-13	b977db46	poindexter12/fast-systemone-compaction	Complete the rename in the package description and lockfile
+2026-10-13	bdf03f79	lotar/fast-jev-compaction	Stop retrying auto-compact in headless sessions
+2026-10-13	c450bc86	poindexter12/fast-systemone-compaction	Rename the published artifacts to fast-systemone-compaction
+2026-10-13	c4c2a44a	lotar/fast-jev-compaction	fix: guard automatic compaction hook events
+2026-10-13	cd6a42ef	lotar/fast-jev-compaction	Bound Jev waits in the Claude Code compaction hook
+2026-10-13	d82b3eca	CodeJuggernaut/fast-jev-compaction	feat: drop every relayed cross-session message at compaction
+2026-10-13	d87ee9d3	lotar/fast-jev-compaction	test: surrogate-safe truncation cases from #135 (fix already from #132)
+2026-10-13	e86f38b1	poindexter12/fast-systemone-compaction	Rebuild the knowledge graph at the current commit
+2026-10-13	eabe13de	lotar/fast-jev-compaction	plugin 0.3.2
+2026-10-13	faed3472	G-S-Rodrigues/fast-jev-compaction	This commit adds the onFallback option and fallbackResult, so a failed or low-reduction compaction can return { skip } instead of the built-in summary, with tests for the handler. Refs G-S-Rodrigues/GR-ai-agents#2
+2026-10-14	08c0e8eb	fagemx/fast-jev-compaction	Let Jev cut screenshots read into tool results
+2026-10-14	107a0173	poindexter12/fast-systemone-compaction	Guard the unified version, and document it as policy
+2026-10-14	123a6f4b	sinsforeal/fast-jev-compaction	0.5.0: no local binding of $ in the handoff step (plugin validate)
+2026-10-14	1806ab46	sinsforeal/fast-jev-compaction	docs: start Jev 0.4.4 ratio-only fallback notebook
+2026-10-14	1839d5ee	sinsforeal/fast-jev-compaction	0.5.1: the session gate also covers the targetVisibleTokens loop; other sessions keep the 0.4.4 cut
+2026-10-14	1be281bc	sinsforeal/fast-jev-compaction	0.5.0 prep: no optional-chained host nouns, versions, userConfig, session.compact target test
+2026-10-14	366f73e6	sinsforeal/fast-jev-compaction	0.4.2: opaque delivery blocks noted and dropped (text kept), never a built-in summary; every toast and log line appended to ~/.claude/fast-jev-compaction.log
+2026-10-14	38b2b037	sinsforeal/fast-jev-compaction	0.4.3: 0.4.2 never loaded (loader refuses `$.ui.toast?.(...)`); plain toast call, no noun reads, loader-contract test
+2026-10-14	42b4f047	sinsforeal/fast-jev-compaction	0.5.0 WIP: token trigger, target loop, no built-in summary (skip + marker), handoff state machine, log prefix, tests, README options
+2026-10-14	4cc723a0	sinsforeal/fast-jev-compaction	docs: close Jev fork review and distinguish recurring identity denominators
+2026-10-14	500a96ae	kevinb6e/fast-jev-compaction	fix: derive the provider default model everywhere, and honour FAST_JEV_PROVIDER in the library
+2026-10-14	517dc992	sinsforeal/fast-jev-compaction	0.5.0: compactAtTokens default 160000 (balance of reads and rewrites at today's growth; target 64000 unchanged)
+2026-10-14	5dad087f	orangewk/fast-jev-compaction	Rebuild kept tool-result messages so a resume keeps the chain
+2026-10-14	666f5ef6	sinsforeal/fast-jev-compaction	docs: establish fork ownership investigation notebook
+2026-10-14	668eb2c7	fagemx/fast-jev-compaction	Hook: auto-compact in the desktop app, and only after main-loop answers
+2026-10-14	67f6823c	sinsforeal/fast-jev-compaction	0.5.4: handoff roots take the cwd and a logger, never $ itself (claude plugin validate); 145 vitest, typecheck clean, validate passed
+2026-10-14	6887253b	sinsforeal/fast-jev-compaction	style: normalize Jev 0.4.1 release paths to LF
+2026-10-14	6a4833c9	sinsforeal/fast-jev-compaction	fix: preserve delivery provenance across reload and prove API-tail chronology
+2026-10-14	6b8f2f16	sinsforeal/fast-jev-compaction	seed the new session id's handoff root from the old id at the plugin clear
+2026-10-14	7528ef2c	sinsforeal/fast-jev-compaction	0.5.2 tests: hybrid Jev-unavailable test uses rows with tool calls so the transport is reached; seventh 044 recovery test non-hybrid; suite green
+2026-10-14	7b140b86	sinsforeal/fast-jev-compaction	handoff root captured once per session id at the first event's cwd; tests
+2026-10-14	7e41d5bf	sinsforeal/fast-jev-compaction	fix: make Jev cuts measurable and safe across compaction and resume
+2026-10-14	8197c7c5	sinsforeal/fast-jev-compaction	0.5.2: Jev unavailable in a hybrid session skips with a marker and leaves the cut to the handoff (the User 18:59); other sessions keep the recovery cut
+2026-10-14	8474b2db	sinsforeal/fast-jev-compaction	0.5.0 docs: changelog default 160000, README skip-gate wording and targetVisibleTokens limitation, notebook stage
+2026-10-14	84f80778	sinsforeal/fast-jev-compaction	docs: publish Jev 0.4.1 fidelity gates and branch-qualified release instructions
+2026-10-14	85625909	kevinb6e/fast-jev-compaction	fix: read FAST_JEV_PROVIDER in the Claude Code hook
+2026-10-14	8bd069f1	sinsforeal/fast-jev-compaction	0.5.0: session gate on DISABLE_AUTO_COMPACT=1 (hybrid only where the harness compaction is off; other sessions keep the 0.4.4 percent trigger and summary fallback); code default compactAtTokens 160000; gate test
+2026-10-14	8e53265f	sinsforeal/fast-jev-compaction	0.4.4: cover separate-row conflicts and normalized repeated-prompt reloads
+2026-10-14	95e8b7d1	kevinb6e/fast-jev-compaction	feat: apply Jev's all-drop prunes by default, and measure compactions
+2026-10-14	a53799ce	sinsforeal/fast-jev-compaction	fix: avoid recovering pin metadata from normalized API user blocks
+2026-10-14	a7dda335	sinsforeal/fast-jev-compaction	docs: record Jev 0.4.4 gates and independent review receipt
+2026-10-14	ad91a16a	orangewk/fast-jev-compaction	Rebuild the kept calls of one response as one message
+2026-10-14	b687e2b7	sinsforeal/fast-jev-compaction	0.5.0 tests: default 160000 in hook config test; overlap test waits enough ticks for the env read
+2026-10-14	b75d3445	sinsforeal/fast-jev-compaction	fix: keep Jev as the compactor through startup, queued deliveries and child cuts
+2026-10-14	c2d96802	sinsforeal/fast-jev-compaction	docs: record Jev 0.4.4 gates and independent review receipt
+2026-10-14	d21bbbdb	poindexter12/fast-systemone-compaction	Unify the package and plugin on one version, 0.4.0
+2026-10-14	e61c3866	sinsforeal/fast-jev-compaction	0.5.0: CHANGELOG entry, README and hooks/README wording (no built-in summary, token trigger, handoff flow, 0.5.0 source), plain session.id call
+2026-10-14	e64171ff	sinsforeal/fast-jev-compaction	0.5.4: version, changelog, README, notebook
+2026-10-14	eb814e97	sinsforeal/fast-jev-compaction	0.5.3: handoffDir relative resolves against the session cwd (per tree), default var/handoffs, one helper resolveAgainstCwd
+2026-10-14	ebcd2d72	sinsforeal/fast-jev-compaction	0.4.4: resolve fidelity chronology and make reduction ratio the only summary fallback
+2026-10-14	f1c4e2dc	sinsforeal/fast-jev-compaction	0.5.0: handoffStep takes the host as its first argument (plugin validate: no $ inside an object)
+2026-10-14	ff0111a0	sinsforeal/fast-jev-compaction	0.5.2 tests: the six 044 recovery tests run as non-hybrid sessions (the shim hardcoded the hybrid env); notebook stage 19:03
+2026-10-15	23f2eefa	sinsforeal/fast-jev-compaction	Fix native delivery text recognition and quiet routine Jev diagnostics
+2026-10-15	24516c3e	sinsforeal/fast-jev-compaction	notebook for 0.5.5 order marker
+2026-10-15	35784da5	sinsforeal/fast-jev-compaction	WIP verify forced handoff floor and clear safety
+2026-10-15	38f03d7b	sinsforeal/fast-jev-compaction	0.5.5 changelog and hooks README paragraph
+2026-10-15	3d1d888c	sinsforeal/fast-jev-compaction	order.json pending-order marker written on SOON/NOW, removed after the clear
+2026-10-15	47b97f1b	sinsforeal/fast-jev-compaction	Record 0.5.8 checks and native scanner handoff blocker
+2026-10-15	49aa7c20	Ali-Murtadlo16/fast-jev-compaction	Bump vitest
+2026-10-15	4a13dd92	sinsforeal/fast-jev-compaction	version 0.5.5
+2026-10-15	5d673b13	sinsforeal/fast-jev-compaction	Record forced handoff floor checkpoint and remaining checks
+2026-10-15	78c491b5	cgngtr/fast-jev-compaction	fix(hook): read env keys with literal names so the module loads
+2026-10-15	798856c6	sinsforeal/fast-jev-compaction	WIP force written handoff on insufficient Jev reduction
+2026-10-15	7bb5a554	Ali-Murtadlo16/fast-jev-compaction	Bump tinypool
+2026-10-15	7c415bb6	orangewk/fast-jev-compaction	Say at the top of the README what this fork fixes and how to install it
+2026-10-15	7ec99930	Ali-Murtadlo16/fast-jev-compaction	Bump esbuild
+2026-10-15	7ee7248d	cgngtr/fast-jev-compaction	chore: bump plugin to 0.3.1
+2026-10-15	80498e67	sinsforeal/fast-jev-compaction	Finish 0.5.8 release docs and guard final clear session
+2026-10-15	8a6dd853	Ali-Murtadlo16/fast-jev-compaction	Bump @vitest/mocker
+2026-10-15	8ab9c9ff	sinsforeal/fast-jev-compaction	Keep host-taking Jev helpers at module scope
+2026-10-15	8b208569	sinsforeal/fast-jev-compaction	Reduce model-visible compaction bookkeeping in 0.5.6
+2026-10-15	8f4e4e51	cgngtr/fast-jev-compaction	feat: OpenRouter support (sk-or- keys, OPENROUTER_API_KEY, baseUrl option)
+2026-10-15	a8efe681	sinsforeal/fast-jev-compaction	process.run called plainly so claude plugin validate passes
+2026-10-15	b7179a97	Ali-Murtadlo16/fast-jev-compaction	Bump vite
+2026-10-15	b9f9c77e	Ali-Murtadlo16/fast-jev-compaction	Bump source-map-js
+2026-10-15	c6af14b9	cgngtr/fast-jev-compaction	chore: sync marketplace version to 0.3.1
+2026-10-15	e1a77b50	orangewk/fast-jev-compaction	Do not wait for a call with no result when grouping a response
+2026-10-15	f3a52d52	3D-Stories/fast-jev-compaction	docs: name the Claude Code versions the hook runs on (#16)
+2026-10-16	04903c23	kevinb6e/fast-jev-compaction	feat: expose dropped tool names in compaction notifications
+2026-10-16	13fa10e5	sinsforeal/fast-jev-compaction	Color carry: no transcript rewrite fallback (a failed read or a host append would lose the transcript); log instead
+2026-10-16	26c22442	poindexter12/fast-systemone-compaction	Offer dropped tool output to an archive before deleting it
+2026-10-16	26f0c78c	sinsforeal/fast-jev-compaction	Remove merged notebook (jev tree warm)
+2026-10-16	293cd929	poindexter12/fast-systemone-compaction	Write the dropped output to a file the marker cites
+2026-10-16	2aec3225	kjmagnan1s/fast-jev-compaction	Release 0.3.2: pin jev-1.14.0, long-context headers, larger request limits
+2026-10-16	2e2a97b2	sinsforeal/fast-jev-compaction	Remove merged notebook (color chain)
+2026-10-16	2fa6420c	kevinb6e/fast-jev-compaction	feat: continuous OpenCode pruning with verbatim checkpoints and keyless Zen Jev
+2026-10-16	4060e25a	sinsforeal/fast-jev-compaction	Remove merged notebook (jev warm)
+2026-10-16	4a8441fd	adapt-to-it/context-fold	Show compaction outcomes as toasts only and resume after auto-compaction
+2026-10-16	5e15c3ab	CodeJuggernaut/fast-jev-compaction	feat: count dropped relays and persist a bounded last-compaction record
+2026-10-16	6de3046b	poindexter12/fast-systemone-compaction	Stop reporting a precomputed compaction as one that landed
+2026-10-16	6eadf9f4	poindexter12/fast-systemone-compaction	Trim long Bash output before the model sees it, when asked to
+2026-10-16	6fdcca20	sinsforeal/fast-jev-compaction	Release Jev 0.5.9: keep the session color across the handoff clear
+2026-10-16	700437e6	poindexter12/fast-systemone-compaction	Correct four stale claims in the architecture map
+2026-10-16	7800dda3	CodeJuggernaut/fast-jev-compaction	test: cover the registered session.compact handler end to end
+2026-10-16	83bb8665	sinsforeal/fast-jev-compaction	Remove merged notebook (jev window)
+2026-10-16	92d0f64b	aleksvega/fast-jev-compaction	Allow any provider key: JEV_API_KEY/JEV_BASE_URL/JEV_MODEL overrides; OpenRouter stays the default
+2026-10-16	9db79f46	poindexter12/fast-systemone-compaction	Relabel the graph communities
+2026-10-16	afe87e31	poindexter12/fast-systemone-compaction	Refresh the codebase map and graph for the archive feature
+2026-10-16	bb4add15	poindexter12/fast-systemone-compaction	Document the archive callback and archiveResults
+2026-10-16	c2ac515a	sinsforeal/fast-jev-compaction	0.5.10: per-tree handoff window override via <handoffDir>/window.json
+2026-10-16	c5ca9234	sinsforeal/fast-jev-compaction	0.5.12: per-tree idle warm via window.json (idleWarmMinutes, idleWarmMax)
+2026-10-16	c7a614e0	adapt-to-it/context-fold	Migrate to the 2.1.301 hooks API, log decisions to file, reuse precomputed compactions
+2026-10-16	ca4b1777	sinsforeal/fast-jev-compaction	Idle cache warm: opt-in fork keepalive (idleWarmMinutes, idleWarmMax), 0.5.11
+2026-10-16	d1487e0f	sinsforeal/fast-jev-compaction	0.5.13: color carry walks the session chain, color.json cache, no-record vs read-error logs
+2026-10-16	d52bce34	poindexter12/fast-systemone-compaction	Ask System One which chunks of command output the agent still needs
+2026-10-16	d619a93e	poindexter12/fast-systemone-compaction	Document the opt-in Bash output trimming
+2026-10-16	edb6adfb	LonosCurse/fast-jev-compaction	fix(hooks): queue /compact from turn.complete instead of $.session.compact (#21)
+2026-10-16	fe7fd316	poindexter12/fast-systemone-compaction	Stop text truncation splitting surrogate pairs
+2026-10-17	08383c37	kevinb6e/fast-jev-compaction	fix(opencode): make the key-shape rule decide the variable everywhere
+2026-10-17	133a4896	kevinb6e/fast-jev-compaction	test(opencode): pin the provider ladder the adapter should share
+2026-10-17	205488a6	kevinb6e/fast-jev-compaction	Bump to 0.5.7 so the provider-ladder fix reaches installed plugins
+2026-10-17	3105140b	kevinb6e/fast-jev-compaction	fix(bump): re-sync package-lock.json through npm, and guard it
+2026-10-17	4721b414	vchaindz/fast-jev-compaction	Add a baseUrl plugin option for self-hosted System One servers
+2026-10-17	6950764a	adapt-to-it/context-fold	Fit the Claude desktop app: engine-timed compaction, short toasts, status line
+2026-10-17	6a931a05	mardawi/fast-jev-compaction	Document managed-plugin install for the organization
+2026-10-17	796d59a7	kevinb6e/fast-jev-compaction	fix(opencode): restore catch-block error reporting broken by dropped-tool commit
+2026-10-17	b4704160	G-S-Rodrigues/fast-jev-compaction	This commit documents the Team/Enterprise account case, where the cc-plugin-sec-default guard skips a user-tier plugin's session.compact hook, and the managed-settings fix, with the plugin path left as a placeholder. Refs G-S-Rodrigues/GR-ai-agents#2
+2026-10-17	bb4c6963	3D-Stories/fast-jev-compaction	fix: do not wait for the record, the hook runtime has no AbortSignal.timeout (part of #17) (#19)
+2026-10-17	c4e282a8	adapt-to-it/context-fold	Quote the latest user request in the change question
+2026-10-17	f6f3ee12	kevinb6e/fast-jev-compaction	fix(opencode): unify the provider ladder onto one implementation
+2026-10-17	fabdcc15	3D-Stories/fast-jev-compaction	feat: write one record file per compaction (part of #17) (#18)
+2026-10-17	fcca2b65	adapt-to-it/context-fold	Drop old local command echoes when compacting
+2026-10-18	00f6e39b	Podden/fast-jev-compaction	Compact by episodes, port upstream fixes, add an optional condenser stage
+2026-10-18	05a44c5a	artyomx33/fast-jev-compaction	feat: no silent drops — digests, per-session ledger, recent-human-turn pin, post-compaction notice; 0.4.0
+2026-10-18	0a168f92	artyomx33/fast-jev-compaction	feat(hook): skip instead of the built-in summary when the recent turns pin everything; 0.4.1
+2026-10-18	32f19017	artyomx33/fast-jev-compaction	chore: hook default preserveRecentHumanTurns 3 (owner pick 2026-10-18)
+2026-10-18	3560c355	artyomx33/fast-jev-compaction	0.4.1: skip instead of the built-in summary when the recent turns pin everything (#8)
+2026-10-18	449c8e90	artyomx33/fast-jev-compaction	fix(hook): call $.fs at the call site — the engine refuses $.fs passed as a value
+2026-10-18	477cb4d7	aradox/jev-relay	Fix SDK auto-compaction with guarded queued compact command
+2026-10-18	54e17dd1	Podden/fast-jev-compaction	Add a replay benchmark over local Claude Code sessions
+2026-10-18	54f78ad1	Podden/fast-jev-compaction	Let the hook pass maxConcurrentCondense through
+2026-10-18	a424457d	artyomx33/fast-jev-compaction	0.4.0: no silent drops — digests, ledger, recent-human-turn pin, post-compaction notice (#7)
+2026-10-18	eb28e359	adapt-to-it/context-fold	Rimuove i turni vecchi su argomenti chiusi, fissa jev-1.13.0
+2026-10-19	17e856b6	aradox/jev-relay	fix: truncate dropped tool results on a code point boundary
+2026-10-19	1baf315e	aradox/jev-relay	Fix lone surrogates from slice() cuts in truncate and abridge
+2026-10-19	22409d9f	aradox/jev-relay	fix: make the per-call decision log opt-in (logDecisions, off by default)
+2026-10-19	2697abf0	aradox/jev-relay	Record integrated release verification results
+2026-10-19	372a70a3	brain-lab-research/fast-jev-compaction	let a writing call lose its output, not its record
+2026-10-19	45fb1078	aradox/jev-relay	Release Jev Relay 0.4.0 with reviewed upstream reliability fixes
+2026-10-19	76352938	aradox/jev-relay	Cap each Jev request at 128 questions, not just its token budget
+2026-10-19	8de76a8c	aradox/jev-relay	fix: redact credential fields from Jev state
+2026-10-19	99ccfaa0	aradox/jev-relay	Bound Jev waits in the Claude Code compaction hook
+2026-10-19	ccc4d74d	adapt-to-it/context-fold	Ignora gli avvisi del motore, fonde i segnaposti, restringe lasting
+2026-10-19	ce3f0f71	aradox/jev-relay	fix(state): charge dense runs (hex, UUIDs, base64) ~3 chars per token in estimateTokens
+2026-10-19	d182dea2	aradox/jev-relay	Introduce Jev Relay fork and installation guide
+2026-10-19	e491b9fe	aradox/jev-relay	Rename plugin and marketplace to Jev Relay
+2026-10-19	fb6c4922	aradox/jev-relay	Let the plugin hook take a System One base URL
+2026-10-20	14b558b6	Lexus2016/fast-jev-compaction	Record the second review and the redaction limits in FORK.md
+2026-10-20	15923159	Lexus2016/fast-jev-compaction	Make the per-call decisions log opt-in (logDecisions, default off)
+2026-10-20	16342234	Lexus2016/fast-jev-compaction	Add CI: typecheck, tests and npm audit on Node 22
+2026-10-20	19a69806	Lexus2016/fast-jev-compaction	Catch a failed or overrunning session.compact hook with the same policy
+2026-10-20	1eec67d9	Lexus2016/fast-jev-compaction	Close redaction bypasses found in review
+2026-10-20	215e36be	Lexus2016/fast-jev-compaction	Cap each Jev request at 128 questions, not just its token budget
+2026-10-20	2ef21ae7	Lexus2016/fast-jev-compaction	Share the redacting Jev asker between the hook and JevClient
+2026-10-20	41695087	adapt-to-it/context-fold	Segnaposto con le richieste intere, lasting più largo, un nuovo tentativo su Jev
+2026-10-20	44d871e7	Lexus2016/fast-jev-compaction	fix: forward-compatible typecheck and plugin metadata
+2026-10-20	4866025e	Lexus2016/fast-jev-compaction	Redact quoted and very short passwords whole; stop the work however the wait ends
+2026-10-20	4e05b45d	Lexus2016/fast-jev-compaction	Stop starting Jev requests after the deadline; keep unasked calls whatever the threshold
+2026-10-20	57cdaae5	LucioPg/fast-jev-compaction	local patch: Laya backend (POST {base}/ask, choice protocol, default http://127.0.0.1:8000)
+2026-10-20	59efa424	Lexus2016/fast-jev-compaction	Stop retrying auto-compact in headless sessions
+2026-10-20	5e7f7ea3	Lexus2016/fast-jev-compaction	Keep every call: stub unneeded ones, rewrite only result messages
+2026-10-20	5f269dee	Lexus2016/fast-jev-compaction	Release 0.4.0 as the maintained Lexus2016 fork: README, FORK.md audit log, CHANGELOG, own marketplace
+2026-10-20	5f3245e6	Lexus2016/fast-jev-compaction	Redact secrets from the Jev request, once per compaction
+2026-10-20	60c67e7a	Lexus2016/fast-jev-compaction	Document the auto escalation, the stub floor, the note wording and the live checks
+2026-10-20	657d29a3	LucioPg/fast-jev-compaction	local patch: use Jev protocol directly on Laya /v1/systemone (drop /ask choice bridge)
+2026-10-20	69989aa8	Lexus2016/fast-jev-compaction	fix: keep surrogate pairs whole when cutting text for the Jev state (#128)
+2026-10-20	6a181162	Lexus2016/fast-jev-compaction	Upgrade vitest from 2.1.8 to 5.0.5
+2026-10-20	6a442236	Lexus2016/fast-jev-compaction	Fall back to the built-in summary only on the engine's auto compaction
+2026-10-20	6ea7f20c	Lexus2016/fast-jev-compaction	Tell the model not to repeat calls that changed something; never grow a result
+2026-10-20	719d6e4b	sinsforeal/fast-jev-compaction	Remove merged notebook (order delivery)
+2026-10-20	74dfc612	Lexus2016/fast-jev-compaction	fix: guard automatic compaction hook events
+2026-10-20	7dfd79b7	Lexus2016/fast-jev-compaction	Log one line per compaction; move counts and redaction count behind logDecisions
+2026-10-20	7eaec63c	Lexus2016/fast-jev-compaction	fix(state): charge dense runs (hex, UUIDs, base64) ~3 chars per token in estimateTokens
+2026-10-20	7ec154be	Lexus2016/fast-jev-compaction	Keep short stub outputs verbatim; on auto compaction, drop stubs before summarising
+2026-10-20	8bf741a0	Lexus2016/fast-jev-compaction	Ask Jev in windows for long sessions; settle reduced results; bound requests
+2026-10-20	8d5fe718	Lexus2016/fast-jev-compaction	Bound Jev waits in the Claude Code compaction hook
+2026-10-20	9595f2cf	Lexus2016/fast-jev-compaction	fix: truncate dropped tool results on a code point boundary
+2026-10-20	ad76e4d2	Lexus2016/fast-jev-compaction	Redact secret-named and token-shaped settings.env values as known secrets
+2026-10-20	afc313ff	sinsforeal/fast-jev-compaction	0.5.14: carry a pending handoff order as context on the next prompt; log own submit result
+2026-10-20	b0e20fef	Lexus2016/fast-jev-compaction	Close the redaction gaps found in the 0.4.1 audit
+2026-10-20	b4a23f93	Lexus2016/fast-jev-compaction	Drop the remaining type assertions from src and hooks
+2026-10-20	ce7763b8	poindexter12/fast-systemone-compaction	Refresh the codebase map and graph for the output trimmer
+2026-10-20	e4088363	Lexus2016/fast-jev-compaction	Say in every compaction note that the output was read in full when the call ran
+2026-10-20	ed0a8821	Lexus2016/fast-jev-compaction	Replace lone surrogates in the request's strings, not in its JSON text
+2026-10-20	ed4bbe1b	Lexus2016/fast-jev-compaction	Validate Jev answers and bound the probability and percent options
+2026-10-20	f381a155	Lexus2016/fast-jev-compaction	Record the independent review and its fixes in FORK.md and the changelog
+2026-10-20	f7b62a04	Lexus2016/fast-jev-compaction	Release 0.5.0: audit fixes, documented
+2026-10-21	12f264b7	LucioPg/fast-jev-compaction	debug: log diagnostico richieste Jev + proxy 8001 (temporaneo)
+2026-10-21	1d6130ce	adapt-to-it/context-fold	Riassunto scritto da Haiku invece che dal modello della sessione
+2026-10-21	1d8a81f1	fagemx/fast-jev-compaction	Add an OpenCode plugin
+2026-10-21	369c42f9	LucioPg/fast-jev-compaction	debug: compactAtPercent=0 + log turn-complete (temporaneo)
+2026-10-21	4c9b7590	shengsuan/fast-jev-compaction	feat: and env config TYPESAFE_BASE_URL and TYPESAFE_MODEL.
+2026-10-21	4d573922	adapt-to-it/context-fold	Riassunto integrato più raro e più incisivo
+2026-10-21	67450379	adapt-to-it/context-fold	Senza argomenti chiusi riassume solo la metà più vecchia
+2026-10-21	76d58d9b	LucioPg/fast-jev-compaction	chore: rimosso debug logging, soglia auto-compact a 60
+2026-10-21	81d65be1	LucioPg/fast-jev-compaction	feat: compaction a macro-categorie per sessioni lunghe
+2026-10-21	8cdae8a7	LucioPg/fast-jev-compaction	feat: hook PreCompact ufficiale Claude Code - diagnostica Jev su transcript reale
+2026-10-21	8e6fb2b5	adapt-to-it/context-fold	README: come compatta il plugin dalla 0.7
+2026-10-21	bfdf7762	LucioPg/fast-jev-compaction	fix: cap state a caratteri (maxStateChars) - stimatore token sballa su contenuto URL/JSON-denso (413 laya-serve)
+2026-10-21	c2b43c87	adapt-to-it/context-fold	Invia come prossimo prompt il testo scritto dopo /compact
+2026-10-21	c7c1c2a7	adapt-to-it/context-fold	Riassume con il compact integrato solo i messaggi su argomenti chiusi
+2026-10-21	d9175634	LucioPg/fast-jev-compaction	debug: log fasi hook e fit (start/fit-start/fit-done/requests)
+2026-10-21	dff011d6	adapt-to-it/context-fold	Il riassunto integrato legge i risultati già accorciati
+2026-10-21	e8e8a287	3D-Stories/fast-jev-compaction	fix: read tool inputs as decoded strings and refuse a replay under 100 points (part of #20)
+2026-10-21	ec32a636	platformx-os/fast-jev-compaction	Add baseUrl option so the hook can call Jev through OpenCode Zen
+2026-10-21	eeca0907	LucioPg/fast-jev-compaction	debug: errore compaction su file (temporaneo)
+2026-10-21	fd780dd3	3D-Stories/fast-jev-compaction	feat: add a replay of cut-and-save against main's rule, with real numbers (part of #20)
+2026-10-22	24440545	adapt-to-it/context-fold	Avviso del compact integrato solo quando lo usa davvero
+2026-10-22	309f7cfc	kevinb6e/fast-jev-compaction	chore(release): 0.6.0
+2026-10-22	3904937a	tobalaka/fast-jev-compaction	Use the haiku alias for the scoring subagent
+2026-10-22	39bb4510	sinsforeal/fast-jev-compaction	Remove merged notebook (root drift)
+2026-10-22	3fa21b1b	lotar/fast-jev-compaction	chore: pin Node engines to supported LTS lines and fix dev-dep advisories
+2026-10-22	56813344	tobalaka/fast-jev-compaction	Score compaction with a Haiku 5.5 subagent instead of the Jev API
+2026-10-22	72caf4be	Lexus2016/fast-jev-compaction	Release 0.5.1: erase unneeded calls on /compact and plugin requests too
+2026-10-22	82b7bbff	kevinb6e/fast-jev-compaction	feat(env): read FAST_JEV_MODEL and the env endpoint in the library and hook
+2026-10-22	93440c13	sinsforeal/fast-jev-compaction	Fix handoff root drift into var/handoffs (0.5.15)
+2026-10-22	98057b84	shengsuan/fast-jev-compaction	update version
+2026-10-22	bec40218	Lexus2016/fast-jev-compaction	Release 0.5.2: redact provider errors, tighten the removal tests
+2026-10-22	c5ee951c	poindexter12/fast-systemone-compaction	Add an omp extension that compacts through the built-in judge (#12)
+2026-10-22	cf2e3627	adapt-to-it/context-fold	Il testo dopo /compact parte come parole dell'utente
+2026-10-22	e9faa1a1	shengsuan/fast-jev-compaction	插件配置菜单中加入 base URL 配置项
+2026-10-23	0ce1bcdd	tobalaka/fast-jev-compaction	Drop the scorer's peer hand-back message instead of only task notifications
+2026-10-23	1fb3123c	kevinb6e/fast-jev-compaction	feat(env): FAST_JEV_* threshold parity across Claude Code and OpenCode
+2026-10-23	265c4509	poindexter12/fast-systemone-compaction	Refresh the codebase map and graph for the omp extension (#13)
+2026-10-23	3495df7d	tobalaka/fast-jev-compaction	Keep the scorer subagent's finish notification out of the chat
+2026-10-23	734c2a65	BG-BGI/fast-jev-compaction	chore: bump vitest 2.1.8 -> 4.1.12 to clear 10 dependabot alerts
+2026-10-23	975d0c80	tobalaka/fast-jev-compaction	Log non-composer prompt.submit events to diagnose the scorer notification
+2026-10-23	cb9bedda	poindexter12/fast-systemone-compaction	Never drop a tool call in a message stating a standing constraint (#14)
+2026-10-23	f257c87f	poindexter12/fast-systemone-compaction	Refresh the codebase map and graph for the protect threshold (#15)
+2026-10-24	1019fe8c	adapt-to-it/context-fold	Manifest: autore e proprietario adapt-to-it
+2026-10-24	32cd2f79	poindexter12/fast-systemone-compaction	Summarize only what the judge dropped, behind an off-by-default option (#16)
+2026-10-24	3326ecf5	sinsforeal/fast-jev-compaction	Retry handoff clear after cooldown, log error text, keep marker, reset on person prompt (0.5.16)
+2026-10-24	371d4716	adapt-to-it/context-fold	Log delle compattazioni spento per default
+2026-10-24	3ea90f36	adapt-to-it/context-fold	Riassunti di Haiku interi, nella lingua dell'utente, con file veri
+2026-10-24	5196d10a	sinsforeal/fast-jev-compaction	Remove merged notebook (clear retry)
+2026-10-24	7bf4587c	rldyourmnd/fast-jev-compaction	[skip ci] Preserve Amsterdam branch grok/jev-hardening
+2026-10-24	aa3fc511	rldyourmnd/fast-jev-compaction	[skip ci] Preserve Amsterdam branch contrib/compaction-hardening
+2026-10-24	abbb362d	adapt-to-it/context-fold	README riscritto per il fork
+2026-10-25	5857d6f3	erencivril/fast-jev-compaction	Add OpenCode V2 plugin and route Jev through OpenRouter
+2026-10-25	82075a8a	erencivril/fast-jev-compaction	Document the fork: OpenCode + OpenRouter quick start
+2026-10-25	8a5b1c62	poindexter12/fast-systemone-compaction	Relabel graphify communities and add the graph merge driver attribute (#19)
+2026-10-25	8a9df94a	poindexter12/fast-systemone-compaction	Catch the docs up to the protect question and summarizeDropped (#18)
+2026-10-25	8c6883a5	aleksvega/fast-jev-compaction	Sanitize test fixture path in the gate self-test
+2026-10-25	dd0b91fb	adapt-to-it/context-fold	Regole di progetto reinserite dopo il riassunto
+2026-10-25	e913a880	poindexter12/fast-systemone-compaction	Report protected calls in the decision summary (#17)
+2026-10-26	030f067b	johncoopertr/fast-jev-compaction	Retry with fallback-sized state when every hosted model is cold
+2026-10-26	1390ce1a	ibernato/fast-jev-compaction	fix: fall back to a /compact prompt for auto-compact in headless sessions
+2026-10-26	24f15472	dougcunha/fast-jev-compaction	Add the autoAction option: hand off automatically at compactAtPercent
+2026-10-26	2d20fb0b	sinsforeal/fast-jev-compaction	0.5.17: type /clear into the session console when the host refuses the plugin clear after a stop
+2026-10-26	4a28915e	dougcunha/fast-jev-compaction	Add the /jev-handoff command: clear and continue with the pruned history
+2026-10-26	5066cfc5	dougcunha/fast-jev-compaction	Add OpenRouter/OpenCode providers and a session handoff script
+2026-10-26	71ff90ff	johncoopertr/fast-jev-compaction	Read the decision key from a command
+2026-10-26	89ed520b	poindexter12/fast-systemone-compaction	Refresh the graph after the label merge (#20)
+2026-10-26	8babbfb7	johncoopertr/fast-jev-compaction	Bump plugin to 0.4.1
+2026-10-26	99f6983e	johncoopertr/fast-jev-compaction	Ask a cascade of decision models instead of Jev
+2026-10-26	9a7ae145	johncoopertr/fast-jev-compaction	Match the marketplace entry to the bumped plugin version
+2026-10-26	a2efdcad	johncoopertr/fast-jev-compaction	Harden the decision-model cascade and add a fallback model
+2026-10-26	a79ba7c1	johncoopertr/fast-jev-compaction	Show skipped decision models in the compaction toast
+2026-10-26	dc1b06a5	johncoopertr/fast-jev-compaction	Report every decision-model call as it is made
+2026-10-26	ea240ede	Lexus2016/fast-jev-compaction	Add a 30-second demo near the top of the README (#1)
+2026-10-26	f4f985e2	sinsforeal/fast-jev-compaction	Remove merged notebook (clear console fallback)
+2026-10-26	f89dd9d5	BG-BGI/fast-jev-compaction	feat(result): collapse repeat runs and segment over-long lines before scoring
+2026-10-27	01bbe709	kevinb6e/fast-jev-compaction	fix(omp): widen the derived summary ceiling to 20% of the context
+2026-10-27	9fbadf23	sinsforeal/fast-jev-compaction	tests: module-loaded receipt expects 0.5.18
+2026-10-27	a10bf804	kevinb6e/fast-jev-compaction	fix(omp): scale the summary ceiling with the context being compacted
+2026-10-27	a196fd8f	sinsforeal/fast-jev-compaction	0.5.18: idle warm resets on activity and clear (tk-9acs)
+2026-10-27	e16cff46	sinsforeal/fast-jev-compaction	WIP idle warm: reset on activity, drop timers of a cleared session, ping only after real idle (idle-warm.ts; wiring and tests pending)
+2026-10-27	e389297d	sinsforeal/fast-jev-compaction	Idle warm: wire append touch and arm epoch in fast-jev.ts, tests with faked Date, 0.5.18 changelog and README
+2026-10-29	22bcd6a2	sinsforeal/fast-jev-compaction	0.5.20: fix load failure of 0.5.19 (store.delete?. read as a value by the host loader)
+2026-10-29	247fbc67	sinsforeal/fast-jev-compaction	0.5.19: standing handover (window.json standing, backstop writer, fresh-start clear, resume context)
+2026-10-29	32575d09	sinsforeal/fast-jev-compaction	0.5.22: standing resume line names the after-handover steps (required reading)
+2026-10-29	8e77d748	sinsforeal/fast-jev-compaction	0.5.21: restart_windows' typed first prompt is not the User (standing quiet clock)
+2026-10-29	b6d64651	LonosCurse/fast-jev-compaction	feat(compact): skip Jev when the minimum reduction is out of reach
+2026-10-29	fe26f91b	LonosCurse/fast-jev-compaction	feat(compact): skip Jev when the minimum reduction is out of reach (#22)
+2026-10-30	1d0d96ce	Oviainc/fast-jev-compaction-ovia-inc	Add Ovia Inc fork note: Jev-based context compaction, upstream credit, license
+2026-10-30	38cf04e7	Gennaro911/fast-jev-compaction	hook: fall back to Jev on OpenRouter when only OPENROUTER_API_KEY is set
+2026-10-30	77b21ac3	Podden/fast-jev-compaction	Read both reply shapes of $.model.complete in the Claude condenser
+2026-10-30	84bdf781	Gennaro911/fast-jev-compaction	hook: read Jev API keys with literal $.env.get names
+2026-10-30	9288c0ea	Podden/fast-jev-compaction	commit
+2026-10-30	d7ce0afc	Gennaro911/fast-jev-compaction	ci: merge upstream into the fork daily
+2026-11-01	16e56199	NourEldinShobier/smart-jev-compact	feat(lib): local compaction, answer cache and archived-result paths
+2026-11-01	1c2c2ded	NourEldinShobier/smart-jev-compact	fix(state): charge dense runs (hex, UUIDs, base64) ~3 chars per token in estimateTokens
+2026-11-01	22d1c3b8	NourEldinShobier/smart-jev-compact	chore: check files out with LF line endings
+2026-11-01	2e5610f6	NourEldinShobier/smart-jev-compact	docs: describe smart timing (adviser), modes, command and config
+2026-11-01	3164da17	NourEldinShobier/smart-jev-compact	fix: keep a rebuilt message's handle so parallel tool-call groups stay on one message (#137)
+2026-11-01	3b48c4b5	NourEldinShobier/smart-jev-compact	chore: track both upstreams in UPSTREAM.lock.json and watch them weekly
+2026-11-01	3ba749cd	NourEldinShobier/smart-jev-compact	fix: truncate dropped tool results on a code point boundary
+2026-11-01	453cb01e	NourEldinShobier/smart-jev-compact	fix: explain HTML 403 responses from the Jev endpoint (upstream #101)
+2026-11-01	486b4c99	NourEldinShobier/smart-jev-compact	fix: credit the dropped-call note to the turn's narration message
+2026-11-01	4d17493f	NourEldinShobier/smart-jev-compact	fix: mark dropped tool calls in assistant narration
+2026-11-01	4f7ce8a5	NourEldinShobier/smart-jev-compact	fix: validate keepThreshold and probabilities, ignore inherited answer keys, never act on pinned calls (upstream #40-#42)
+2026-11-01	5a98ad84	NourEldinShobier/smart-jev-compact	feat(adviser): adapt the vendored adviser to the merged plugin
+2026-11-01	5f2baa68	NourEldinShobier/smart-jev-compact	fix: replace lone surrogates before sending state to Jev (upstream #157)
+2026-11-01	69d22ef4	NourEldinShobier/smart-jev-compact	fix(adviser): merge upstream PR #71 (broader secret redaction)
+2026-11-01	6eb3eeb7	NourEldinShobier/smart-jev-compact	fix: redact credential fields from Jev state
+2026-11-01	719678fa	NourEldinShobier/smart-jev-compact	fix: stop retrying auto-compact in headless sessions (upstream #125)
+2026-11-01	72767538	NourEldinShobier/smart-jev-compact	feat: redact secret-shaped values from the Jev request (upstream #98, #64)
+2026-11-01	a5a04d28	NourEldinShobier/smart-jev-compact	refactor: redact in buildJevRequest so JevClient users are covered too
+2026-11-01	a9fff29b	NourEldinShobier/smart-jev-compact	fix: reject out-of-range Jev probabilities (upstream #27)
+2026-11-01	abf991db	NourEldinShobier/smart-jev-compact	feat: add dropCalls option to stub a no-longer-needed call (upstream #83)
+2026-11-01	b1bc4adb	NourEldinShobier/smart-jev-compact	build: use Vite+ (vp test, vp check) and tsrs, add CI
+2026-11-01	dacecd23	NourEldinShobier/smart-jev-compact	feat(hook): quiet compaction, precompute scoring, local mode and drawer files
+2026-11-01	e00360c5	NourEldinShobier/smart-jev-compact	docs: describe the fork, privacy, modes and files; add CHANGELOG
+2026-11-01	e0f5a489	NourEldinShobier/smart-jev-compact	chore(adviser): vendor compact-adviser claude-mod at 37fa1a6 (v0.1.14)
+2026-11-01	f533bb9c	NourEldinShobier/smart-jev-compact	feat: load compactor and adviser from one hooks module
+2026-11-04	358604e4	LonosCurse/fast-jev-compaction	feat(hooks): write a per-compaction run log (#23)
+2026-11-04	3758911c	shengsuan/fast-jev-compaction	feat: prune low-value unit tests after turn.complete compaction
+2026-11-04	5af8f899	LonosCurse/fast-jev-compaction	chore(release): bump plugin version to 0.4.5 (#26)
+2026-11-04	806f5c9f	LonosCurse/fast-jev-compaction	chore(release): bump plugin version to 0.4.4 (#24) (#24)
+2026-11-04	de310ded	shengsuan/fast-jev-compaction	chore: bump plugin version to 0.3.2
+2026-11-04	e4232e02	LonosCurse/fast-jev-compaction	feat(hooks): resume the task after an auto-compaction (#25)
+2026-11-04	f0790341	Lexus2016/fast-jev-compaction	docs: clarify compaction loss and demo scope
+2026-11-04	ff8a985e	shengsuan/fast-jev-compaction	update version
+2026-11-05	10d41162	FlintWave/metzger	feat: default to local Ollama decision models (#1)
+2026-11-05	1a0f7089	king-kloy/fast-jev-compaction	fix: defer auto-compact until the turn has ended (#1)
+2026-11-05	35ce92aa	sinsforeal/fast-jev-compaction	notebook of the merged warm-under-min worker removed
+2026-11-05	5c90dd24	FlintWave/metzger	feat: default to local Ollama decision model instead of TypeSafe API
+2026-11-05	66fa69d8	FlintWave/metzger	docs: update README and version for FlintWave local-Ollama fork
+2026-11-05	73014ecf	WanderingStardust79/fast-jev-compaction	Make mattb/main the default so the weekly upstream check runs
+2026-11-05	8adf244a	sinsforeal/fast-jev-compaction	0.5.23: standing tree under minTokens gets the plain idle warm ping again
+2026-11-05	be2667e9	FlintWave/metzger	fix: add IPv6 loopback to localhost detection, add default to plugin schema
+2026-11-05	d0a1d35c	deorozindo/fast-jev-compaction	feat(hook): endereço do Jev por JEV_BASE_URL e modelos em ordem de recuo
+2026-11-05	dd5b6f7a	deorozindo/fast-jev-compaction	fix(hook): $.env.get com nome literal, como o validador do Claude Code exige
+2026-11-06	00beccb9	FlintWave/metzger	docs: update distill model tags to kaineone/metzger:distill-*
+2026-11-06	06f0181a	FlintWave/metzger	Skip subagent turns, compact after the turn, cap request size (#7)
+2026-11-06	09af05d9	FlintWave/metzger	docs: mention memorygraph-bridge companion plugin
+2026-11-06	0c131c62	FlintWave/metzger	feat: add chat-API backend for distilled decision models
+2026-11-06	206f55ae	FlintWave/metzger	fix: use full kaineone/metzger namespace in default model name
+2026-11-06	282a4807	adapt-to-it/context-fold	Regola della lingua reinserita dopo il compact
+2026-11-06	2995c9c0	FlintWave/metzger	fix: cap token budgets to model context window, rename hooks module
+2026-11-06	3c7e75e4	FlintWave/metzger	fix: prefer num_ctx over model_info.context_length in parseNumCtx
+2026-11-06	45c21077	FlintWave/metzger	chore: marketplace cleanup and author fix (#5)
+2026-11-06	4b3ff68a	FlintWave/metzger	docs: clean up AI writing patterns in README
+2026-11-06	4ec58c7d	CodeJuggernaut/fast-jev-compaction	fix: staple session notes once, on the last kept message
+2026-11-06	697d9651	shengsuan/fast-jev-compaction	feat: add slash command /prune-tests
+2026-11-06	82e52894	FlintWave/metzger	fix: keep plugin repo under FlintWave, models under kaineone
+2026-11-06	8abdc52b	shengsuan/fast-jev-compaction	fix: load function hook module and serve /prune-tests
+2026-11-06	8ffd1fec	FlintWave/metzger	feat: rename to Metzger, switch to kaineone org
+2026-11-06	9d4f52d9	FlintWave/metzger	Add /metzger:status, fix model-name handling (#8)
+2026-11-06	ab4e88e0	FlintWave/metzger	feat: add chat-API backend for distilled decision models
+2026-11-06	cc2f85b9	FlintWave/metzger	Drop TypeSafe cloud service, add plugin icon (#6)
+2026-11-06	f158e352	FlintWave/metzger	docs: tighten README wording
+2026-11-07	1c5a111d	dougcunha/fast-jev-compaction	Add a cost model, the /jev-cost command and a cost trigger
+2026-11-07	3874af2f	FlintWave/metzger	Fix compaction, chat backend and library entry point (#9)
+2026-11-08	d5444c20	brain-lab-research/fast-jev-compaction	stop forcing early compaction once Jev is silent
+2026-11-09	2ad6d607	evangelist77/fast-jev-compaction-antigravity	fix: inject systemMessage instead of internal_only checkpoint for /compact override
+2026-11-09	49a08744	evangelist77/fast-jev-compaction-antigravity	test: add unit tests for /compact hook interception
+2026-11-09	75b32ac4	evangelist77/fast-jev-compaction-antigravity	feat(antigravity): add Antigravity plugin manifest, hook adapter, and skill
+2026-11-09	b72f9c12	evangelist77/fast-jev-compaction-antigravity	feat: implement /compact interception with PreInvocation checkpoint injection
+2026-11-09	ca096e12	evangelist77/fast-jev-compaction-antigravity	refactor: address review suggestions on parameter arity and constants
+2026-11-10	834104ad	brain-lab-research/fast-jev-compaction	prefer TYPESAFE_API_KEY over OPENROUTER_API_KEY: the latter is often another tool's key
+2026-11-11	0c8f0c04	jlenzkes/fast-jev-compaction	Nudge to /compact where the host cannot compact, instead of failing every turn
+2026-11-11	1dd7b060	jlenzkes/fast-jev-compaction	Say what this fork changes and why, and name its owner in the marketplace manifest
+2026-11-11	37ceb1a0	jlenzkes/fast-jev-compaction	Keep the compacted history after a reopen: only plain user messages keep their handle
+2026-11-11	49b85cb4	jlenzkes/fast-jev-compaction	Restore upstream package-lock.json
+2026-11-11	8cee21e1	jlenzkes/fast-jev-compaction	Add dropCalls option: stub a no-longer-needed call instead of deleting it
+2026-11-11	aa3049bb	jlenzkes/fast-jev-compaction	Stub dropped calls by default: a session should never read its reports with no call behind them
+2026-11-11	ca799392	jlenzkes/fast-jev-compaction	Delete a call an earlier compaction already stubbed: a stub lasts one compaction
+2026-11-12	2461657a	sinsforeal/fast-jev-compaction	drop stray commit message file from the tree
+2026-11-12	5ea429ce	sinsforeal/fast-jev-compaction	0.5.24: disk log append survives concurrent writers (verify after write, retry)
+2026-11-12	637e7957	sinsforeal/fast-jev-compaction	notebook of the merged log-append worker removed
+2026-11-13	816703fc	adapt-to-it/context-fold	Compattazione dei subagenti lasciata al motore
+2026-11-13	dbc5f599	adapt-to-it/context-fold	Versione 0.10.2
+2026-11-14	000c9dbb	jlenzkes/fast-jev-compaction	Place mid-turn prompts as the host submits them; Jev's goal is the user's words; the module validates
+2026-11-14	09af4d08	Chamoouske/fast-laya-plugin	feat!: replace Jev with a local laya-serve backend
+2026-11-14	158b857d	jlenzkes/fast-jev-compaction	Design C, round five: heads carry the sender's words; task notices as one list; confirmation per record
+2026-11-14	163079fb	jlenzkes/fast-jev-compaction	Debug log lists each message; docs state what the probe showed
+2026-11-14	1d1321c2	jlenzkes/fast-jev-compaction	Take only text this plugin produced for a stub
+2026-11-14	1eda7163	jlenzkes/fast-jev-compaction	Ask Jev in windows when the history does not fit the state budget
+2026-11-14	24c48d92	jlenzkes/fast-jev-compaction	Guess only toward a labelled duplicate; validate what enters; keep less on disk
+2026-11-14	27fdaeff	jlenzkes/fast-jev-compaction	Put back prompts delivered beside a message, and count what was rebuilt
+2026-11-14	4d3c828e	jlenzkes/fast-jev-compaction	Put-backs carry the plugin's own frame; the record is durable, per session and settled by sight
+2026-11-14	5120fdd7	jlenzkes/fast-jev-compaction	Never count a stub as larger than the result it replaced
+2026-11-14	53979be1	jlenzkes/fast-jev-compaction	Cases for the fourth reader of 5e7344f; a prompt delivered during a compaction
+2026-11-14	5bdeb57a	jlenzkes/fast-jev-compaction	Mark every stub, short results included, so the next pass deletes it
+2026-11-14	5e7344fa	jlenzkes/fast-jev-compaction	Docs and 0.4.3: the receipt, delivered prompts, and the repository layout
+2026-11-14	5f0bb2a6	Chamoouske/fast-laya-plugin	feat: add install scripts for sh, PowerShell and cmd
+2026-11-14	708835b0	jlenzkes/fast-jev-compaction	WIP, parked: round-three ledger fixes (R1-R7) before the stateless redesign question
+2026-11-14	81373cf9	jlenzkes/fast-jev-compaction	Give up at once when the goal and pinned messages alone do not fit
+2026-11-14	8379274d	pranjalmaurya01/fast-jev-compaction	feat: Cloudflare Clef as an alternative to TypeSafe Jev
+2026-11-14	880160da	Chamoouske/fast-laya-plugin	feat: start laya-serve automatically with the agent session
+2026-11-14	8a39745b	jlenzkes/fast-jev-compaction	Design C, round six: the host process only transports bytes; one parser in TypeScript
+2026-11-14	9234eafd	jlenzkes/fast-jev-compaction	Design C: read the host's transcript at a compaction instead of keeping a ledger
+2026-11-14	95f75ad4	Chamoouske/fast-laya-plugin	chore: rename plugin to fast-laya-plugin and drop the Jev demo app
+2026-11-14	9c3f0462	jlenzkes/fast-jev-compaction	Cap Jev requests at 8 in flight and retry a 429 or 5xx once
+2026-11-14	b6546f1f	Chamoouske/fast-laya-plugin	docs: document laya-serve setup, per-call state and limits
+2026-11-14	b82376ac	jlenzkes/fast-jev-compaction	Design notes: name every way a guess can still lose or misplace words
+2026-11-14	b94fe570	jlenzkes/fast-jev-compaction	Test: a history past the state ceiling, the stub ratchet, and short-result stubs
+2026-11-14	ba7c862b	jlenzkes/fast-jev-compaction	Docs: request cap and retry, anchored stub check, note-free reduction count, pinned-only fit
+2026-11-14	bbad2c0d	jlenzkes/fast-jev-compaction	Design C: the contract in DESIGN-NOTES.md, the documents, three mutation-gap tests
+2026-11-14	e939be28	jlenzkes/fast-jev-compaction	Anchor what arrives after a receipt to the message before it
+2026-11-14	edc7973b	Chamoouske/fast-laya-plugin	docs: add handoff for the Laya backend
+2026-11-14	f54bbe4d	pranjalmaurya01/fast-jev-compaction	fix: cap requests at 64 questions (System One limit)
+2026-11-15	00eb1974	NourEldinShobier/smart-jev-compact	feat: read the TypeSafe key from a command (TYPESAFE_API_KEY_COMMAND)
+2026-11-15	2403314b	CodeJuggernaut/fast-jev-compaction	fix: compact without Jev without building Jev's request state
+2026-11-15	2b2e5e1c	jlenzkes/fast-jev-compaction	Design C, round six: three tests that kill the mutation run's survivors
+2026-11-15	4e172e1b	CodeJuggernaut/fast-jev-compaction	feat: keep the chat word for word when Jev is unavailable
+2026-11-15	527e7d91	mardawi/fast-jev-compaction	Test that pinned answers and skill text survive a full compaction
+2026-11-15	f8cec3b7	mardawi/fast-jev-compaction	Always keep AskUserQuestion and Skill calls during compaction
+2026-11-16	08383e4c	jlenzkes/fast-jev-compaction	Refuse a list that calls or answers one tool id twice
+2026-11-16	132f1f44	sinsforeal/fast-jev-compaction	0.5.25: a reply to the User stays visible 10 min before the handoff clear
+2026-11-16	15f1ed03	jlenzkes/fast-jev-compaction	docs: record the long-run procedure's first passing first-use trial (Codex)
+2026-11-16	1c1946a9	sinsforeal/fast-jev-compaction	0.5.25 WIP: node fs tail read, reply-gate tests, unreadable warning
+2026-11-16	224a951c	jlenzkes/fast-jev-compaction	docs: add experimental generic long-run procedure and templates
+2026-11-16	399c00ff	Chamoouske/fast-laya-plugin	fix(install): update the plugin when it is already installed
+2026-11-16	51b5f254	jlenzkes/fast-jev-compaction	feat: add long-runs Claude Code skill entrypoint
+2026-11-16	54cc5aab	jlenzkes/fast-jev-compaction	docs: separate startup provenance from worker scope
+2026-11-16	586198cd	jlenzkes/fast-jev-compaction	docs: derive bootstrap values without a host round trip
+2026-11-16	58e2f1a8	jlenzkes/fast-jev-compaction	Hand one turn's parallel calls back as one message, their results as the next
+2026-11-16	704b3f3b	jlenzkes/fast-jev-compaction	README: why the plugin is Claude Code only
+2026-11-16	70c5a7a8	Chamoouske/fast-laya-plugin	feat: keep laya-serve running with a login service
+2026-11-16	9602dfd5	jlenzkes/fast-jev-compaction	docs: introduce experimental long runs in README and fork notes
+2026-11-16	9e4b4b12	jlenzkes/fast-jev-compaction	Join a turn's results across text between them; hand back no list that breaks the pairing
+2026-11-16	a2653811	jlenzkes/fast-jev-compaction	0.5.1: the parallel-call fix
+2026-11-16	b1411ba4	jlenzkes/fast-jev-compaction	docs: define portable minimum tool-probe acceptance
+2026-11-16	b90a2289	jlenzkes/fast-jev-compaction	docs: close bootstrap and recovery gaps from first-use trial
+2026-11-16	d13560e6	sinsforeal/fast-jev-compaction	WIP 0.5.25: reply-visible gate before the handoff clear (code, typechecks, no tests, not run)
+2026-11-18	1b99f91f	sinsforeal/fast-jev-compaction	0.5.26: reply hold fails closed, reads the transcript without sh, standing clear gated
+2026-11-18	26310c02	shengsuan/fast-jev-compaction	feat: add slash command /prune-comments
+2026-11-18	2bdb56f6	sinsforeal/fast-jev-compaction	0.5.27: the host object is never bound to a second name (0.5.26 failed to load), contract test added
+2026-11-18	358f504c	sinsforeal/fast-jev-compaction	WIP 0.5.26: reply hold reads the transcript through the host fs and fails closed
+2026-11-18	ad64bf56	NourEldinShobier/smart-jev-compact	fix: stop the scroll jump on compaction and guard subagent turns
+2026-11-18	c9401b47	sinsforeal/fast-jev-compaction	0.5.26: drop the 30 min active window, a reply ending a long turn of his is held like any other
+2026-11-18	cee3e53a	adapt-to-it/context-fold	Haiku sceglie il taglio quando Jev non risponde
+2026-11-18	dca184f1	sinsforeal/fast-jev-compaction	WIP 0.5.26: standing gate test reads the per-clear log line, not the once-per-session WARNING
+2026-11-18	e2c46ed0	adapt-to-it/context-fold	Haiku sceglie il taglio quando Jev non risponde
+2026-11-18	feb56f7c	sinsforeal/fast-jev-compaction	0.5.28: the gate calls the host file API with no existence test (0.5.27 failed to load), contract test added
+2026-11-19	1604427e	sinsforeal/fast-jev-compaction	0.5.29: a forced handoff order repeats only after 5 quiet minutes, and the file is checked against the first order of the cycle
+2026-11-19	1a7dc00f	VelvetLabs-BluePaper/fast-jev-compaction	build(deps): Bump vite and vitest
+2026-11-19	21f5cc09	VelvetLabs-BluePaper/fast-jev-compaction	build(deps-dev): Bump source-map-js from 1.2.1 to 1.2.4
+2026-11-19	9792ce98	VelvetLabs-BluePaper/fast-jev-compaction	build(deps): Bump tinypool and vitest
+2026-11-19	c6622631	sinsforeal/fast-jev-compaction	0.5.30: a reply in a task notification turn counts when his message is within 60 min
+2026-11-19	e0b23514	VelvetLabs-BluePaper/fast-jev-compaction	build(deps): Bump @vitest/mocker and vitest
+2026-11-21	5983126f	socialadsmentor/fast-jev-compaction	Quiet compactions: toast only on errors; subagents use the built-in summary
+2026-11-22	31d82c23	Zakhvatov/fast-jev-compaction	README: present the plugin, not the fork
+2026-11-22	49d6e957	adapt-to-it/context-fold	Fold con puntatori, fold di fine turno e nuovo nome context-fold (#2)
+2026-11-22	634cb341	adapt-to-it/context-fold	Fold con puntatori, fold di fine turno e Jev spento di default
+2026-11-22	8a63c317	NourEldinShobier/smart-jev-compact	feat: save dropped tool results to the drawer by default
+2026-11-22	bcac4eb0	Zakhvatov/fast-jev-compaction	Trim the fork to the OpenCode plugin
+2026-11-22	ccadd619	adapt-to-it/context-fold	Plugin rinominato in context-fold
+2026-11-22	f67f917d	Zakhvatov/fast-jev-compaction	OpenCode plugin: Jev transports, local models, and a bench
+2026-11-23	0b164ba2	adapt-to-it/context-fold	Fold a flusso a fine turno, fold al precalcolo e sui contesti grandi (0.10.5)
+2026-11-23	1ef7f3a8	SumitCCP/fast-jev-compaction	Add ZIPCushions curtain collection FAQs export
+2026-11-23	3bc1b187	reapzyau/fast-laya-compaction	Swap TypeSafe Jev for Cloudflare Clef on Workers AI
+2026-11-23	4c252554	adapt-to-it/context-fold	Fold a flusso a fine turno, fold al precalcolo e sui contesti grandi (0.10.5) (#4)
+2026-11-23	942c61de	adapt-to-it/context-fold	Fold di fine turno anche nell'app desktop (0.10.4)
+2026-11-23	a432cc51	adapt-to-it/context-fold	Fold di fine turno anche nell'app desktop (0.10.4) (#3)
+2026-11-24	05efc34c	shengsuan/fast-jev-compaction	update prune tests
+2026-11-24	14eb6a5a	sinsforeal/fast-jev-compaction	notebook dropvisible out: merged
+2026-11-24	16d86c3c	sinsforeal/fast-jev-compaction	0.5.30: remove the 10 minute reply hold; the handoff and standing clear go at once again
+2026-11-24	4404ddef	shengsuan/fast-jev-compaction	fix: No test found in suite
+2026-11-24	5bc03113	SumitCCP/fast-jev-compaction	Add ZIPDrapes Shopify content export (products, collections, pages, SEO, FAQs)
+2026-11-24	616789e9	CodeJuggernaut/fast-jev-compaction	feat: write the auto-compact trigger reading to a file each turn
+2026-11-24	6a4e94f0	CodeJuggernaut/fast-jev-compaction	fix: never fall back to the built-in summary
+2026-11-24	7c71bff6	CodeJuggernaut/fast-jev-compaction	feat: run compaction through the shared CLI so engine updates reach live chats
+2026-11-24	921e399d	Lexus2016/fast-jev-compaction	Add Buy Me a Coffee funding link
+2026-11-24	9e73ef36	CodeJuggernaut/fast-jev-compaction	fix: keep relayed peer messages through compaction
+2026-11-25	02baf35a	sinsforeal/fast-jev-compaction	WIP 0.5.32: platform.ts calls host.env.get inside try with no existence test (0.5.31 failed to load: host?.env && ...)
+2026-11-25	1257163c	sinsforeal/fast-jev-compaction	0.5.31: one Windows check that works in the plugin host (tk-2a7dt9)
+2026-11-25	253dac65	sinsforeal/fast-jev-compaction	0.5.33: a dropped handoff order submit falls through to console typing, then the peer channel; logs the route, DROPPED only if all fail
+2026-11-25	366060ba	shengsuan/fast-jev-compaction	...
+2026-11-25	c565ba8a	sinsforeal/fast-jev-compaction	notebook: stopped at merge, hook refused
+2026-11-25	d3ee243c	sinsforeal/fast-jev-compaction	0.5.32: hooks loader refused 0.5.31 (host?.env && in platform.ts); members only called; AST contract test
+2026-11-25	e0673c5d	shengsuan/fast-jev-compaction	feat: prune-messages
+2026-11-26	06a7cd59	hencydsouza24/fast-jev-compaction	fix: properly parse Codex transcript format with array content
+2026-11-26	0fc60776	hencydsouza24/fast-jev-compaction	fix: handle Codex content array with output_text type
+2026-11-26	2f64e5ab	hencydsouza24/fast-jev-compaction	fix: correct hook paths in Codex plugin
+2026-11-26	42e7882a	kevinb6e/fast-jev-compaction	chore(benchmarks): add decision-model benchmark
+2026-11-26	46fb9491	hencydsouza24/fast-jev-compaction	fix: correct import paths for tsx in Codex hooks
+2026-11-26	b398580d	kevinb6e/fast-jev-compaction	feat(pi): wire shared adapter and release 0.8.0
+2026-11-26	b46d266e	hencydsouza24/fast-jev-compaction	feat: add OpenCode-compatible plugin
+2026-11-26	bd8bf90b	hencydsouza24/fast-jev-compaction	fix: rewrite OpenCode plugin as pure JavaScript
+2026-11-26	db3e68d9	hencydsouza24/fast-jev-compaction	fix: correct OpenCode plugin API - use ctx.plugin.hook() for hook registration
+2026-11-26	e601a579	hencydsouza24/fast-jev-compaction	docs: add gitkeep files for empty directories
+2026-11-26	eb747618	hencydsouza24/fast-jev-compaction	feat: add Codex-compatible plugin support
+2026-11-26	f9a175a9	hencydsouza24/fast-jev-compaction	revert: use correct relative imports for Codex hooks
+2026-11-27	5662d791	kevinb6e/fast-jev-compaction	fix(omp): bound in-flight Jev requests and share 429 cooldown
+2026-11-27	e3fd0b0c	kevinb6e/fast-jev-compaction	feat: default to aggressive compaction from real-transcript sweep
+2026-11-27	e8b9de7b	kevinb6e/fast-jev-compaction	fix(omp): derive summary ceiling from configured min reduction
+2026-12-01	6df0a30e	shkao/fast-jev-compaction	feat(hook): make the per-call decision log opt-in
+2026-12-01	9c82fb6b	Oviainc/fast-jev-compaction-ovia-inc	Expand the Ovia header to the full standard: OVIA section, Story, French and Spanish editions
