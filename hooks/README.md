@@ -94,9 +94,10 @@ logged too, for diagnosis. The
 `turn.complete` hook requests
 compaction when `context.percent` reaches `compactAtPercent`, after a main-loop
 turn that ended with an answer (never a subagent's turn, nor an interrupted,
-refused or failed one), with an in-flight guard. After a compaction falls back
-because Jev or the key failed, the hook neither requests early compaction nor
-nudges until a compaction succeeds: each would only bring the built-in summary
+refused or failed one), with an in-flight guard. After a compaction (a
+subagent's included) falls back on an error - Jev or the key failing, or any
+error the hook hits after Jev answered - the hook neither requests early
+compaction nor nudges until a compaction's Jev requests next succeed: each would only bring the built-in summary
 sooner; the host's own threshold and a typed `/compact` still try Jev. A host that runs Claude Code as an SDK session (VS Code, the
 desktop app, `claude -p`) refuses that request; there the hook toasts
 `context at N%: type /compact at a natural stopping point` once when context

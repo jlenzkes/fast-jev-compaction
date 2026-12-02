@@ -116,7 +116,7 @@ def main() -> int:
         tsv(out / 'new.tsv', (h for h in heads if h[2] not in before))
         print(f"{sum(1 for h in heads if h[2] not in before)} tips changed since {args.previous}", file=sys.stderr)
     if LOST:
-        print(f'INCOMPLETE: {len(LOST)} listing call(s) failed, so forks or branches are missing from every file; this is not a walk, run it again:', file=sys.stderr)
+        print(f'INCOMPLETE: {len(LOST)} listing call(s) failed, so the files lack what those calls would have listed; this is not a walk, run it again:', file=sys.stderr)
         for line in LOST:
             print(f'  {line}', file=sys.stderr)
         return 2

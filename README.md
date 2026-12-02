@@ -224,8 +224,9 @@ In VS Code and the desktop app the plugin cannot start a compaction itself, so
 when context reaches `compactAtPercent` it toasts
 `context at N%: type /compact at a natural stopping point` - once, then again
 each further 10 points. Type `/compact` as a message on its own; inside other
-text it does not run. After a compaction falls back because Jev or the key
-failed, the nudge pauses until a compaction succeeds.
+text it does not run. After a compaction falls back on an error (Jev or the
+key failing, or the hook's own; the toast names it), the nudge pauses until a
+compaction's Jev requests next succeed.
 
 To run from a checkout without installing: `CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1 claude --plugin-dir .`
 from the repository root. No publishing step is required; the marketplace is
