@@ -260,7 +260,7 @@ session's.
 |---|---|---|
 | A handle is its record's uuid | RAN, two probes, one host version | stand down, reported |
 | The path rule | RAN, probe | no file: stand down, reported |
-| The file is complete when the hook runs | RAN on manual compactions only (2 of 2); auto and precompute unmeasured | a missing handle stands down; a delivery written after the hook started, beside a rebuilt message, is lost unseen |
+| The file is complete when the hook runs | RAN on manual compactions only (2 of 2); auto unmeasured; a precompute never reaches it (skipped, FORK.md change 11) | a missing handle stands down; a delivery written after the hook started, beside a rebuilt message, is lost unseen |
 | The host keeps a rider exactly when its neighbour keeps its handle | RAN, 318 records, 4 boundaries, 0 exceptions | if the host also keeps what C puts back: a labelled duplicate, **at every later compaction** (C remembers nothing, and the host's copy is a hidden record again next time); if it drops what C leaves: today's loss, unreported |
 | Deliveries have the two shapes | RAN census, 573 of them; 295 other attachments, some shown to the model (`edited_text_file`, `hook_additional_context`, `task_status`), are not carried, as before | a new shape is not put back; a renamed field stands down (above) |
 | The transcript's lines are JSON records, one per `\n` | RAN on the real file; READ nowhere | a line that does not parse stands down |

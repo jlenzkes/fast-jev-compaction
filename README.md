@@ -24,7 +24,10 @@ built-in compaction summary with the original messages.
 
 1. Every `tool_use` is paired with its `tool_result` by `tool_use_id`. Calls in
    the first message or in the newest `preserveRecentMessages` messages are
-   pinned and never touched.
+   pinned and never touched, and so are calls to the tools in `pinnedTools`
+   wherever they sit (by default `AskUserQuestion`, `Skill`, `Agent`, `Task`,
+   `SendMessage`, `TaskStop`: re-running the tool cannot give their results
+   back).
 2. The **state** sent to Jev is the whole conversation so far, oldest first,
    with every tool result replaced by a short note (`ok, 4213 chars (omitted)`).
    Tool inputs are included, texts are included, nothing is summarized.
@@ -42,18 +45,27 @@ built-in compaction summary with the original messages.
    goal, the first message and the pinned messages alone do not fit, no window
    can, so no call is asked and every call stays. Tokens are estimated without a tokenizer (a
    word per six letters, half a token per digit, ~one per other symbol),
-   calibrated to land a little above the counts Jev reports.
+   calibrated to land a little above the counts Jev reports; a run that mixes
+   letters and digits, or is long and vowel-starved like base64, is charged at
+   least one token per three characters, since such runs do not tokenize like
+   words. Every cut (here and in the history handed back) stops short of
+   splitting a surrogate pair, and the request replaces any lone surrogate
+   that came in with the conversation, which Jev would refuse.
+   The `goal` is the configured one or the last three user prompts, followed
+   by `instructions` when given (the text typed after `/compact`).
 4. For every non-pinned call Jev gets two `noul` questions: should the **call**
    stay (knowing it was made, with its input, still matters), and should the
    **result** stay verbatim (its contents are still needed and re-running the
    tool would not do).
 5. Questions are split into as many requests as needed so state plus questions
-   stays under `maxRequestTokens` (30k by default, under Jev's 32k request
-   limit). The same state (each window's own, when windowed) is resent with
-   every request. At most 8 requests are in flight at once; a request that
-   fails with a 429 or 5xx is retried once, immediately, with no backoff,
-   because no timer is confirmed in the hook runtime (it type-checks against
-   plain ES2023). The answers are merged.
+   stays under `maxRequestTokens` (60k by default, under Jev's 64k
+   per-request limit; the state alone, under `maxStateTokens`, stays inside
+   the 32k each question may see). The same state (each window's own, when
+   windowed) is resent with every request. At most 8 requests are in flight at
+   once; a request that fails with a 429 or 5xx is retried once, after
+   1 second when the caller passes a `sleep` (the hook passes the host's
+   `$.clock.sleep`; plain ES2023 has no timer of its own), else at once. The
+   answers are merged.
 6. Decisions per call, against `keepThreshold`:
    - `keepResult ≥ threshold` → keep call and result;
    - else `keepCall ≥ threshold` → keep the call, truncate the result to its
@@ -115,10 +127,13 @@ put it in a source file.
 | `baseUrl` | `https://api.typesafe.ai/v1/systemone` | System One endpoint |
 | `fetch` | native `fetch` | Injectable fetch implementation for tests |
 | `goal` | last 3 user prompts | Ongoing task description included in the state |
+| `instructions` | none | What the user asked this compaction to keep or stress, appended to the goal (500 characters at most) |
+| `pinnedTools` | `AskUserQuestion`, `Skill`, `Agent`, `Task`, `SendMessage`, `TaskStop` | Tools whose calls and results always stay verbatim and are never offered to Jev; `[]` pins none |
+| `sleep` | none | `(ms) => Promise<void>`, waited before the one retry of a 429 or 5xx; absent, the retry is immediate |
 | `keepThreshold` | `0.5` | Minimum keep probability for a call or result to stay |
 | `preserveRecentMessages` | `6` | Newest messages never touched (the first is always kept) |
 | `maxStateTokens` | `25000` | Estimated token ceiling for the state |
-| `maxRequestTokens` | `30000` | Estimated ceiling for state plus one batch of questions |
+| `maxRequestTokens` | `60000` | Estimated ceiling for state plus one batch of questions |
 | `truncateHeadChars` | `300` | Characters of a dropped tool result retained before its note |
 | `dropCalls` | `true` in the library, `false` in the plugin | `false` turns a call Jev rates as no longer needed into a stub (tool name, input and result cut to `truncateHeadChars`) instead of deleting it; a call an earlier compaction already stubbed is deleted. A stubbed result too short to cut gets `[fast-jev-compaction stub]` appended so the next compaction recognizes it; a result counts as a stub only when it ends in this plugin's note and is no longer than a head plus the note, so a tool output that quotes a note is not one |
 
@@ -134,7 +149,8 @@ than the result it replaced.
   or shortened in the output (they are only abridged in the state Jev sees).
 - Token sizes are estimates from character counts, not a tokenizer.
 - Calibration is at the request level; a probability is not a proof that a
-  result is safe to delete. The assistant can always re-run the tool.
+  result is safe to delete. The assistant can re-run most tools; calls to the
+  `pinnedTools`, whose results re-running cannot give back, are never cut.
 - The full state is repeated with every request, so a history near the state
   ceiling costs one request per handful of questions.
 
@@ -208,7 +224,9 @@ In VS Code and the desktop app the plugin cannot start a compaction itself, so
 when context reaches `compactAtPercent` it toasts
 `context at N%: type /compact at a natural stopping point` - once, then again
 each further 10 points. Type `/compact` as a message on its own; inside other
-text it does not run.
+text it does not run. After a compaction falls back on an error (Jev or the
+key failing, or the hook's own; the toast names it), the nudge pauses until a
+compaction's Jev requests next succeed.
 
 To run from a checkout without installing: `CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1 claude --plugin-dir .`
 from the repository root. No publishing step is required; the marketplace is

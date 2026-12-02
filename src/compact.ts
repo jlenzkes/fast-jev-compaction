@@ -1,4 +1,5 @@
 import { noulAnswer } from './request.js';
+import { headOf } from './text.js';
 import { collectToolCalls, estimateTokens, fitState, goalFromMessages, isPinned } from './state.js';
 import type {
   CallAnswer,
@@ -14,15 +15,29 @@ import type {
   ToolUse,
 } from './types.js';
 
+/**
+ * Tools whose results re-running the tool cannot give back: what the user
+ * answered in a question dialog, the instructions a skill loaded, a helper's
+ * report and the id that reaches a running helper. Jev rated them like any
+ * other call: in one fork's logs it dropped 145 AskUserQuestion calls and
+ * truncated 91 more (mardawi/fast-jev-compaction PR #1, f8cec3b7; upstream PR #164).
+ */
+export const DEFAULT_PINNED_TOOLS: readonly string[] = ['AskUserQuestion', 'Skill', 'Agent', 'Task', 'SendMessage', 'TaskStop'];
+
 export const DEFAULT_OPTIONS: ResolvedCompactOptions = {
   goal: '',
+  instructions: '',
+  pinnedTools: new Set(DEFAULT_PINNED_TOOLS),
   keepThreshold: 0.5,
   preserveRecentMessages: 6,
   maxStateTokens: 25_000,
-  maxRequestTokens: 30_000,
+  maxRequestTokens: 60_000,
   truncateHeadChars: 300,
   dropCalls: true,
 };
+
+/** Milliseconds waited before retrying a request Jev answered with a 429 or 5xx. */
+export const RETRY_DELAY_MS = 1_000;
 
 /** Tokens the request envelope (`model`, key names) adds around state and questions. */
 const REQUEST_OVERHEAD_TOKENS = 20;
@@ -34,6 +49,11 @@ function finite(value: number | undefined, fallback: number): number {
 export function resolveOptions(options: CompactOptions = {}): ResolvedCompactOptions {
   return {
     goal: options.goal ?? DEFAULT_OPTIONS.goal,
+    instructions: typeof options.instructions === 'string' ? options.instructions : DEFAULT_OPTIONS.instructions,
+    pinnedTools: Array.isArray(options.pinnedTools)
+      ? new Set(options.pinnedTools.filter((name): name is string => typeof name === 'string'))
+      : DEFAULT_OPTIONS.pinnedTools,
+    ...(typeof options.sleep === 'function' ? { sleep: options.sleep } : {}),
     keepThreshold: finite(options.keepThreshold, DEFAULT_OPTIONS.keepThreshold),
     preserveRecentMessages: Math.max(
       0,
@@ -130,8 +150,9 @@ export function decideCall(
 }
 
 /**
- * Requests in flight at once. A 429 or 5xx is retried once, at once: the hook
- * runtime type-checks against plain ES2023, which has no timer to wait with.
+ * Requests in flight at once. A 429 or 5xx is retried once, after
+ * `RETRY_DELAY_MS` when the caller gave a `sleep` (the hook passes the host's
+ * `$.clock.sleep`: plain ES2023 has no timer of its own), else at once.
  */
 const JEV_CONCURRENCY = 8;
 
@@ -139,11 +160,13 @@ async function askOnce(
   asker: JevAsker,
   state: CompactionState,
   batch: readonly ToolCall[],
+  sleep: ((ms: number) => Promise<void>) | undefined,
 ): Promise<Map<string, CallAnswer>> {
   try {
     return await askBatch(asker, state, batch);
   } catch (error) {
     if (!/^Jev request failed \((?:429|5\d\d)\)/.test(String((error as Error)?.message))) throw error;
+    if (sleep) await sleep(RETRY_DELAY_MS);
     return askBatch(asker, state, batch);
   }
 }
@@ -228,8 +251,9 @@ function truncatedResultText(text: string, isError: boolean, headChars: number, 
   if (text.length <= headChars + 120) {
     return stub && !isCutResult(text, headChars) ? `${text}${text ? '\n' : ''}${STUB_NOTE}` : text;
   }
-  const head = headChars > 0 ? `${text.slice(0, headChars)}\n` : '';
-  return `${head}[fast-jev-compaction truncated ${text.length - headChars} chars of this tool result${
+  const kept = headOf(text, headChars);
+  const head = headChars > 0 ? `${kept}\n` : '';
+  return `${head}[fast-jev-compaction truncated ${text.length - kept.length} chars of this tool result${
     isError ? ' (error)' : ''
   }; re-run the tool if needed]`;
 }
@@ -237,9 +261,10 @@ function truncatedResultText(text: string, isError: boolean, headChars: number, 
 function truncatedInput(input: Record<string, unknown>, headChars: number): Record<string, unknown> {
   const json = JSON.stringify(input);
   if (json.length <= headChars + 120) return input;
+  const head = headOf(json, headChars);
   return {
-    input_head: json.slice(0, headChars),
-    note: `[fast-jev-compaction truncated ${json.length - headChars} chars of this tool input]`,
+    input_head: head,
+    note: `[fast-jev-compaction truncated ${json.length - head.length} chars of this tool input]`,
   };
 }
 
@@ -448,8 +473,12 @@ export async function compact(
 ): Promise<CompactResult> {
   const started = Date.now();
   const resolved = resolveOptions(options);
+  // A pinned tool's call is kept like a call in a pinned message, but it is
+  // not `pinned` for state fitting: a window's state carries every pinned call,
+  // and these can sit anywhere in the history.
   const calls = collectToolCalls(messages, resolved.preserveRecentMessages);
-  const candidates = calls.filter((call) => !call.pinned);
+  const keptAlways = (call: ToolCall): boolean => call.pinned || resolved.pinnedTools.has(call.tool);
+  const candidates = calls.filter((call) => !keptAlways(call));
   const charsBefore = messages.reduce((sum, message) => sum + messageChars(message), 0);
 
   let fitted: { tokens: number; stage: string } = { tokens: 0, stage: '' };
@@ -462,14 +491,14 @@ export async function compact(
       batchCalls(group.calls, group.state.tokens, resolved).map((batch) => ({ state: group.state.state, batch })),
     );
     requests = jobs.length;
-    const answered = await inPool(jobs, JEV_CONCURRENCY, (job) => askOnce(asker, job.state, job.batch));
+    const answered = await inPool(jobs, JEV_CONCURRENCY, (job) => askOnce(asker, job.state, job.batch, resolved.sleep));
     for (const map of answered) for (const [id, answer] of map) answers.set(id, answer);
   }
 
   const stale = alreadyStubbed(messages, calls, resolved.truncateHeadChars);
   const decisions = calls.map((call) =>
     decideCall(
-      call,
+      { ...call, pinned: keptAlways(call) },
       answers.get(call.id) ?? { keepCall: 1, keepResult: 1 },
       resolved,
       stale.has(call.id),

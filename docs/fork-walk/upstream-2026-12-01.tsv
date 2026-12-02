@@ -1,0 +1,165 @@
+168	PR	closed	2026-11-22	2026-11-22	Zakhvatov	Local jev models
+167	PR	open	2026-11-20	2026-11-20	chang-in	Log one short outcome line by default; add a verbose option
+166	PR	closed	2026-11-16	2026-11-16	Chamoouske	Claude/admiring bardeen wcd75c
+165	PR	open	2026-11-14	2026-11-14	dirtious15	Add critical-content protection, per-tool thresholds, keepCallTools, compactSafe
+164	PR	closed	2026-11-10	2026-11-18	Xyttra	Always keep helper-agent tool calls during compaction
+163	PR	closed	2026-11-06	2026-11-06	ErikChevalier	Drop TypeSafe cloud service, add plugin icon
+162	PR	closed	2026-11-06	2026-11-06	ErikChevalier	chore: marketplace cleanup and author fix
+161	PR	closed	2026-11-06	2026-11-06	ErikChevalier	feat: add /metzger-model slash command
+160	IS	open	2026-11-06	2026-11-06	devnoname120	any benchmarks
+159	PR	closed	2026-11-05	2026-11-05	ErikChevalier	feat: default to local Ollama decision models
+158	PR	open	2026-11-03	2026-11-03	laikmosh	Log per-call decisions only with a verbose option
+157	PR	open	2026-10-28	2026-10-28	polkm09	Replace lone surrogates before sending state to Jev
+156	PR	closed	2026-10-26	2026-10-26	johncoopertr	Ask a cascade of decision models instead of Jev
+155	PR	open	2026-10-25	2026-10-25	vipings	Ask Jev only where it matters, and add a local Ollama backend
+154	IS	open	2026-10-22	2026-10-22	lewistouchtech	Measured: a fixed keepThreshold: 0.5 is unreliable because noul calibration drifts with the shape of the state
+153	IS	open	2026-10-21	2026-10-21	Zafer-Liu	session.compact hook not available in SDK / headless sessions (incl. Claude Desktop Code tab) — auto-compact silently skipped
+152	PR	open	2026-10-21	2026-10-21	monsterlag	Document where to get a TypeSafe API key
+151	IS	open	2026-10-19	2026-11-05	MoriHiroshiDesu	session.compact is bypassed by cc-plugin-sec-default on Team organizations since Claude Code 2.1.299, so compaction silently falls back to the built-in summary
+150	IS	open	2026-10-16	2026-10-16	cosimtaiuz	Auto-compaction never runs in the Claude desktop app / SDK sessions: $.session.compact() is rejected and the error is only logged
+149	PR	open	2026-10-15	2026-10-15	ianjamesburke	Defer automatic compaction until the turn closes
+148	PR	open	2026-10-15	2026-10-15	lukebradford	Make the per-call decisions log opt-in (logDecisions, default off)
+147	IS	open	2026-10-14	2026-10-14	xiaoxiaohg8d	Discussion: Robustness of Jev-Based Context Compaction
+146	PR	open	2026-10-14	2026-10-14	chen-QaQ	Make the per-call decision log opt-in (logDecisions, off by default)
+145	IS	open	2026-10-12	2026-10-12	Sn-Kinos	Compacted session loses most of its history after --resume
+144	PR	closed	2026-10-11	2026-10-11	kevinb6e	Ignore TYPESAFE_BASE_URL when OpenRouter wins
+143	PR	closed	2026-10-11	2026-10-11	kevinb6e	Fix/jev question cap
+142	PR	open	2026-10-08	2026-10-08	vesturium	Let the plugin hook take a System One base URL
+141	PR	open	2026-10-08	2026-10-08	danexplore	Compact injected message text and long assistant replies, not only tool calls
+140	IS	open	2026-10-08	2026-10-08	danexplore	Compact injected message text (skill bodies, command output, /context), not only tool calls
+139	PR	open	2026-10-08	2026-10-08	dhruv1220	fix: keep a rebuilt message's handle so parallel tool-call groups stay on one message (#137)
+138	PR	open	2026-10-08	2026-10-08	kni927	Fall back to curl when $.http.fetch cannot resolve the host
+137	IS	open	2026-10-08	2026-10-14	0motionguy	Truncating one call of a parallel tool-call group splits its message; Claude Code then repairs the pairing with "Tool result missing"
+136	IS	open	2026-10-08	2026-10-08	leonardo-creator	Published npm tarball (0.4.1) contains a third party's logs and files absent from this repo
+135	PR	open	2026-10-08	2026-10-08	leonardo-creator	Fix lone surrogates from slice() cuts in truncate and abridge
+134	PR	open	2026-10-07	2026-10-07	EddieMurphy89	Hardening: provenance-mark compacted content and screen policy-style text (compaction is not a trust boundary)
+133	IS	open	2026-10-07	2026-10-07	ratautas	Prompts queued mid-turn are dropped by compaction
+132	PR	open	2026-10-06	2026-10-07	dhruv1220	fix: keep surrogate pairs whole when cutting text for the Jev state (#128)
+131	PR	open	2026-10-06	2026-11-25	nilhemdot	chore: bump package.json to 0.3.0 to match plugin manifest
+130	PR	closed	2026-10-05	2026-10-05	considerITman	Show unanswerable lookups and flag harness-limited gave-ups
+129	IS	open	2026-10-05	2026-10-05	orangewk	Kept assistant messages are multiplied after a session resume
+128	IS	open	2026-10-05	2026-10-19	dvakatsiienko	Lone UTF-16 surrogates from slice() cuts can reach the request body (400: invalid Unicode text)
+127	PR	closed	2026-10-04	2026-10-04	considerITman	Record the 2026-10-04 replay re-measure in the hooks README
+126	PR	open	2026-10-03	2026-10-03	zainkhatri	OpenRouter transport + cap batches per compaction
+125	PR	open	2026-10-02	2026-10-02	k-metehan	Stop retrying auto-compact in headless sessions
+124	PR	open	2026-10-02	2026-10-02	veljkomaxenergy	Hook: read endpoint from JEV_BASE_URL / TYPESAFE_BASE_URL, route sk-or- keys to OpenRouter
+123	IS	open	2026-10-02	2026-10-21	shunichi-utsuroi	Preserve a compaction marker when dropping tool calls and results
+122	PR	closed	2026-10-01	2026-10-02	deadczarvc	Install the hook's own compaction when the built-in summary it fell back to fails (stacked on #120)
+121	PR	closed	2026-10-01	2026-10-01	bajpainaman	Add Codex transcript compaction adapter
+120	PR	closed	2026-09-30	2026-10-02	deadczarvc	Size the reduction by window pressure and save reduced outputs to files (stacked on #118, #119)
+119	PR	closed	2026-09-30	2026-10-02	deadczarvc	Ask Jev in windows when the history does not fit the state budget
+118	PR	closed	2026-09-30	2026-10-02	deadczarvc	Keep non-reproducible facts when a call is dropped
+117	PR	open	2026-09-30	2026-10-01	maxmoneycash	Bound Jev waits in the Claude Code compaction hook
+116	PR	closed	2026-09-29	2026-10-02	bovel84	Reach any Jev endpoint, and read the key from a dotenv file
+115	IS	open	2026-09-29	2026-09-29	ttsoares	Feature Request :: How to adptat this use with Laya (the Open Source jev)
+114	IS	open	2026-09-28	2026-09-28	stalexxx	Does the plugin accept an OpenRouter API key? 401 authentication_error with it
+113	PR	open	2026-09-28	2026-09-28	jlestel	feat: allow custom endpoints without requiring API key
+111	PR	closed	2026-09-28	2026-10-02	NiklasWork	Queue /compact when an SDK session refuses $.session.compact
+110	PR	closed	2026-09-27	2026-11-13	s-actom	fix: truncate dropped tool results on a code point boundary
+109	IS	open	2026-09-27	2026-09-27	githonllc	Feature Request: Add support to use API KEY from Cloudflare AI Gateway to use Jev
+108	IS	open	2026-09-26	2026-10-11	andersonkoh96	No codex?
+107	IS	open	2026-09-25	2026-11-07	jayjeo	session.compact / turn.complete: precompute, subagent/fork and non-answer turns are not filtered; in-flight guard can race
+106	PR	open	2026-09-25	2026-09-25	fortytwowill	fix: forward-compatible typecheck and plugin metadata
+105	PR	open	2026-09-25	2026-09-29	prasannaJosium	Salvage identifiers from dropped results
+104	IS	open	2026-09-25	2026-09-25	redwinemegan61-stack	jev
+103	PR	open	2026-09-25	2026-09-25	XavierXIEXIN	Fall back to the built-in summary only on Claude Code's auto compaction
+100	IS	open	2026-09-24	2026-09-24	stalwarthuang	Is it really accurate?
+99	IS	open	2026-09-23	2026-09-23	Dymyt-ry	Replay on real Claude Code sessions: Laya, SWE-Pruner, Needle 3 and a next-message oracle don't meaningfully beat head+tail (notes for #18, #86/#87)
+98	PR	open	2026-09-23	2026-09-23	socialadsmentor	Redact secrets from the Jev request; keep compaction across --resume (#89)
+97	IS	open	2026-09-23	2026-09-23	grixu	Jev requests from real sessions are blocked by Cloudflare WAF (HTTP 403 HTML page)
+96	PR	open	2026-09-23	2026-09-23	Scotty108	feat(hook): let the Jev endpoint be configured so a key for another host works
+95	PR	open	2026-09-23	2026-09-23	lotar	Let an OpenRouter key drive the compaction hook (baseUrl option + OpenRouter key lookup)
+94	PR	open	2026-09-23	2026-09-23	tjunxiang92	feat: baseUrl option (or TYPESAFE_BASE_URL) for the Claude Code hook
+93	PR	open	2026-09-23	2026-09-23	ikeikeikeda66	feat: Add SemIf decision engine support for Apple Silicon MPS (fixes #92)
+92	IS	open	2026-09-23	2026-09-23	ikeikeikeda66	Feature Request: Support SemIf decision engine for Apple Silicon MPS
+91	PR	open	2026-09-22	2026-09-22	fedesapuppo	Let the hook point at an OpenRouter decisions endpoint
+90	PR	open	2026-09-22	2026-09-22	aggarwaldhruv	fix: read TYPESAFE_BASE_URL from env to support local decision models
+89	IS	open	2026-09-22	2026-10-20	federicodeponte	Compaction is undone on --resume: hook boundary has no preservedSegment/preservedMessages anchors
+88	IS	open	2026-09-22	2026-09-22	WYZ870513	hooks cannot actually replace compaction, and full transcripts are sent to a third-party API
+87	PR	open	2026-09-22	2026-09-23	ikeikeikeda66	feat: Add local open-source decision engine (Laya) support
+86	IS	open	2026-09-22	2026-09-27	ikeikeikeda66	Feature Proposal: Support local open-source decision engine (Laya) as an alternative to TypeSafe Jev API
+85	PR	open	2026-09-22	2026-09-22	kuishou68	fix(state): charge dense runs (hex, UUIDs, base64) ~3 chars per token in estimateTokens
+84	PR	open	2026-09-21	2026-10-05	hteo1337	Wire baseUrl through the hook
+83	PR	open	2026-09-21	2026-09-21	grahamfarrar	Add dropCalls option: stub a no-longer-needed call instead of deleting it (#65)
+82	IS	open	2026-09-21	2026-09-21	nanami-0713	Calibration datapoints for Han-bearing payloads: estimator stays above actual (10 archived pairs, Han ~0.99 tok/char)
+81	IS	open	2026-09-21	2026-09-21	davekim917	max_tokens_exceeded 400 while the local maxStateTokens check passes: estimateTokens undercounts dense runs (hex, UUIDs, base64)
+80	PR	open	2026-09-21	2026-09-21	vincentlauriat	chore: align package version with the published plugin manifests
+79	PR	open	2026-09-21	2026-09-21	orangewk	fix: drop empty assistant messages after compaction
+78	PR	open	2026-09-21	2026-09-21	orangewk	feat: exclude host text from goals and truncate notices
+77	PR	open	2026-09-21	2026-09-21	orangewk	feat: add verdict-based compaction outcomes and result tombstones
+76	IS	closed	2026-09-21	2026-09-21	LiuJiPeng20	Function hooks not loaded on Claude Code 2.1.278 — plugin shows Hooks (0)
+75	PR	open	2026-09-21	2026-09-21	Garfielk	Harden compaction safety and packaging
+74	PR	open	2026-09-21	2026-09-21	danielmares32	Adding the Vercel AI Gateway, speak both Jev APIs from the hook
+73	IS	closed	2026-09-21	2026-09-21	mastwet	DSH 用户可以看一下这个：dsh-fast-jev-compaction
+72	IS	closed	2026-09-20	2026-09-20	royalskynet	No durable record of which path a compaction took: ui.log and ui.toast are TUI-only, so a headless install cannot tell Jev from the fallback
+71	PR	open	2026-09-20	2026-09-25	FlavioZanoni	feat: OpenCode 1 and 2 plugin, free Jev via OpenCode Zen, git install
+70	IS	open	2026-09-20	2026-09-21	orangewk	Repeated compaction: the candidate set never covers what accumulates, and `< 25% removed → summary` mistakes "nothing left to prune" for "Jev failed" (two live sessions, 9 rounds)
+69	PR	open	2026-09-20	2026-09-21	siye566	fix: mark dropped tool calls in assistant narration
+68	PR	open	2026-09-20	2026-09-20	Synxneuos	fix: resolve text-floor deadlocks, dual threshold calibration, and prefix cache invalidation
+67	PR	open	2026-09-20	2026-09-20	hyofeng	Gate the tool call separately from its result
+66	IS	open	2026-09-20	2026-09-20	sufianetaouil	Support for Desktop?
+65	IS	open	2026-09-20	2026-09-21	orangewk	drop_call keeps the assistant's narration but removes the evidence: after one compaction the model wrote 9 consecutive tool-free "work done" reports, all fabricated
+64	PR	open	2026-09-20	2026-09-20	gn00295120	Redact credential fields before sending Jev state
+63	PR	open	2026-09-19	2026-09-20	aleksvega	OpenRouter wiring + jev-compact/jev-gate CLI tools
+62	IS	closed	2026-09-19	2026-10-27	0xMuhammad-me	question
+61	PR	closed	2026-09-19	2026-11-09	ngsgh	Add a resultQuestion option so the result question can ask what is still needed
+60	IS	closed	2026-09-19	2026-10-02	deadczarvc	fast-jev-compaction is now a live context engine of Hermes Agent
+59	PR	open	2026-09-18	2026-09-18	amirfish1	fix: upgrade vitest to ^5.0.1 to resolve vite/esbuild security advisories
+58	PR	open	2026-09-18	2026-09-18	magacek	Gateway options, quieter hooks, and retries with batch salvage
+57	PR	open	2026-09-18	2026-09-18	u2giants	Show Jev a preview of each tool result in its keep question
+56	IS	open	2026-09-18	2026-09-27	0xsline	keepThreshold 0.5 makes 'keep' unreachable: keepResult and keepCall come back on different scales
+55	PR	open	2026-09-18	2026-09-18	botfusions	Fix the Jev request budget, the keep threshold, and the missing question criteria
+54	IS	open	2026-09-18	2026-09-21	lovemel	Where do I get TYPESAFE_API_KEY? (no issuance path found on typesafe.com / console.akka.io)
+53	PR	open	2026-09-18	2026-09-18	mynameiskayky	Fall back when Jev keeps no scored call
+52	IS	open	2026-09-18	2026-09-25	grigorelipcanu	Question wording hides Jev's signal, and late fitting stages remove the messages being scored (replay on a 1084-message session)
+51	PR	closed	2026-09-18	2026-09-22	rshtirmer	Route Jev through OpenRouter's Decisions endpoint
+50	PR	open	2026-09-18	2026-09-18	rldyourmnd	Preserve explicit compaction instructions in the Jev task
+49	PR	open	2026-09-18	2026-09-18	rldyourmnd	Reserve question capacity before fitting the state
+48	PR	open	2026-09-18	2026-09-18	rldyourmnd	Build exported files before packaging the library
+47	PR	open	2026-09-18	2026-09-18	rldyourmnd	Keep UI failures out of the compaction control path
+46	PR	open	2026-09-18	2026-09-18	rldyourmnd	Acquire the auto-compaction lock before awaiting usage
+45	PR	open	2026-09-18	2026-09-18	rldyourmnd	Add request deadlines and cancellation to JevClient
+44	PR	open	2026-09-18	2026-09-18	rldyourmnd	Bound concurrent Jev batches and stop queued work on failure
+43	PR	open	2026-09-18	2026-09-18	rldyourmnd	Keep unresolved tool calls visible to the classifier
+42	PR	open	2026-09-18	2026-09-18	rldyourmnd	Reject ambiguous tool pairs and preserve pinned calls
+41	PR	open	2026-09-18	2026-09-18	rldyourmnd	Validate keep thresholds at both compaction entry points
+40	PR	open	2026-09-18	2026-09-18	rldyourmnd	Reject malformed Jev probabilities before pruning
+39	IS	open	2026-09-18	2026-09-18	rldyourmnd	Pass explicit compact instructions to Jev without losing the current goal
+38	IS	open	2026-09-18	2026-09-18	rldyourmnd	Reserve question capacity when fitting a smaller request budget
+37	IS	open	2026-09-18	2026-09-18	rldyourmnd	Build exported files before creating an npm package
+36	IS	open	2026-09-18	2026-09-18	rldyourmnd	Do not let logging or toast failures break compaction fallback
+35	IS	open	2026-09-18	2026-09-18	rldyourmnd	Acquire the auto-compaction lock before awaiting session usage
+34	IS	open	2026-09-18	2026-09-18	rldyourmnd	Give JevClient requests a deadline and caller cancellation
+33	IS	open	2026-09-18	2026-09-18	rldyourmnd	Bound concurrent Jev batches instead of dispatching the entire queue
+32	IS	open	2026-09-18	2026-09-18	rldyourmnd	Keep unresolved tool calls visible in the classifier state
+31	IS	open	2026-09-18	2026-09-18	rldyourmnd	Reject ambiguous tool pairs before duplicate IDs remove pinned content
+30	IS	open	2026-09-18	2026-09-18	rldyourmnd	Reject keep thresholds that discard even a certain keep decision
+29	IS	open	2026-09-18	2026-09-18	rldyourmnd	Reject invalid Jev probabilities before making deletion decisions
+28	PR	open	2026-09-18	2026-09-18	rldyourmnd	Harden compaction against malformed Jev answers and control-flow races
+27	PR	open	2026-09-18	2026-09-18	LAt-forever	Reject out-of-range Jev probabilities
+26	IS	open	2026-09-18	2026-09-18	yelban	Keep scores give no signal while results are hidden (0 of 256 results scored ≥ 0.5 in a replay)
+25	IS	open	2026-09-18	2026-11-15	dhoomketu12	Protect non-reproducible tool results before relevance-based deletion
+24	PR	open	2026-09-18	2026-09-18	chensirui2008	Add native Codex plugin support
+23	PR	open	2026-09-18	2026-09-18	ReedME	Add optional Vercel AI Gateway transport for Jev requests
+22	PR	open	2026-09-18	2026-09-18	thewillhuang	Add a pi extension that takes over compaction with Jev decisions
+21	IS	open	2026-09-18	2026-09-20	dillonmohr8777	Hooks (0) on install — session.compact / turn.complete are not recognized Claude Code hook events (tested on Claude Code 2.1.272)
+20	PR	open	2026-09-17	2026-09-18	Manojbhat09	Add /jevcompact slash command for on-demand Jev compaction
+19	PR	open	2026-09-17	2026-09-18	MiguelMachado-dev	Add native Pi compaction extension using the shared Jev core
+18	PR	open	2026-09-17	2026-09-19	devin-ai-integration[bot]	Trim long Bash output with Jev before the model sees it
+17	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	README: update tagline to the current tool-call scoring design
+16	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Split the per-call decision log into ui.log lines under the host's 4096-char limit
+15	PR	closed	2026-09-17	2026-09-17	tamaratran	Summarize only what Jev drops, in front of the kept messages
+14	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Document installing the plugin in Claude Code
+13	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Conservative token estimate and deeper state fitting for long histories
+12	PR	open	2026-09-17	2026-09-17	tamaratran	Require the TypeSafe API key as a plugin option
+11	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Port the tool-call compaction model into the core library; plugin becomes a thin adapter
+10	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Keep the head of a tool result Jev drops instead of only a note
+9	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Compact by asking Jev per tool call/result against the whole stripped history
+8	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Let Jev truncate stale tool results instead of only dropping them
+7	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Ask Jev directly whether a message is a protected constraint or pending task
+6	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Make Jev compaction effective on real tool output and visible in the UI
+5	PR	open	2026-09-17	2026-09-17	devin-ai-integration[bot]	Shorten compaction demo, simplify text, and add animated token counter
+4	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Add native macOS animated compaction demo (demo/JevDemo)
+3	PR	closed	2026-09-17	2026-09-17	tamaratran	Fix mod API key fallback and doubled log prefix
+2	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Add Claude Code mod that replaces compaction with Jev pruning
+1	PR	closed	2026-09-17	2026-09-17	devin-ai-integration[bot]	Initial fast-jev-compaction library

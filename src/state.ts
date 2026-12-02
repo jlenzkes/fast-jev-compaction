@@ -7,6 +7,7 @@ import type {
   ToolCall,
   ToolResult,
 } from './types.js';
+import { headOf, tailOf } from './text.js';
 
 export const STATE_CONTEXT =
   'A coding assistant conversation is being compacted to free context. `history` is the whole conversation so far, oldest first; tool outputs are replaced by a short `result` note and long texts may be abridged. Each question asks whether one tool call, or the full output of that call, still needs to stay in the history verbatim. Whatever is not kept is deleted permanently, but the assistant can always re-run a tool or re-read a file.';
@@ -16,35 +17,77 @@ const INPUT_CHARS = [1000, 200, 60] as const;
 const TEXT_HEAD = 400;
 const TEXT_TAIL = 150;
 
-const TOKEN_PIECES = /[A-Za-z]+|\d+|[^\sA-Za-z\d]/g;
+const ALNUM_RUN = /[A-Za-z0-9]+/g;
 
 /**
  * Estimates tokens without a tokenizer: a word costs one token per six
  * letters, a digit half a token, any other symbol nine tenths. Calibrated
- * against the usage Jev reports for real transcripts, where it lands 2–18%
- * above the true count; a plain characters-per-token ratio undercounts the
- * JSON-heavy states by up to 40%.
+ * against the usage Jev reports for real transcripts, where that prose rate
+ * lands 2–18% above the true count; a plain characters-per-token ratio
+ * undercounts the JSON-heavy states by up to 40%.
+ *
+ * A run unlikely to be a word carries no such calibration: hex digests, UUIDs
+ * and base64 do not tokenize like dictionary words, and a state dense in them
+ * passed the budget by this estimate and came back from Jev as `400
+ * max_tokens_exceeded` (upstream issue #81: 4 of about 160 compactions on one
+ * host). Such a run is charged at least one token per three characters. A
+ * charge is never below the prose rate, so no text estimates lower than it
+ * did before by more than one token (the old sum added 0.9 per symbol, this
+ * one multiplies, and the rounding can land one apart). Taken from kevinb6e/fast-jev-compaction@333db43a.
  */
 export function estimateTokens(text: string): number {
   let tokens = 0;
-  for (const [piece] of text.matchAll(TOKEN_PIECES)) {
+  let last = 0;
+  for (const match of text.matchAll(ALNUM_RUN)) {
+    const run = match[0];
+    const plain = runTokens(run);
+    tokens += separatorTokens(text.slice(last, match.index)) + (isDenseRun(run) ? Math.max(plain, run.length / 3) : plain);
+    last = match.index + run.length;
+  }
+  return Math.ceil(tokens + separatorTokens(text.slice(last)));
+}
+
+/** Letters and digits inside one run, at the prose rates. */
+function runTokens(run: string): number {
+  let tokens = 0;
+  for (const [piece] of run.matchAll(/[A-Za-z]+|\d+/g)) {
     const first = piece.charCodeAt(0);
     if (first >= 48 && first <= 57) tokens += piece.length / 2;
-    else if ((first >= 65 && first <= 90) || (first >= 97 && first <= 122)) {
-      tokens += 1 + Math.floor((piece.length - 1) / 6);
-    } else tokens += 0.9;
+    else tokens += 1 + Math.floor((piece.length - 1) / 6);
   }
-  return Math.ceil(tokens);
+  return tokens;
+}
+
+/** Whitespace is free; every other character between runs costs nine tenths. */
+function separatorTokens(chunk: string): number {
+  return chunk.replace(/\s+/g, '').length * 0.9;
+}
+
+/**
+ * A run unlikely to be made of words: it mixes letters with digits, or it is
+ * long, vowel-starved and varied the way base64 and hashes are. A run of one
+ * repeated character tokenizes well and stays on the prose rate.
+ */
+function isDenseRun(run: string): boolean {
+  if (run.length < 8) return false;
+  const hasDigit = /\d/.test(run);
+  const hasLetter = /[A-Za-z]/.test(run);
+  if (hasDigit) return hasLetter;
+  if (!hasLetter || run.length < 16) return false;
+  const vowels = run.match(/[aeiouAEIOU]/g)?.length ?? 0;
+  return vowels / run.length < 0.25 && new Set(run).size >= 8;
 }
 
 export function truncate(text: string, limit: number): string {
-  return text.length <= limit ? text : `${text.slice(0, Math.max(0, limit - 1))}…`;
+  return text.length <= limit ? text : `${headOf(text, Math.max(0, limit - 1))}…`;
 }
 
 function abridge(text: string, head: number, tail: number): string {
   if (text.length <= head + tail + 40) return text;
-  const omitted = text.length - head - tail;
-  return `${text.slice(0, head)}\n[… ${omitted} chars omitted …]\n${text.slice(-tail)}`;
+  const first = headOf(text, head);
+  const last = tailOf(text, tail);
+  const omitted = text.length - first.length - last.length;
+  return `${first}\n[… ${omitted} chars omitted …]\n${last}`;
 }
 
 export function isPinned(
@@ -170,6 +213,9 @@ function historyEntries(
   return entries;
 }
 
+/** Characters of one prompt, or of `/compact`'s instructions, a goal carries. */
+const GOAL_CHARS = 500;
+
 /** The last three user prompts, as the default `goal`. */
 export function goalFromMessages(messages: readonly Message[]): string {
   return messages
@@ -180,8 +226,20 @@ export function goalFromMessages(messages: readonly Message[]): string {
         (message.toolResults ?? []).length === 0,
     )
     .slice(-3)
-    .map((message) => truncate(message.text, 500))
+    .map((message) => truncate(message.text, GOAL_CHARS))
     .join('\n');
+}
+
+/**
+ * The goal plus what the user asked this compaction to keep or stress, cut
+ * like an inferred prompt so a pasted instruction cannot make the state
+ * unfittable. Taken from kevinb6e/fast-jev-compaction@17f95a66.
+ */
+export function goalWith(goal: string, instructions: string): string {
+  const extra = truncate(instructions.trim(), GOAL_CHARS);
+  if (extra.length === 0) return goal;
+  const asked = `The user asked this compaction: ${extra}`;
+  return goal.length > 0 ? `${goal}\n\n${asked}` : asked;
 }
 
 /**
@@ -195,9 +253,10 @@ export function goalFromMessages(messages: readonly Message[]): string {
 export function fitState(
   messages: readonly Message[],
   calls: readonly ToolCall[],
-  options: Pick<ResolvedCompactOptions, 'maxStateTokens' | 'preserveRecentMessages' | 'goal'>,
+  options: Pick<ResolvedCompactOptions, 'maxStateTokens' | 'preserveRecentMessages' | 'goal'> &
+    Partial<Pick<ResolvedCompactOptions, 'instructions'>>,
 ): FittedState {
-  const goal = options.goal || goalFromMessages(messages);
+  const goal = goalWith(options.goal || goalFromMessages(messages), options.instructions ?? '');
   const stateOf = (history: HistoryEntry[]): CompactionState => ({
     context: STATE_CONTEXT,
     goal,
