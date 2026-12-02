@@ -106,7 +106,27 @@ export interface CompactOptions {
   preserveRecentMessages?: number;
   /** Estimated token ceiling for the state. Default 25000. */
   maxStateTokens?: number;
-  /** Estimated token ceiling for state plus one batch of questions. Default 30000. */
+  /**
+   * What the user asked this compaction to keep or stress (the text after
+   * `/compact`), appended to the goal Jev scores against, cut to 500 chars.
+   */
+  instructions?: string;
+  /**
+   * Tools whose calls always stay verbatim, never offered to Jev: their
+   * results cannot be had again by re-running the tool. Default
+   * `DEFAULT_PINNED_TOOLS`; `[]` pins none.
+   */
+  pinnedTools?: readonly string[];
+  /**
+   * Waits `ms` milliseconds; used before the one retry of a request Jev
+   * answered with a 429 or 5xx. Absent, the retry is immediate.
+   */
+  sleep?: (ms: number) => Promise<void>;
+  /**
+   * Estimated token ceiling for state plus one batch of questions. Default
+   * 60000, under Jev's 64k per-request limit; the state alone stays under
+   * `maxStateTokens`, inside the 32k each question may see.
+   */
   maxRequestTokens?: number;
   /** Characters of a dropped tool result to retain. Default 300. */
   truncateHeadChars?: number;
@@ -122,6 +142,9 @@ export interface CompactOptions {
 
 export interface ResolvedCompactOptions {
   goal: string;
+  instructions: string;
+  pinnedTools: ReadonlySet<string>;
+  sleep?: (ms: number) => Promise<void>;
   keepThreshold: number;
   preserveRecentMessages: number;
   maxStateTokens: number;

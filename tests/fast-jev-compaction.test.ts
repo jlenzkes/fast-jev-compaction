@@ -77,9 +77,12 @@ describe('options', () => {
       keepThreshold: 0.5,
       preserveRecentMessages: 6,
       maxStateTokens: 25_000,
-      maxRequestTokens: 30_000,
+      maxRequestTokens: 60_000,
       truncateHeadChars: 300,
+      instructions: '',
     });
+    expect([...resolveOptions().pinnedTools]).toEqual(['AskUserQuestion', 'Skill', 'Agent', 'Task', 'SendMessage', 'TaskStop']);
+    expect([...resolveOptions({ pinnedTools: [] }).pinnedTools]).toEqual([]);
     expect(resolveOptions({
       keepThreshold: Number.NaN,
       preserveRecentMessages: 2.7,

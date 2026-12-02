@@ -1,6 +1,6 @@
 {
   "name": "fast-jev-compaction",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Verbatim Jev-guided compaction for Claude Code sessions.",
   "license": "MIT",
   "userConfig": {
@@ -85,8 +85,20 @@
     "maxRequestTokens": {
       "type": "number",
       "title": "Maximum Jev request tokens",
-      "description": "Estimated token budget for state plus questions in one Jev request.",
-      "default": 30000
+      "description": "Estimated token budget for state plus questions in one Jev request, under Jev's 64k per-request limit.",
+      "default": 60000
+    },
+    "pinnedTools": {
+      "type": "string",
+      "title": "Tools always kept",
+      "description": "Comma-separated tool names whose calls and results always stay verbatim and are never offered to Jev: their results cannot be had again by re-running the tool. Empty keeps none this way.",
+      "default": "AskUserQuestion,Skill,Agent,Task,SendMessage,TaskStop"
+    },
+    "logDecisions": {
+      "type": "boolean",
+      "title": "Log every decision",
+      "description": "After each compaction, also log one entry per tool call (its action and Jev's two probabilities) to the transcript. Off: only the outcome line.",
+      "default": false
     },
     "truncateHeadChars": {
       "type": "number",

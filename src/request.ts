@@ -1,3 +1,4 @@
+import { wellFormed } from './text.js';
 import type { JevAnswer, JevQuestions, JevResponse, JevState } from './types.js';
 
 export const SYSTEM_ONE_URL = 'https://api.typesafe.ai/v1/systemone';
@@ -27,11 +28,16 @@ export function buildJevRequest(
       authorization: `Bearer ${params.apiKey}`,
       'content-type': 'application/json',
     },
-    body: JSON.stringify({
-      model: params.model ?? DEFAULT_MODEL,
-      state,
-      questions,
-    }),
+    // Every cut is surrogate-safe (text.ts); this is the backstop for a lone
+    // surrogate that arrived in the conversation itself, which Jev refuses.
+    body: JSON.stringify(
+      {
+        model: params.model ?? DEFAULT_MODEL,
+        state,
+        questions,
+      },
+      (_key, value: unknown) => (typeof value === 'string' ? wellFormed(value) : value),
+    ),
   };
 }
 

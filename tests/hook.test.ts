@@ -1,4 +1,6 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { DEFAULT_PINNED_TOOLS } from '../src/compact.js';
 import {
   compactSession,
   decisionLog,
@@ -61,6 +63,7 @@ describe('hook config', () => {
       model: 'jev-latest',
       dropCalls: false,
       note: true,
+      logDecisions: false,
       ignoredOptions: [],
       ...PUT_BACK_DEFAULTS,
     });
@@ -84,6 +87,7 @@ describe('hook config', () => {
       minReductionRatio: 0.25,
       dropCalls: false,
       note: true,
+      logDecisions: false,
       ignoredOptions: [],
       ...PUT_BACK_DEFAULTS,
     });
@@ -181,32 +185,59 @@ describe('auto-compact on turn.complete', () => {
   type Handler = (...args: any[]) => Promise<unknown>;
   const HEADLESS = '$.session.compact: not available in a headless (-p / SDK) session yet';
 
-  function setup(compact: () => Promise<void>) {
+  function setup(compact: () => Promise<void>, options: Record<string, unknown> = {}) {
     const handlers: Record<string, Handler> = {};
     const logs: string[] = [];
     const toasts: string[] = [];
+    const bodies: string[] = [];
     let percent = 0;
     let compactCalls = 0;
+    let usageCalls = 0;
+    let key: string | undefined = 'k';
+    let usageGate: Promise<void> = Promise.resolve();
     const $ = {
       session: {
-        usage: async () => ({ context: { percent } }),
+        usage: async () => {
+          usageCalls += 1;
+          await usageGate;
+          return { context: { percent } };
+        },
         compact: () => {
           compactCalls += 1;
           return compact();
         },
+        id: async () => 'session',
+        cwd: async () => 'c:/nowhere',
       },
+      env: { get: async (name: string) => (name === 'TYPESAFE_API_KEY' ? key : undefined) },
+      settings: { read: async () => ({}) },
+      fs: { exists: async () => false },
+      clock: { sleep: async () => undefined },
       ui: { log: (text: string) => logs.push(text), toast: (text: string) => toasts.push(text) },
-      http: { fetch: async () => ({ status: 500, ok: false, text: 'x' }) },
+      http: { fetch: jevFetch(() => 0.1, bodies) },
     };
-    (register as any)((name: string, handler: Handler) => (handlers[name] = handler), {});
+    (register as any)((name: string, handler: Handler) => (handlers[name] = handler), options);
     const next = async (event: unknown) => event;
     return {
       logs,
       toasts,
+      bodies,
       compactCalls: () => compactCalls,
-      turn: (at: number) => {
+      usageCalls: () => usageCalls,
+      setKey: (value: string | undefined) => {
+        key = value;
+      },
+      holdUsage: () => {
+        let release = () => {};
+        usageGate = new Promise<void>((resolve) => {
+          release = resolve;
+        });
+        return () => release();
+      },
+      compactWith: (event: Record<string, unknown>) => handlers['session.compact']!($, event, next),
+      turn: (at: number, extra: Record<string, unknown> = {}) => {
         percent = at;
-        return handlers['turn.complete']!($, {}, next);
+        return handlers['turn.complete']!($, { reason: 'answer', ...extra }, next);
       },
       compactEvent: () => handlers['session.compact']!($, { messages: [] }, next),
     };
@@ -275,5 +306,101 @@ describe('auto-compact on turn.complete', () => {
     await t.turn(61);
     expect(t.logs).toEqual(['auto-compact skipped (boom)']);
     expect(t.toasts).toEqual([]);
+  });
+
+  it("ignores a subagent's turn and a turn that did not end with an answer", async () => {
+    const t = setup(async () => undefined);
+    await t.turn(90, { agentId: 'helper-1' });
+    for (const reason of ['aborted', 'refusal', 'error']) await t.turn(90, { reason });
+    expect(t.usageCalls()).toBe(0);
+    expect(t.compactCalls()).toBe(0);
+    await t.turn(90);
+    expect(t.compactCalls()).toBe(1);
+  });
+
+  it('claims the guard before reading usage, so overlapping turns compact once', async () => {
+    const t = setup(async () => undefined);
+    const release = t.holdUsage();
+    const first = t.turn(90);
+    const second = t.turn(90);
+    release();
+    await Promise.all([first, second]);
+    expect(t.usageCalls()).toBe(1);
+    expect(t.compactCalls()).toBe(1);
+    await t.turn(90);
+    expect(t.compactCalls()).toBe(2);
+  });
+
+  it('pauses early compaction and the nudge while Jev fails, until a compaction succeeds', async () => {
+    const t = setup(async () => undefined, { preserveRecentMessages: 1 });
+    t.setKey(undefined);
+    await t.compactWith({ trigger: 'auto', messages: [] });
+    expect(t.toasts.at(-1)).toMatch(/TYPESAFE_API_KEY.*auto-compact at 60% and its nudge are paused until a compaction succeeds/);
+    await t.compactWith({ trigger: 'auto', messages: [] });
+    expect(t.toasts.at(-1)).not.toMatch(/paused/);
+    await t.turn(90);
+    expect(t.compactCalls()).toBe(0);
+    t.setKey('k');
+    // Jev answers (the result is then below the minimum: a fallback, but not Jev failing).
+    await t.compactWith({ trigger: 'manual', messages: transcript() });
+    expect(t.bodies.length).toBeGreaterThan(0);
+    await t.turn(90);
+    expect(t.compactCalls()).toBe(1);
+  });
+
+  it('pauses the headless nudge too while Jev fails', async () => {
+    const t = setup(headless);
+    t.setKey(undefined);
+    await t.compactWith({ trigger: 'auto', messages: [] });
+    const before = t.toasts.length;
+    await t.turn(61);
+    await t.turn(75);
+    expect(t.toasts.length).toBe(before);
+  });
+
+  it('skips a precompute without asking Jev or showing anything', async () => {
+    const t = setup(async () => undefined);
+    const out = (await t.compactWith({ trigger: 'precompute', messages: transcript() })) as { skip?: string };
+    expect(out.skip).toMatch(/not ahead of it/);
+    expect(t.bodies).toEqual([]);
+    expect(t.toasts).toEqual([]);
+    expect(t.logs).toEqual([]);
+  });
+
+  it("carries /compact's instructions into Jev's goal", async () => {
+    const t = setup(async () => undefined, { preserveRecentMessages: 1 });
+    await t.compactWith({ trigger: 'manual', messages: transcript(), instructions: 'keep the test output' });
+    expect(t.bodies.length).toBeGreaterThan(0);
+    for (const body of t.bodies) {
+      expect(JSON.parse(body).state.goal).toMatch(/The user asked this compaction: keep the test output$/);
+    }
+  });
+
+  it('logs per-call decisions only when logDecisions is set', async () => {
+    const quiet = setup(async () => undefined, { preserveRecentMessages: 1 });
+    await quiet.compactWith({ trigger: 'manual', messages: transcript() });
+    expect(quiet.logs.some((line) => line.startsWith('decisions'))).toBe(false);
+    expect(quiet.logs.length).toBeGreaterThan(0);
+    const verbose = setup(async () => undefined, { preserveRecentMessages: 1, logDecisions: true });
+    await verbose.compactWith({ trigger: 'manual', messages: transcript() });
+    expect(verbose.logs.some((line) => line.startsWith('decisions'))).toBe(true);
+  });
+});
+
+describe('pinned tools in the hook', () => {
+  it('reads a comma-separated list, an empty one, and keeps the default otherwise', () => {
+    expect(resolveHookConfig({ pinnedTools: ' Agent , Skill,,' }).pinnedTools).toEqual(['Agent', 'Skill']);
+    expect(resolveHookConfig({ pinnedTools: '' }).pinnedTools).toEqual([]);
+    expect(resolveHookConfig({}).pinnedTools).toBeUndefined();
+    const odd = resolveHookConfig({ pinnedTools: 3 });
+    expect(odd.pinnedTools).toBeUndefined();
+    expect(odd.ignoredOptions).toEqual(['pinnedTools is not a comma-separated list of tool names; the default list kept']);
+  });
+
+  it("declares the library's default list as the manifest default", () => {
+    const manifest = JSON.parse(readFileSync(new URL('../.claude-plugin/plugin.json', import.meta.url), 'utf8'));
+    expect(manifest.userConfig.pinnedTools.default.split(',')).toEqual([...DEFAULT_PINNED_TOOLS]);
+    expect(manifest.userConfig.maxRequestTokens.default).toBe(60_000);
+    expect(manifest.userConfig.logDecisions.default).toBe(false);
   });
 });

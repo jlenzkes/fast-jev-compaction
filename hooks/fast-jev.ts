@@ -77,6 +77,8 @@ export type HookConfig = CompactOptions & {
   model: string;
   /** End the compacted history with a note of what was cut and put back. */
   note: boolean;
+  /** Log every call's decision after a compaction, not only the outcome line. */
+  logDecisions: boolean;
   /** Options that were ignored, each with the default kept: the banner says so. */
   ignoredOptions: string[];
 } & PutBackOptions;
@@ -130,6 +132,7 @@ export function resolveHookConfig(options: PluginOptions): HookConfig {
     ),
     model: optionString(options, 'model') ?? HOOK_DEFAULTS.model,
     note: typeof options['note'] === 'boolean' ? options['note'] : true,
+    logDecisions: options['logDecisions'] === true,
     putBackBudget: optionCount(options, 'putBackBudget', PUT_BACK_DEFAULTS.putBackBudget, ignoredOptions),
     reportHeadChars: optionCount(options, 'reportHeadChars', PUT_BACK_DEFAULTS.reportHeadChars, ignoredOptions),
     taskHeadChars: optionCount(options, 'taskHeadChars', PUT_BACK_DEFAULTS.taskHeadChars, ignoredOptions),
@@ -141,6 +144,13 @@ export function resolveHookConfig(options: PluginOptions): HookConfig {
   if (apiKey) config.apiKey = apiKey;
   const goal = optionString(options, 'goal');
   if (goal) config.goal = goal;
+  // A comma-separated list; an empty string pins no tool, absent keeps the library's list.
+  const pinned = options['pinnedTools'];
+  if (typeof pinned === 'string') {
+    config.pinnedTools = pinned.split(',').map((name) => name.trim()).filter((name) => name.length > 0);
+  } else if (pinned !== undefined) {
+    ignoredOptions.push(`pinnedTools is not a comma-separated list of tool names; the default list kept`);
+  }
   return config;
 }
 
@@ -633,6 +643,13 @@ export const register: Register = (on: On, options: PluginOptions) => {
   // again each NUDGE_STEP points, so the user picks the moment to /compact.
   let cannotCompact = false;
   const nudges: NudgeState = { nudgedAt: Number.NEGATIVE_INFINITY };
+  // Set when a compaction fell back because Jev, or the key, failed; cleared by
+  // the next one that succeeds. While set, turn.complete neither compacts early
+  // nor nudges: each early compaction would only be the built-in summary, sooner
+  // and more often than without the plugin. The host's own threshold, and a
+  // /compact the user types, still try Jev and clear it when Jev answers.
+  // From brain-lab-research/fast-jev-compaction@d5444c20.
+  let jevFailing = false;
   // The one thing the plugin remembers, in memory only: an entry per prompt
   // prompt.submit accepted from the user while a turn ran. Each confirms one
   // transcript record with the same text (Confirmations).
@@ -647,6 +664,12 @@ export const register: Register = (on: On, options: PluginOptions) => {
   });
 
   on('session.compact', async ($, event, next) => {
+    // A precompute installs nothing: its result is kept for a later compaction
+    // if the conversation still leads by then. Running Jev for it spends
+    // requests, toasts a compaction that did not happen, and would put back
+    // only what the transcript held when it ran. Skipping it computes nothing,
+    // core's summary included, so the real compaction comes here (#107).
+    if (event.trigger === 'precompute') return { skip: 'fast-jev-compaction compacts when the compaction runs, not ahead of it' };
     nudges.nudgedAt = Number.NEGATIVE_INFINITY;
     try {
       const config = { ...configured, apiKey: await getApiKey($, configured) };
@@ -656,11 +679,22 @@ export const register: Register = (on: On, options: PluginOptions) => {
       // library's own, as at the base.
       const own = withoutPluginMessages(listed);
       const goal = config.goal ?? (own.length === listed.length ? undefined : goalFromMessages(own as unknown as Message[]) || 'Continue the work in this conversation.');
-      const { result, messages, sources } = await compactSession(listed, { ...config, goal }, async (url, init) => {
-        const response = await $.http.fetch(url, init);
-        return { status: response.status, ok: response.ok, text: response.text };
-      });
-      for (const line of decisionLogLines(result)) $.ui.log(line);
+      const instructions = event.instructions;
+      const { result, messages, sources } = await compactSession(
+        listed,
+        {
+          ...config,
+          goal,
+          ...(instructions !== undefined ? { instructions } : {}),
+          sleep: (ms) => $.clock.sleep(ms),
+        },
+        async (url, init) => {
+          const response = await $.http.fetch(url, init);
+          return { status: response.status, ok: response.ok, text: response.text };
+        },
+      );
+      jevFailing = false;
+      if (config.logDecisions) for (const line of decisionLogLines(result)) $.ui.log(line);
       if (reductionRatio(result) < config.minReductionRatio) {
         notify($, `fallback to built-in summary (below ${percent(config.minReductionRatio)} minimum: ${summarize(result)})`);
         return next(event);
@@ -792,27 +826,31 @@ export const register: Register = (on: On, options: PluginOptions) => {
       );
       return { messages: out };
     } catch (error) {
-      notify($, `fallback to built-in summary (${error instanceof Error ? error.message : String(error)})`);
+      const paused = jevFailing ? '' : `; auto-compact at ${configured.compactAtPercent}% and its nudge are paused until a compaction succeeds`;
+      jevFailing = true;
+      notify($, `fallback to built-in summary (${error instanceof Error ? error.message : String(error)})${paused}`);
       return next(event);
     }
   });
 
   on('turn.complete', async ($, event: TurnCompleteInput, next) => {
+    // Only the main loop's answered turns. Every hook sees a subagent's turns,
+    // and one may end while the main loop works; an interrupted, refused or
+    // failed turn is no natural stopping point (#107).
+    if (event.agentId !== undefined || event.reason !== 'answer') return next(event);
+    // The guard is claimed before the first await, so two overlapping
+    // dispatches cannot both pass it, and released only by its claimant.
     if (compacting) return next(event);
+    compacting = true;
     let percent = 0;
     try {
       const { context } = await $.session.usage();
       percent = context.percent ?? 0;
-      if (percent < configured.compactAtPercent) {
-        nudges.nudgedAt = Number.NEGATIVE_INFINITY;
-        return next(event);
-      }
-      if (cannotCompact) {
-        nudgeCompact($, nudges, percent);
-        return next(event);
-      }
-      compacting = true;
-      await $.session.compact();
+      if (percent < configured.compactAtPercent) nudges.nudgedAt = Number.NEGATIVE_INFINITY;
+      else if (jevFailing) {
+        // Paused: an early compaction now would only be the built-in summary.
+      } else if (cannotCompact) nudgeCompact($, nudges, percent);
+      else await $.session.compact();
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
       if (message.includes('headless')) {

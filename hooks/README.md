@@ -8,7 +8,8 @@ finds the TypeSafe key, hands `session.compact` transcripts to the
 root, so the hook imports it directly) and maps the result back onto session
 messages. User and assistant text is never touched. Jev is sent the whole
 conversation as `state` (tool outputs replaced by a one-line note) and, for
-every tool call outside the pinned first and newest messages, two questions:
+every tool call outside the pinned first and newest messages and the
+`pinnedTools`, two questions:
 whether the call should stay and whether its full output should stay. An
 item is kept when Jev's probability reaches `keepThreshold`; a dropped result
 is truncated to its first `truncateHeadChars` characters plus a one-line note,
@@ -60,7 +61,9 @@ The plugin declares these `userConfig` values in
 | `minReductionRatio` | `0.25` |
 | `dropCalls` | `false` |
 | `maxStateTokens` | `25000` |
-| `maxRequestTokens` | `30000` |
+| `maxRequestTokens` | `60000` |
+| `pinnedTools` | `AskUserQuestion,Skill,Agent,Task,SendMessage,TaskStop` |
+| `logDecisions` | `false` |
 | `truncateHeadChars` | `300` |
 | `model` | `jev-latest` |
 | `note` | `true` |
@@ -75,17 +78,26 @@ through `TYPESAFE_API_KEY`. The environment variable is the recommended
 development setup.
 
 Every option except `apiKey`, `compactAtPercent`, `minReductionRatio`,
-`model`, `note` and the four put-back options is passed straight to the library; see the root README for what they
-do. The `session.compact` hook runs at most 8 Jev requests at once and retries
-one that fails with a 429 or 5xx once, immediately. If Jev still fails,
+`model`, `note`, `logDecisions` and the four put-back options is passed straight to the library; see the root README for what they
+do. `pinnedTools` is a comma-separated list; an empty value pins no tool. The
+text typed after `/compact` is passed as the library's `instructions`. The
+`session.compact` hook runs at most 8 Jev requests at once and retries one
+that fails with a 429 or 5xx once, after 1 second (`$.clock.sleep`). If Jev still fails,
 the response is malformed, the key is unavailable, or the estimated reduction is below
 `minReductionRatio`, the hook logs a fallback and delegates to Claude Code's
-built-in compaction. The outcome is shown as a toast and logged with the
-reduction, per-reason counts, state size and request count; a per-call
-`decisions:` line with both probabilities is logged for diagnosis. The
+built-in compaction. A `precompute` dispatch (the host compacting ahead of
+time) is skipped, so nothing is computed for it and the real compaction runs
+the hook. The outcome is shown as a toast and logged with the
+reduction, per-reason counts, state size and request count; with
+`logDecisions` on, a per-call `decisions:` line with both probabilities is
+logged too, for diagnosis. The
 `turn.complete` hook requests
-compaction when `context.percent` reaches `compactAtPercent`, with an
-in-flight guard. A host that runs Claude Code as an SDK session (VS Code, the
+compaction when `context.percent` reaches `compactAtPercent`, after a main-loop
+turn that ended with an answer (never a subagent's turn, nor an interrupted,
+refused or failed one), with an in-flight guard. After a compaction falls back
+because Jev or the key failed, the hook neither requests early compaction nor
+nudges until a compaction succeeds: each would only bring the built-in summary
+sooner; the host's own threshold and a typed `/compact` still try Jev. A host that runs Claude Code as an SDK session (VS Code, the
 desktop app, `claude -p`) refuses that request; there the hook toasts
 `context at N%: type /compact at a natural stopping point` once when context
 crosses `compactAtPercent`, and again each further 10 points, instead of
